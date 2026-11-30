@@ -1,0 +1,31 @@
+{
+  "dataset_name": "StudyFlow AI Fictional Demonstration Data",
+  "synthetic": true,
+  "version": "1.0.0",
+  "seed": 2562026,
+  "as_of_date": "2026-11-29",
+  "students": 48,
+  "tables": {
+    "students": 48,
+    "subjects": 5,
+    "enrollments": 104,
+    "syllabus_topics": 30,
+    "documents": 104,
+    "document_sections": 624,
+    "questions": 30,
+    "quiz_attempts": 462,
+    "quiz_answers": 1870,
+    "study_tasks": 1082,
+    "study_sessions": 1660,
+    "weekly_availability": 336,
+    "notification_settings": 48,
+    "resource_catalog": 60,
+    "resource_interactions": 1967
+  },
+  "warnings": [
+    "All records, student identities, and quiz activity are synthetic.",
+    "Not appropriate evidence of real student learning outcomes or model accuracy.",
+    "Demo emails use example.invalid and cannot receive messages.",
+    "Educational markdown notes are illustrative and are not actual PPT/PDF slides."
+  ]
+}

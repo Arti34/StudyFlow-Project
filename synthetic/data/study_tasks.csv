@@ -1,0 +1,1083 @@
+task_id,student_id,subject_id,topic_id,task_type,title,created_at,due_date,planned_minutes,estimated_minutes,priority,status,completed_at,provenance
+T-U001-DM-01,U001,DM,DM-T04,reading,Reading: Apriori Association Rules,2026-10-04,2026-10-12,25,20,low,completed,2026-10-10,synthetic
+T-U001-DM-02,U001,DM,DM-T04,revision,Revision: Apriori Association Rules,2026-11-08,2026-11-14,40,40,high,in_progress,,synthetic
+T-U001-DM-03,U001,DM,DM-T05,revision,Revision: Principal Component Analysis,2026-11-11,2026-11-14,60,65,low,not_started,,synthetic
+T-U001-DM-04,U001,DM,DM-T04,assignment,Assignment: Apriori Association Rules,2026-11-11,2026-11-19,60,65,high,completed,2026-11-17,synthetic
+T-U001-DM-05,U001,DM,DM-T05,assignment,Assignment: Principal Component Analysis,2026-11-03,2026-11-17,40,35,high,completed,2026-11-17,synthetic
+T-U001-DM-06,U001,DM,DM-T04,practice,Practice: Apriori Association Rules,2026-10-22,2026-10-27,25,25,medium,completed,2026-10-26,synthetic
+T-U001-DM-07,U001,DM,DM-T06,reading,Reading: Anomaly Detection,2026-10-11,2026-10-15,40,45,high,completed,2026-10-15,synthetic
+T-U001-DM-08,U001,DM,DM-T05,practice,Practice: Principal Component Analysis,2026-10-10,2026-10-14,90,95,high,completed,2026-10-12,synthetic
+T-U001-DM-09,U001,DM,DM-T02,revision,Revision: K-Means Clustering,2026-11-19,2026-12-02,40,45,medium,not_started,,synthetic
+T-U001-DM-10,U001,DM,DM-T01,reading,Reading: Exploratory Data Analysis,2026-10-31,2026-11-11,150,165,low,in_progress,,synthetic
+T-U001-DM-11,U001,DM,DM-T02,reading,Reading: K-Means Clustering,2026-10-09,2026-10-15,25,20,low,completed,2026-10-13,synthetic
+T-U001-DM-12,U001,DM,DM-T05,reading,Reading: Principal Component Analysis,2026-11-06,2026-11-18,25,30,medium,completed,2026-11-17,synthetic
+T-U001-RS-01,U001,RS,RS-T05,assignment,Assignment: Recommendation Evaluation,2026-10-15,2026-10-24,60,60,low,not_started,,synthetic
+T-U001-RS-02,U001,RS,RS-T05,revision,Revision: Recommendation Evaluation,2026-10-27,2026-11-01,120,130,low,completed,2026-11-01,synthetic
+T-U001-RS-03,U001,RS,RS-T06,practice,Practice: Cold Start,2026-11-01,2026-11-10,25,25,high,in_progress,,synthetic
+T-U001-RS-04,U001,RS,RS-T01,assignment,Assignment: Content-Based Filtering,2026-10-12,2026-10-20,150,180,low,completed,2026-10-20,synthetic
+T-U001-RS-05,U001,RS,RS-T02,practice,Practice: TF-IDF and Cosine Similarity,2026-11-08,2026-11-17,75,85,low,not_started,,synthetic
+T-U001-RS-06,U001,RS,RS-T04,reading,Reading: Hybrid Recommendation,2026-11-08,2026-11-15,120,140,low,completed,2026-11-13,synthetic
+T-U001-RS-07,U001,RS,RS-T02,assignment,Assignment: TF-IDF and Cosine Similarity,2026-10-18,2026-10-21,120,100,high,not_started,,synthetic
+T-U002-DM-01,U002,DM,DM-T01,revision,Revision: Exploratory Data Analysis,2026-10-09,2026-10-20,150,135,low,completed,2026-10-19,synthetic
+T-U002-DM-02,U002,DM,DM-T01,assignment,Assignment: Exploratory Data Analysis,2026-10-26,2026-11-02,150,165,high,completed,2026-11-02,synthetic
+T-U002-DM-03,U002,DM,DM-T02,practice,Practice: K-Means Clustering,2026-11-05,2026-11-15,120,135,high,completed,2026-11-15,synthetic
+T-U002-DM-04,U002,DM,DM-T06,assignment,Assignment: Anomaly Detection,2026-09-28,2026-10-06,120,135,low,completed,2026-10-04,synthetic
+T-U002-DM-05,U002,DM,DM-T05,revision,Revision: Principal Component Analysis,2026-10-26,2026-11-06,150,165,low,completed,2026-11-05,synthetic
+T-U002-DM-06,U002,DM,DM-T01,assignment,Assignment: Exploratory Data Analysis,2026-10-03,2026-10-13,75,75,high,completed,2026-10-13,synthetic
+T-U002-DM-07,U002,DM,DM-T06,reading,Reading: Anomaly Detection,2026-11-14,2026-11-21,120,115,medium,completed,2026-11-21,synthetic
+T-U002-DM-08,U002,DM,DM-T04,assignment,Assignment: Apriori Association Rules,2026-10-16,2026-10-22,40,35,low,completed,2026-10-22,synthetic
+T-U002-DM-09,U002,DM,DM-T01,practice,Practice: Exploratory Data Analysis,2026-10-09,2026-10-20,150,150,high,completed,2026-10-20,synthetic
+T-U002-DM-10,U002,DM,DM-T04,assignment,Assignment: Apriori Association Rules,2026-10-31,2026-11-09,25,30,medium,completed,2026-11-07,synthetic
+T-U002-DM-11,U002,DM,DM-T03,revision,Revision: DBSCAN,2026-10-03,2026-10-12,150,185,medium,completed,2026-10-10,synthetic
+T-U002-DM-12,U002,DM,DM-T06,practice,Practice: Anomaly Detection,2026-10-10,2026-10-17,60,70,medium,completed,2026-10-15,synthetic
+T-U002-RS-01,U002,RS,RS-T04,revision,Revision: Hybrid Recommendation,2026-11-10,2026-11-13,60,60,medium,completed,2026-11-11,synthetic
+T-U002-RS-02,U002,RS,RS-T02,practice,Practice: TF-IDF and Cosine Similarity,2026-10-13,2026-10-24,75,95,high,completed,2026-10-22,synthetic
+T-U002-RS-03,U002,RS,RS-T01,practice,Practice: Content-Based Filtering,2026-09-30,2026-10-12,40,35,high,completed,2026-10-10,synthetic
+T-U002-RS-04,U002,RS,RS-T01,revision,Revision: Content-Based Filtering,2026-10-17,2026-10-31,120,115,high,completed,2026-10-30,synthetic
+T-U002-RS-05,U002,RS,RS-T05,reading,Reading: Recommendation Evaluation,2026-11-01,2026-11-08,75,75,medium,completed,2026-11-08,synthetic
+T-U002-RS-06,U002,RS,RS-T01,assignment,Assignment: Content-Based Filtering,2026-11-13,2026-11-19,120,130,low,completed,2026-11-17,synthetic
+T-U002-RS-07,U002,RS,RS-T05,assignment,Assignment: Recommendation Evaluation,2026-10-29,2026-11-01,90,75,medium,completed,2026-10-31,synthetic
+T-U002-RS-08,U002,RS,RS-T01,practice,Practice: Content-Based Filtering,2026-11-05,2026-11-10,25,25,high,completed,2026-11-09,synthetic
+T-U002-RS-09,U002,RS,RS-T03,reading,Reading: Collaborative Filtering,2026-11-19,2026-11-21,60,55,high,not_started,,synthetic
+T-U002-RS-10,U002,RS,RS-T06,reading,Reading: Cold Start,2026-11-15,2026-11-18,150,160,low,completed,2026-11-17,synthetic
+T-U002-RS-11,U002,RS,RS-T01,assignment,Assignment: Content-Based Filtering,2026-10-05,2026-10-16,40,50,medium,completed,2026-10-16,synthetic
+T-U002-RS-12,U002,RS,RS-T06,practice,Practice: Cold Start,2026-10-10,2026-10-16,90,95,high,completed,2026-10-15,synthetic
+T-U002-RS-13,U002,RS,RS-T06,assignment,Assignment: Cold Start,2026-10-23,2026-11-06,75,80,low,completed,2026-11-05,synthetic
+T-U003-DM-01,U003,DM,DM-T04,practice,Practice: Apriori Association Rules,2026-10-27,2026-11-10,40,35,high,not_started,,synthetic
+T-U003-DM-02,U003,DM,DM-T03,practice,Practice: DBSCAN,2026-10-08,2026-10-15,60,70,low,completed,2026-10-13,synthetic
+T-U003-DM-03,U003,DM,DM-T01,assignment,Assignment: Exploratory Data Analysis,2026-10-18,2026-11-01,150,145,medium,completed,2026-11-01,synthetic
+T-U003-DM-04,U003,DM,DM-T05,assignment,Assignment: Principal Component Analysis,2026-11-11,2026-11-13,120,115,low,completed,2026-11-11,synthetic
+T-U003-DM-05,U003,DM,DM-T06,assignment,Assignment: Anomaly Detection,2026-11-03,2026-11-09,150,165,medium,completed,2026-11-07,synthetic
+T-U003-DM-06,U003,DM,DM-T03,revision,Revision: DBSCAN,2026-10-04,2026-10-08,120,150,low,completed,2026-10-06,synthetic
+T-U003-DM-07,U003,DM,DM-T03,assignment,Assignment: DBSCAN,2026-10-22,2026-10-31,60,70,high,completed,2026-10-31,synthetic
+T-U003-DM-08,U003,DM,DM-T01,revision,Revision: Exploratory Data Analysis,2026-09-27,2026-10-01,60,70,medium,completed,2026-10-01,synthetic
+T-U003-DM-09,U003,DM,DM-T03,revision,Revision: DBSCAN,2026-09-29,2026-10-03,75,95,high,completed,2026-10-02,synthetic
+T-U003-DM-10,U003,DM,DM-T01,practice,Practice: Exploratory Data Analysis,2026-11-12,2026-11-14,150,165,low,completed,2026-11-13,synthetic
+T-U003-DM-11,U003,DM,DM-T04,assignment,Assignment: Apriori Association Rules,2026-09-28,2026-10-10,25,25,high,not_started,,synthetic
+T-U003-DM-12,U003,DM,DM-T06,practice,Practice: Anomaly Detection,2026-10-19,2026-10-30,75,75,high,completed,2026-10-29,synthetic
+T-U003-RS-01,U003,RS,RS-T01,revision,Revision: Content-Based Filtering,2026-10-28,2026-11-05,40,45,high,completed,2026-11-03,synthetic
+T-U003-RS-02,U003,RS,RS-T03,practice,Practice: Collaborative Filtering,2026-10-05,2026-10-14,75,90,medium,completed,2026-10-12,synthetic
+T-U003-RS-03,U003,RS,RS-T03,practice,Practice: Collaborative Filtering,2026-10-16,2026-10-21,75,80,medium,not_started,,synthetic
+T-U003-RS-04,U003,RS,RS-T05,practice,Practice: Recommendation Evaluation,2026-10-06,2026-10-15,120,130,medium,completed,2026-10-13,synthetic
+T-U003-RS-05,U003,RS,RS-T02,practice,Practice: TF-IDF and Cosine Similarity,2026-10-19,2026-10-27,25,30,low,completed,2026-10-27,synthetic
+T-U003-RS-06,U003,RS,RS-T06,practice,Practice: Cold Start,2026-11-12,2026-11-22,120,110,high,not_started,,synthetic
+T-U003-RS-07,U003,RS,RS-T04,assignment,Assignment: Hybrid Recommendation,2026-11-18,2026-11-22,90,85,medium,completed,2026-11-21,synthetic
+T-U003-RS-08,U003,RS,RS-T03,assignment,Assignment: Collaborative Filtering,2026-10-31,2026-11-12,75,90,high,completed,2026-11-12,synthetic
+T-U003-RS-09,U003,RS,RS-T01,assignment,Assignment: Content-Based Filtering,2026-10-16,2026-10-24,120,135,high,completed,2026-10-23,synthetic
+T-U003-RS-10,U003,RS,RS-T05,reading,Reading: Recommendation Evaluation,2026-10-08,2026-10-17,40,35,high,completed,2026-10-16,synthetic
+T-U003-RS-11,U003,RS,RS-T03,assignment,Assignment: Collaborative Filtering,2026-10-12,2026-10-14,60,65,medium,completed,2026-10-14,synthetic
+T-U003-RS-12,U003,RS,RS-T03,revision,Revision: Collaborative Filtering,2026-10-23,2026-10-25,60,70,low,completed,2026-10-25,synthetic
+T-U003-RS-13,U003,RS,RS-T04,reading,Reading: Hybrid Recommendation,2026-11-09,2026-11-21,60,60,medium,not_started,,synthetic
+T-U004-DM-01,U004,DM,DM-T05,reading,Reading: Principal Component Analysis,2026-10-21,2026-10-28,120,150,low,completed,2026-10-28,synthetic
+T-U004-DM-02,U004,DM,DM-T01,practice,Practice: Exploratory Data Analysis,2026-10-27,2026-11-02,120,130,low,completed,2026-11-01,synthetic
+T-U004-DM-03,U004,DM,DM-T01,practice,Practice: Exploratory Data Analysis,2026-11-08,2026-11-21,90,105,medium,completed,2026-11-21,synthetic
+T-U004-DM-04,U004,DM,DM-T02,reading,Reading: K-Means Clustering,2026-10-12,2026-10-17,60,65,low,completed,2026-10-17,synthetic
+T-U004-DM-05,U004,DM,DM-T04,practice,Practice: Apriori Association Rules,2026-10-10,2026-10-20,90,85,high,completed,2026-10-20,synthetic
+T-U004-DM-06,U004,DM,DM-T06,reading,Reading: Anomaly Detection,2026-10-11,2026-10-15,150,160,medium,completed,2026-10-15,synthetic
+T-U004-DM-07,U004,DM,DM-T02,assignment,Assignment: K-Means Clustering,2026-11-05,2026-11-15,40,40,low,completed,2026-11-15,synthetic
+T-U004-DM-08,U004,DM,DM-T02,practice,Practice: K-Means Clustering,2026-10-05,2026-10-18,120,105,low,completed,2026-10-17,synthetic
+T-U004-DM-09,U004,DM,DM-T05,practice,Practice: Principal Component Analysis,2026-11-13,2026-11-25,90,85,high,completed,2026-11-23,synthetic
+T-U004-DM-10,U004,DM,DM-T02,reading,Reading: K-Means Clustering,2026-11-08,2026-11-16,40,45,medium,completed,2026-11-14,synthetic
+T-U004-DM-11,U004,DM,DM-T03,practice,Practice: DBSCAN,2026-10-07,2026-10-19,90,95,high,completed,2026-10-17,synthetic
+T-U004-DM-12,U004,DM,DM-T04,revision,Revision: Apriori Association Rules,2026-11-17,2026-11-19,120,140,high,not_started,,synthetic
+T-U004-DM-13,U004,DM,DM-T01,assignment,Assignment: Exploratory Data Analysis,2026-10-14,2026-10-27,75,75,low,completed,2026-10-26,synthetic
+T-U004-RS-01,U004,RS,RS-T04,reading,Reading: Hybrid Recommendation,2026-10-28,2026-11-09,90,95,low,completed,2026-11-07,synthetic
+T-U004-RS-02,U004,RS,RS-T02,practice,Practice: TF-IDF and Cosine Similarity,2026-10-18,2026-10-25,25,30,high,completed,2026-10-23,synthetic
+T-U004-RS-03,U004,RS,RS-T04,reading,Reading: Hybrid Recommendation,2026-10-01,2026-10-10,60,60,medium,completed,2026-10-10,synthetic
+T-U004-RS-04,U004,RS,RS-T04,practice,Practice: Hybrid Recommendation,2026-10-29,2026-11-09,40,45,low,completed,2026-11-09,synthetic
+T-U004-RS-05,U004,RS,RS-T04,assignment,Assignment: Hybrid Recommendation,2026-10-05,2026-10-17,120,105,medium,not_started,,synthetic
+T-U004-RS-06,U004,RS,RS-T04,practice,Practice: Hybrid Recommendation,2026-10-09,2026-10-16,75,65,high,completed,2026-10-14,synthetic
+T-U004-RS-07,U004,RS,RS-T05,revision,Revision: Recommendation Evaluation,2026-10-05,2026-10-14,120,110,high,completed,2026-10-12,synthetic
+T-U004-RS-08,U004,RS,RS-T04,practice,Practice: Hybrid Recommendation,2026-09-26,2026-09-28,90,110,low,completed,2026-09-26,synthetic
+T-U004-RS-09,U004,RS,RS-T01,practice,Practice: Content-Based Filtering,2026-10-17,2026-10-24,90,100,low,completed,2026-10-22,synthetic
+T-U004-RS-10,U004,RS,RS-T06,practice,Practice: Cold Start,2026-10-06,2026-10-11,25,20,low,completed,2026-10-11,synthetic
+T-U004-RS-11,U004,RS,RS-T01,revision,Revision: Content-Based Filtering,2026-10-09,2026-10-17,75,80,low,completed,2026-10-16,synthetic
+T-U004-RS-12,U004,RS,RS-T03,assignment,Assignment: Collaborative Filtering,2026-10-21,2026-10-28,40,40,medium,completed,2026-10-28,synthetic
+T-U004-RS-13,U004,RS,RS-T03,reading,Reading: Collaborative Filtering,2026-10-07,2026-10-09,150,150,low,completed,2026-10-07,synthetic
+T-U005-DM-01,U005,DM,DM-T03,assignment,Assignment: DBSCAN,2026-09-30,2026-10-08,60,55,low,completed,2026-10-08,synthetic
+T-U005-DM-02,U005,DM,DM-T03,revision,Revision: DBSCAN,2026-10-05,2026-10-11,25,30,medium,completed,2026-10-11,synthetic
+T-U005-DM-03,U005,DM,DM-T05,revision,Revision: Principal Component Analysis,2026-10-28,2026-11-06,75,65,medium,not_started,,synthetic
+T-U005-DM-04,U005,DM,DM-T05,assignment,Assignment: Principal Component Analysis,2026-10-03,2026-10-09,25,30,low,completed,2026-10-08,synthetic
+T-U005-DM-05,U005,DM,DM-T04,assignment,Assignment: Apriori Association Rules,2026-10-02,2026-10-06,60,60,medium,completed,2026-10-04,synthetic
+T-U005-DM-06,U005,DM,DM-T01,practice,Practice: Exploratory Data Analysis,2026-11-11,2026-11-20,90,100,high,completed,2026-11-20,synthetic
+T-U005-DM-07,U005,DM,DM-T05,practice,Practice: Principal Component Analysis,2026-10-30,2026-11-10,90,105,low,not_started,,synthetic
+T-U005-DM-08,U005,DM,DM-T03,practice,Practice: DBSCAN,2026-10-15,2026-10-24,150,160,high,in_progress,,synthetic
+T-U005-DM-09,U005,DM,DM-T04,practice,Practice: Apriori Association Rules,2026-11-09,2026-11-15,40,45,medium,completed,2026-11-14,synthetic
+T-U005-DM-10,U005,DM,DM-T03,practice,Practice: DBSCAN,2026-11-06,2026-11-11,75,65,low,completed,2026-11-11,synthetic
+T-U005-DM-11,U005,DM,DM-T02,practice,Practice: K-Means Clustering,2026-10-02,2026-10-15,40,45,high,completed,2026-10-15,synthetic
+T-U005-DM-12,U005,DM,DM-T04,revision,Revision: Apriori Association Rules,2026-11-10,2026-11-18,120,130,low,not_started,,synthetic
+T-U005-RS-01,U005,RS,RS-T06,assignment,Assignment: Cold Start,2026-11-01,2026-11-05,75,90,medium,not_started,,synthetic
+T-U005-RS-02,U005,RS,RS-T03,revision,Revision: Collaborative Filtering,2026-09-30,2026-10-05,75,65,high,not_started,,synthetic
+T-U005-RS-03,U005,RS,RS-T03,practice,Practice: Collaborative Filtering,2026-10-09,2026-10-18,40,40,medium,completed,2026-10-18,synthetic
+T-U005-RS-04,U005,RS,RS-T02,assignment,Assignment: TF-IDF and Cosine Similarity,2026-10-09,2026-10-16,150,145,medium,in_progress,,synthetic
+T-U005-RS-05,U005,RS,RS-T04,assignment,Assignment: Hybrid Recommendation,2026-09-26,2026-10-10,120,125,medium,completed,2026-10-08,synthetic
+T-U005-RS-06,U005,RS,RS-T01,revision,Revision: Content-Based Filtering,2026-09-29,2026-10-10,60,55,medium,completed,2026-10-09,synthetic
+T-U005-RS-07,U005,RS,RS-T05,revision,Revision: Recommendation Evaluation,2026-10-26,2026-11-06,75,95,medium,completed,2026-11-04,synthetic
+T-U005-RS-08,U005,RS,RS-T06,assignment,Assignment: Cold Start,2026-10-07,2026-10-12,120,145,high,completed,2026-10-11,synthetic
+T-U005-RS-09,U005,RS,RS-T03,revision,Revision: Collaborative Filtering,2026-10-29,2026-11-04,120,120,low,not_started,,synthetic
+T-U006-DM-01,U006,DM,DM-T06,assignment,Assignment: Anomaly Detection,2026-10-15,2026-10-19,90,95,high,in_progress,,synthetic
+T-U006-DM-02,U006,DM,DM-T02,revision,Revision: K-Means Clustering,2026-10-18,2026-10-22,40,40,high,not_started,,synthetic
+T-U006-DM-03,U006,DM,DM-T03,practice,Practice: DBSCAN,2026-10-16,2026-10-26,90,95,high,in_progress,,synthetic
+T-U006-DM-04,U006,DM,DM-T01,revision,Revision: Exploratory Data Analysis,2026-09-28,2026-10-07,75,75,medium,not_started,,synthetic
+T-U006-DM-05,U006,DM,DM-T02,revision,Revision: K-Means Clustering,2026-10-09,2026-10-13,120,150,medium,completed,2026-10-11,synthetic
+T-U006-DM-06,U006,DM,DM-T02,revision,Revision: K-Means Clustering,2026-11-01,2026-11-04,150,155,medium,completed,2026-11-02,synthetic
+T-U006-DM-07,U006,DM,DM-T01,practice,Practice: Exploratory Data Analysis,2026-11-16,2026-11-19,90,85,medium,completed,2026-11-19,synthetic
+T-U006-DM-08,U006,DM,DM-T05,practice,Practice: Principal Component Analysis,2026-10-20,2026-10-27,150,165,medium,completed,2026-10-26,synthetic
+T-U006-DM-09,U006,DM,DM-T05,assignment,Assignment: Principal Component Analysis,2026-11-07,2026-11-20,120,135,low,completed,2026-11-18,synthetic
+T-U006-DM-10,U006,DM,DM-T06,assignment,Assignment: Anomaly Detection,2026-11-14,2026-11-26,120,145,medium,in_progress,,synthetic
+T-U006-DM-11,U006,DM,DM-T04,assignment,Assignment: Apriori Association Rules,2026-10-27,2026-11-06,60,60,high,completed,2026-11-04,synthetic
+T-U006-DM-12,U006,DM,DM-T01,revision,Revision: Exploratory Data Analysis,2026-10-14,2026-10-27,90,85,low,not_started,,synthetic
+T-U006-RS-01,U006,RS,RS-T04,revision,Revision: Hybrid Recommendation,2026-11-18,2026-11-24,60,75,high,completed,2026-11-23,synthetic
+T-U006-RS-02,U006,RS,RS-T03,assignment,Assignment: Collaborative Filtering,2026-11-01,2026-11-12,90,95,medium,completed,2026-11-11,synthetic
+T-U006-RS-03,U006,RS,RS-T04,reading,Reading: Hybrid Recommendation,2026-10-30,2026-11-10,90,75,high,completed,2026-11-10,synthetic
+T-U006-RS-04,U006,RS,RS-T06,practice,Practice: Cold Start,2026-11-05,2026-11-18,90,80,low,not_started,,synthetic
+T-U006-RS-05,U006,RS,RS-T01,assignment,Assignment: Content-Based Filtering,2026-11-15,2026-11-25,60,50,medium,completed,2026-11-25,synthetic
+T-U006-RS-06,U006,RS,RS-T03,reading,Reading: Collaborative Filtering,2026-11-19,2026-11-26,75,80,high,not_started,,synthetic
+T-U006-RS-07,U006,RS,RS-T01,revision,Revision: Content-Based Filtering,2026-09-28,2026-10-08,120,130,medium,completed,2026-10-08,synthetic
+T-U006-RS-08,U006,RS,RS-T01,reading,Reading: Content-Based Filtering,2026-11-09,2026-11-18,90,85,low,not_started,,synthetic
+T-U006-RS-09,U006,RS,RS-T01,practice,Practice: Content-Based Filtering,2026-10-27,2026-11-10,150,150,high,completed,2026-11-10,synthetic
+T-U006-RS-10,U006,RS,RS-T04,reading,Reading: Hybrid Recommendation,2026-11-14,2026-11-22,120,125,medium,completed,2026-11-20,synthetic
+T-U007-DM-01,U007,DM,DM-T05,practice,Practice: Principal Component Analysis,2026-10-18,2026-10-25,120,150,low,completed,2026-10-24,synthetic
+T-U007-DM-02,U007,DM,DM-T03,revision,Revision: DBSCAN,2026-10-03,2026-10-11,150,145,high,not_started,,synthetic
+T-U007-DM-03,U007,DM,DM-T06,assignment,Assignment: Anomaly Detection,2026-09-27,2026-10-05,120,130,medium,completed,2026-10-05,synthetic
+T-U007-DM-04,U007,DM,DM-T03,practice,Practice: DBSCAN,2026-09-27,2026-10-05,150,160,medium,completed,2026-10-04,synthetic
+T-U007-DM-05,U007,DM,DM-T02,assignment,Assignment: K-Means Clustering,2026-10-29,2026-11-06,25,20,high,completed,2026-11-05,synthetic
+T-U007-DM-06,U007,DM,DM-T04,reading,Reading: Apriori Association Rules,2026-10-29,2026-11-04,25,25,low,in_progress,,synthetic
+T-U007-DM-07,U007,DM,DM-T04,assignment,Assignment: Apriori Association Rules,2026-10-24,2026-11-07,25,20,high,completed,2026-11-06,synthetic
+T-U007-DM-08,U007,DM,DM-T01,revision,Revision: Exploratory Data Analysis,2026-10-07,2026-10-21,25,30,medium,completed,2026-10-21,synthetic
+T-U007-DM-09,U007,DM,DM-T03,practice,Practice: DBSCAN,2026-10-01,2026-10-08,40,50,medium,not_started,,synthetic
+T-U007-DM-10,U007,DM,DM-T05,reading,Reading: Principal Component Analysis,2026-10-26,2026-11-04,150,135,medium,completed,2026-11-02,synthetic
+T-U007-DM-11,U007,DM,DM-T05,assignment,Assignment: Principal Component Analysis,2026-11-18,2026-11-26,60,75,low,completed,2026-11-26,synthetic
+T-U007-RS-01,U007,RS,RS-T02,practice,Practice: TF-IDF and Cosine Similarity,2026-09-26,2026-10-02,60,70,medium,in_progress,,synthetic
+T-U007-RS-02,U007,RS,RS-T05,reading,Reading: Recommendation Evaluation,2026-10-03,2026-10-08,90,105,medium,in_progress,,synthetic
+T-U007-RS-03,U007,RS,RS-T02,reading,Reading: TF-IDF and Cosine Similarity,2026-11-18,2026-11-26,25,20,low,completed,2026-11-24,synthetic
+T-U007-RS-04,U007,RS,RS-T05,assignment,Assignment: Recommendation Evaluation,2026-10-11,2026-10-15,75,85,low,completed,2026-10-13,synthetic
+T-U007-RS-05,U007,RS,RS-T06,revision,Revision: Cold Start,2026-11-09,2026-11-15,60,50,low,completed,2026-11-15,synthetic
+T-U007-RS-06,U007,RS,RS-T03,reading,Reading: Collaborative Filtering,2026-10-16,2026-10-18,90,90,low,not_started,,synthetic
+T-U007-RS-07,U007,RS,RS-T01,revision,Revision: Content-Based Filtering,2026-10-10,2026-10-19,90,80,high,in_progress,,synthetic
+T-U007-RS-08,U007,RS,RS-T03,assignment,Assignment: Collaborative Filtering,2026-10-02,2026-10-10,150,135,low,not_started,,synthetic
+T-U007-RS-09,U007,RS,RS-T04,revision,Revision: Hybrid Recommendation,2026-10-14,2026-10-27,25,25,medium,completed,2026-10-26,synthetic
+T-U007-RS-10,U007,RS,RS-T02,reading,Reading: TF-IDF and Cosine Similarity,2026-10-20,2026-10-24,150,130,medium,completed,2026-10-24,synthetic
+T-U007-RS-11,U007,RS,RS-T05,revision,Revision: Recommendation Evaluation,2026-10-09,2026-10-21,60,60,low,completed,2026-10-20,synthetic
+T-U008-DM-01,U008,DM,DM-T03,assignment,Assignment: DBSCAN,2026-10-15,2026-10-25,60,70,high,completed,2026-10-23,synthetic
+T-U008-DM-02,U008,DM,DM-T04,reading,Reading: Apriori Association Rules,2026-11-01,2026-11-14,75,85,low,completed,2026-11-12,synthetic
+T-U008-DM-03,U008,DM,DM-T04,assignment,Assignment: Apriori Association Rules,2026-10-05,2026-10-11,60,70,low,completed,2026-10-11,synthetic
+T-U008-DM-04,U008,DM,DM-T04,practice,Practice: Apriori Association Rules,2026-10-28,2026-11-09,120,105,high,completed,2026-11-09,synthetic
+T-U008-DM-05,U008,DM,DM-T06,practice,Practice: Anomaly Detection,2026-10-15,2026-10-26,90,80,low,completed,2026-10-24,synthetic
+T-U008-DM-06,U008,DM,DM-T04,reading,Reading: Apriori Association Rules,2026-11-15,2026-11-19,25,30,high,completed,2026-11-17,synthetic
+T-U008-DM-07,U008,DM,DM-T04,practice,Practice: Apriori Association Rules,2026-11-12,2026-11-24,90,95,high,completed,2026-11-22,synthetic
+T-U008-RS-01,U008,RS,RS-T03,practice,Practice: Collaborative Filtering,2026-09-27,2026-10-01,60,55,high,completed,2026-09-29,synthetic
+T-U008-RS-02,U008,RS,RS-T01,reading,Reading: Content-Based Filtering,2026-09-25,2026-09-30,150,150,high,completed,2026-09-29,synthetic
+T-U008-RS-03,U008,RS,RS-T03,practice,Practice: Collaborative Filtering,2026-10-04,2026-10-15,90,95,medium,completed,2026-10-15,synthetic
+T-U008-RS-04,U008,RS,RS-T05,practice,Practice: Recommendation Evaluation,2026-10-14,2026-10-25,60,55,low,completed,2026-10-23,synthetic
+T-U008-RS-05,U008,RS,RS-T06,reading,Reading: Cold Start,2026-10-13,2026-10-21,60,55,medium,completed,2026-10-19,synthetic
+T-U008-RS-06,U008,RS,RS-T04,revision,Revision: Hybrid Recommendation,2026-10-03,2026-10-10,120,120,high,completed,2026-10-08,synthetic
+T-U008-RS-07,U008,RS,RS-T03,assignment,Assignment: Collaborative Filtering,2026-10-24,2026-10-31,90,80,medium,completed,2026-10-29,synthetic
+T-U008-RS-08,U008,RS,RS-T04,revision,Revision: Hybrid Recommendation,2026-10-10,2026-10-21,40,35,high,completed,2026-10-19,synthetic
+T-U008-RS-09,U008,RS,RS-T03,reading,Reading: Collaborative Filtering,2026-10-08,2026-10-12,90,90,low,completed,2026-10-12,synthetic
+T-U008-RS-10,U008,RS,RS-T02,revision,Revision: TF-IDF and Cosine Similarity,2026-10-15,2026-10-28,75,65,low,completed,2026-10-26,synthetic
+T-U008-RS-11,U008,RS,RS-T03,practice,Practice: Collaborative Filtering,2026-11-20,2026-11-24,75,75,low,completed,2026-11-24,synthetic
+T-U008-RS-12,U008,RS,RS-T01,reading,Reading: Content-Based Filtering,2026-11-15,2026-11-27,40,35,medium,completed,2026-11-26,synthetic
+T-U009-DB-01,U009,DB,DB-T04,assignment,Assignment: Transactions,2026-10-20,2026-10-25,75,90,low,not_started,,synthetic
+T-U009-DB-02,U009,DB,DB-T04,practice,Practice: Transactions,2026-10-25,2026-11-04,150,145,high,not_started,,synthetic
+T-U009-DB-03,U009,DB,DB-T05,revision,Revision: Query Optimization,2026-11-20,2026-11-30,60,75,medium,not_started,,synthetic
+T-U009-DB-04,U009,DB,DB-T04,revision,Revision: Transactions,2026-10-16,2026-10-25,120,135,medium,in_progress,,synthetic
+T-U009-DB-05,U009,DB,DB-T04,revision,Revision: Transactions,2026-11-12,2026-11-16,40,40,low,not_started,,synthetic
+T-U009-DB-06,U009,DB,DB-T04,reading,Reading: Transactions,2026-10-21,2026-10-30,120,125,low,in_progress,,synthetic
+T-U009-DB-07,U009,DB,DB-T01,assignment,Assignment: Relational Modeling,2026-10-11,2026-10-19,150,185,high,not_started,,synthetic
+T-U009-RS-01,U009,RS,RS-T06,revision,Revision: Cold Start,2026-11-16,2026-11-22,75,90,low,in_progress,,synthetic
+T-U009-RS-02,U009,RS,RS-T01,assignment,Assignment: Content-Based Filtering,2026-09-27,2026-10-06,40,35,medium,completed,2026-10-05,synthetic
+T-U009-RS-03,U009,RS,RS-T06,practice,Practice: Cold Start,2026-09-29,2026-10-08,40,40,high,completed,2026-10-07,synthetic
+T-U009-RS-04,U009,RS,RS-T06,practice,Practice: Cold Start,2026-10-07,2026-10-15,90,85,low,completed,2026-10-13,synthetic
+T-U009-RS-05,U009,RS,RS-T01,assignment,Assignment: Content-Based Filtering,2026-10-12,2026-10-19,40,50,high,completed,2026-10-17,synthetic
+T-U009-RS-06,U009,RS,RS-T05,revision,Revision: Recommendation Evaluation,2026-09-28,2026-10-12,75,90,medium,not_started,,synthetic
+T-U009-RS-07,U009,RS,RS-T06,revision,Revision: Cold Start,2026-09-27,2026-10-05,75,80,low,completed,2026-10-04,synthetic
+T-U009-RS-08,U009,RS,RS-T02,reading,Reading: TF-IDF and Cosine Similarity,2026-10-31,2026-11-02,60,55,medium,in_progress,,synthetic
+T-U009-RS-09,U009,RS,RS-T04,assignment,Assignment: Hybrid Recommendation,2026-10-23,2026-11-06,25,30,high,completed,2026-11-05,synthetic
+T-U009-RS-10,U009,RS,RS-T01,assignment,Assignment: Content-Based Filtering,2026-10-31,2026-11-08,90,85,medium,not_started,,synthetic
+T-U009-RS-11,U009,RS,RS-T06,assignment,Assignment: Cold Start,2026-10-05,2026-10-12,150,160,high,completed,2026-10-10,synthetic
+T-U009-RS-12,U009,RS,RS-T04,revision,Revision: Hybrid Recommendation,2026-09-27,2026-10-10,60,55,high,completed,2026-10-08,synthetic
+T-U010-ML-01,U010,ML,ML-T05,assignment,Assignment: Feature Engineering,2026-10-25,2026-10-29,150,160,medium,completed,2026-10-28,synthetic
+T-U010-ML-02,U010,ML,ML-T06,reading,Reading: Model Metrics,2026-10-01,2026-10-03,60,55,high,completed,2026-10-03,synthetic
+T-U010-ML-03,U010,ML,ML-T01,revision,Revision: Train-Test Split,2026-10-19,2026-11-01,120,150,medium,completed,2026-10-31,synthetic
+T-U010-ML-04,U010,ML,ML-T04,practice,Practice: Gradient Boosting,2026-10-21,2026-10-25,25,30,medium,completed,2026-10-23,synthetic
+T-U010-ML-05,U010,ML,ML-T02,revision,Revision: Logistic Regression,2026-10-08,2026-10-14,75,90,medium,not_started,,synthetic
+T-U010-ML-06,U010,ML,ML-T02,practice,Practice: Logistic Regression,2026-10-07,2026-10-14,150,155,low,completed,2026-10-13,synthetic
+T-U010-ML-07,U010,ML,ML-T04,assignment,Assignment: Gradient Boosting,2026-10-10,2026-10-18,40,35,low,in_progress,,synthetic
+T-U010-ML-08,U010,ML,ML-T03,practice,Practice: Random Forest,2026-10-20,2026-10-29,75,85,high,completed,2026-10-29,synthetic
+T-U010-ML-09,U010,ML,ML-T06,practice,Practice: Model Metrics,2026-10-03,2026-10-14,120,145,medium,completed,2026-10-13,synthetic
+T-U010-ML-10,U010,ML,ML-T01,reading,Reading: Train-Test Split,2026-10-12,2026-10-16,150,140,high,completed,2026-10-15,synthetic
+T-U010-ML-11,U010,ML,ML-T02,assignment,Assignment: Logistic Regression,2026-10-27,2026-11-05,40,45,high,completed,2026-11-04,synthetic
+T-U010-ML-12,U010,ML,ML-T05,revision,Revision: Feature Engineering,2026-10-27,2026-10-30,75,80,medium,not_started,,synthetic
+T-U010-ML-13,U010,ML,ML-T03,revision,Revision: Random Forest,2026-09-30,2026-10-09,60,55,high,not_started,,synthetic
+T-U010-RS-01,U010,RS,RS-T02,assignment,Assignment: TF-IDF and Cosine Similarity,2026-10-19,2026-10-29,90,105,medium,completed,2026-10-28,synthetic
+T-U010-RS-02,U010,RS,RS-T03,reading,Reading: Collaborative Filtering,2026-10-01,2026-10-05,150,135,high,completed,2026-10-03,synthetic
+T-U010-RS-03,U010,RS,RS-T06,reading,Reading: Cold Start,2026-11-11,2026-11-23,150,170,low,in_progress,,synthetic
+T-U010-RS-04,U010,RS,RS-T03,reading,Reading: Collaborative Filtering,2026-11-14,2026-11-16,150,150,medium,in_progress,,synthetic
+T-U010-RS-05,U010,RS,RS-T05,revision,Revision: Recommendation Evaluation,2026-10-03,2026-10-06,150,170,high,completed,2026-10-06,synthetic
+T-U010-RS-06,U010,RS,RS-T03,revision,Revision: Collaborative Filtering,2026-11-09,2026-11-22,60,50,high,completed,2026-11-21,synthetic
+T-U010-RS-07,U010,RS,RS-T02,reading,Reading: TF-IDF and Cosine Similarity,2026-10-31,2026-11-07,60,60,high,completed,2026-11-07,synthetic
+T-U010-RS-08,U010,RS,RS-T03,revision,Revision: Collaborative Filtering,2026-10-11,2026-10-23,25,30,low,completed,2026-10-23,synthetic
+T-U010-DM-01,U010,DM,DM-T05,revision,Revision: Principal Component Analysis,2026-10-10,2026-10-23,150,140,medium,completed,2026-10-21,synthetic
+T-U010-DM-02,U010,DM,DM-T03,practice,Practice: DBSCAN,2026-11-14,2026-11-18,25,30,medium,completed,2026-11-17,synthetic
+T-U010-DM-03,U010,DM,DM-T02,reading,Reading: K-Means Clustering,2026-10-20,2026-10-30,90,100,high,completed,2026-10-29,synthetic
+T-U010-DM-04,U010,DM,DM-T06,assignment,Assignment: Anomaly Detection,2026-11-04,2026-11-18,60,65,high,not_started,,synthetic
+T-U010-DM-05,U010,DM,DM-T04,practice,Practice: Apriori Association Rules,2026-10-27,2026-10-31,60,60,low,completed,2026-10-29,synthetic
+T-U010-DM-06,U010,DM,DM-T01,revision,Revision: Exploratory Data Analysis,2026-10-01,2026-10-04,60,70,medium,completed,2026-10-03,synthetic
+T-U010-DM-07,U010,DM,DM-T03,reading,Reading: DBSCAN,2026-11-18,2026-12-02,120,140,low,not_started,,synthetic
+T-U010-DM-08,U010,DM,DM-T01,assignment,Assignment: Exploratory Data Analysis,2026-10-16,2026-10-29,60,55,low,completed,2026-10-27,synthetic
+T-U010-DM-09,U010,DM,DM-T04,practice,Practice: Apriori Association Rules,2026-10-16,2026-10-23,75,75,high,completed,2026-10-21,synthetic
+T-U010-DM-10,U010,DM,DM-T06,assignment,Assignment: Anomaly Detection,2026-11-01,2026-11-09,75,90,medium,completed,2026-11-09,synthetic
+T-U011-DM-01,U011,DM,DM-T01,reading,Reading: Exploratory Data Analysis,2026-10-19,2026-10-23,60,60,low,not_started,,synthetic
+T-U011-DM-02,U011,DM,DM-T03,assignment,Assignment: DBSCAN,2026-10-07,2026-10-10,75,75,high,not_started,,synthetic
+T-U011-DM-03,U011,DM,DM-T05,practice,Practice: Principal Component Analysis,2026-10-03,2026-10-09,75,90,medium,not_started,,synthetic
+T-U011-DM-04,U011,DM,DM-T02,revision,Revision: K-Means Clustering,2026-10-20,2026-10-30,120,125,high,not_started,,synthetic
+T-U011-DM-05,U011,DM,DM-T06,revision,Revision: Anomaly Detection,2026-10-18,2026-10-20,75,90,medium,in_progress,,synthetic
+T-U011-DM-06,U011,DM,DM-T04,revision,Revision: Apriori Association Rules,2026-10-30,2026-11-07,120,115,high,completed,2026-11-06,synthetic
+T-U011-DM-07,U011,DM,DM-T01,practice,Practice: Exploratory Data Analysis,2026-11-13,2026-11-23,25,20,low,completed,2026-11-23,synthetic
+T-U011-DM-08,U011,DM,DM-T03,reading,Reading: DBSCAN,2026-09-26,2026-10-05,120,120,low,completed,2026-10-03,synthetic
+T-U011-RS-01,U011,RS,RS-T01,practice,Practice: Content-Based Filtering,2026-10-19,2026-10-23,25,25,low,not_started,,synthetic
+T-U011-RS-02,U011,RS,RS-T01,assignment,Assignment: Content-Based Filtering,2026-10-02,2026-10-10,120,140,medium,not_started,,synthetic
+T-U011-RS-03,U011,RS,RS-T01,practice,Practice: Content-Based Filtering,2026-11-06,2026-11-09,75,90,medium,completed,2026-11-08,synthetic
+T-U011-RS-04,U011,RS,RS-T03,assignment,Assignment: Collaborative Filtering,2026-09-29,2026-10-13,150,180,high,completed,2026-10-11,synthetic
+T-U011-RS-05,U011,RS,RS-T05,assignment,Assignment: Recommendation Evaluation,2026-11-13,2026-11-25,90,85,high,in_progress,,synthetic
+T-U011-RS-06,U011,RS,RS-T05,reading,Reading: Recommendation Evaluation,2026-10-06,2026-10-19,60,60,medium,not_started,,synthetic
+T-U011-RS-07,U011,RS,RS-T04,practice,Practice: Hybrid Recommendation,2026-10-27,2026-10-31,75,80,low,in_progress,,synthetic
+T-U011-RS-08,U011,RS,RS-T05,reading,Reading: Recommendation Evaluation,2026-10-15,2026-10-26,90,85,low,completed,2026-10-24,synthetic
+T-U011-RS-09,U011,RS,RS-T06,reading,Reading: Cold Start,2026-10-27,2026-11-08,90,100,high,completed,2026-11-06,synthetic
+T-U011-RS-10,U011,RS,RS-T06,reading,Reading: Cold Start,2026-10-31,2026-11-14,25,30,high,completed,2026-11-13,synthetic
+T-U011-RS-11,U011,RS,RS-T01,reading,Reading: Content-Based Filtering,2026-10-07,2026-10-12,90,105,low,completed,2026-10-10,synthetic
+T-U011-RS-12,U011,RS,RS-T06,reading,Reading: Cold Start,2026-10-01,2026-10-06,75,65,medium,completed,2026-10-06,synthetic
+T-U011-RS-13,U011,RS,RS-T06,assignment,Assignment: Cold Start,2026-11-01,2026-11-15,40,50,medium,completed,2026-11-13,synthetic
+T-U012-DM-01,U012,DM,DM-T03,assignment,Assignment: DBSCAN,2026-09-29,2026-10-06,150,160,medium,completed,2026-10-06,synthetic
+T-U012-DM-02,U012,DM,DM-T06,revision,Revision: Anomaly Detection,2026-09-27,2026-10-03,120,130,medium,in_progress,,synthetic
+T-U012-DM-03,U012,DM,DM-T02,revision,Revision: K-Means Clustering,2026-11-20,2026-11-28,120,145,medium,completed,2026-11-28,synthetic
+T-U012-DM-04,U012,DM,DM-T05,reading,Reading: Principal Component Analysis,2026-10-03,2026-10-09,75,85,high,completed,2026-10-09,synthetic
+T-U012-DM-05,U012,DM,DM-T01,reading,Reading: Exploratory Data Analysis,2026-10-30,2026-11-10,150,145,medium,completed,2026-11-10,synthetic
+T-U012-DM-06,U012,DM,DM-T05,practice,Practice: Principal Component Analysis,2026-10-03,2026-10-17,75,65,high,completed,2026-10-15,synthetic
+T-U012-DM-07,U012,DM,DM-T03,assignment,Assignment: DBSCAN,2026-11-08,2026-11-17,75,70,medium,completed,2026-11-15,synthetic
+T-U012-RS-01,U012,RS,RS-T02,revision,Revision: TF-IDF and Cosine Similarity,2026-09-27,2026-10-01,40,45,low,not_started,,synthetic
+T-U012-RS-02,U012,RS,RS-T05,assignment,Assignment: Recommendation Evaluation,2026-10-27,2026-10-29,75,70,medium,not_started,,synthetic
+T-U012-RS-03,U012,RS,RS-T04,reading,Reading: Hybrid Recommendation,2026-11-09,2026-11-23,40,40,low,completed,2026-11-23,synthetic
+T-U012-RS-04,U012,RS,RS-T05,revision,Revision: Recommendation Evaluation,2026-11-13,2026-11-15,75,90,high,completed,2026-11-13,synthetic
+T-U012-RS-05,U012,RS,RS-T02,practice,Practice: TF-IDF and Cosine Similarity,2026-10-25,2026-10-28,120,110,low,completed,2026-10-26,synthetic
+T-U012-RS-06,U012,RS,RS-T05,reading,Reading: Recommendation Evaluation,2026-11-16,2026-11-26,25,20,high,completed,2026-11-26,synthetic
+T-U012-RS-07,U012,RS,RS-T06,revision,Revision: Cold Start,2026-10-12,2026-10-15,60,70,medium,completed,2026-10-13,synthetic
+T-U012-RS-08,U012,RS,RS-T04,practice,Practice: Hybrid Recommendation,2026-11-13,2026-11-19,25,20,low,completed,2026-11-18,synthetic
+T-U012-RS-09,U012,RS,RS-T04,assignment,Assignment: Hybrid Recommendation,2026-10-11,2026-10-24,90,95,low,completed,2026-10-23,synthetic
+T-U012-RS-10,U012,RS,RS-T03,reading,Reading: Collaborative Filtering,2026-11-18,2026-11-25,150,175,medium,completed,2026-11-23,synthetic
+T-U012-RS-11,U012,RS,RS-T03,assignment,Assignment: Collaborative Filtering,2026-10-29,2026-11-09,75,85,high,completed,2026-11-09,synthetic
+T-U012-RS-12,U012,RS,RS-T01,revision,Revision: Content-Based Filtering,2026-10-02,2026-10-05,120,130,medium,completed,2026-10-04,synthetic
+T-U012-RS-13,U012,RS,RS-T03,assignment,Assignment: Collaborative Filtering,2026-11-18,2026-11-28,120,140,low,completed,2026-11-26,synthetic
+T-U013-AI-01,U013,AI,AI-T03,practice,Practice: Embeddings,2026-10-13,2026-10-25,40,40,low,completed,2026-10-23,synthetic
+T-U013-AI-02,U013,AI,AI-T05,reading,Reading: Model Evaluation,2026-11-11,2026-11-20,40,40,high,completed,2026-11-20,synthetic
+T-U013-AI-03,U013,AI,AI-T01,assignment,Assignment: Retrieval-Augmented Generation,2026-11-10,2026-11-14,90,95,medium,completed,2026-11-13,synthetic
+T-U013-AI-04,U013,AI,AI-T03,revision,Revision: Embeddings,2026-10-18,2026-10-20,90,85,medium,completed,2026-10-20,synthetic
+T-U013-AI-05,U013,AI,AI-T02,practice,Practice: Prompt Design,2026-10-14,2026-10-18,40,40,high,completed,2026-10-18,synthetic
+T-U013-AI-06,U013,AI,AI-T04,practice,Practice: Agent Tools,2026-10-10,2026-10-22,75,85,high,completed,2026-10-22,synthetic
+T-U013-AI-07,U013,AI,AI-T06,revision,Revision: AI Safety,2026-11-05,2026-11-17,75,70,low,in_progress,,synthetic
+T-U013-AI-08,U013,AI,AI-T02,assignment,Assignment: Prompt Design,2026-11-06,2026-11-14,150,155,medium,completed,2026-11-13,synthetic
+T-U013-DB-01,U013,DB,DB-T02,practice,Practice: SQL Joins,2026-10-17,2026-10-24,25,30,high,completed,2026-10-22,synthetic
+T-U013-DB-02,U013,DB,DB-T01,assignment,Assignment: Relational Modeling,2026-11-08,2026-11-10,150,140,low,completed,2026-11-10,synthetic
+T-U013-DB-03,U013,DB,DB-T04,revision,Revision: Transactions,2026-11-04,2026-11-17,60,60,low,completed,2026-11-16,synthetic
+T-U013-DB-04,U013,DB,DB-T04,assignment,Assignment: Transactions,2026-11-09,2026-11-20,150,185,low,completed,2026-11-19,synthetic
+T-U013-DB-05,U013,DB,DB-T06,revision,Revision: Data Warehousing,2026-10-24,2026-10-30,60,75,high,completed,2026-10-29,synthetic
+T-U013-DB-06,U013,DB,DB-T05,revision,Revision: Query Optimization,2026-10-04,2026-10-10,150,145,low,completed,2026-10-09,synthetic
+T-U013-DB-07,U013,DB,DB-T02,assignment,Assignment: SQL Joins,2026-10-25,2026-11-04,60,70,medium,not_started,,synthetic
+T-U013-DB-08,U013,DB,DB-T01,revision,Revision: Relational Modeling,2026-11-14,2026-11-18,40,50,high,completed,2026-11-16,synthetic
+T-U013-DB-09,U013,DB,DB-T02,assignment,Assignment: SQL Joins,2026-09-27,2026-10-04,120,130,low,not_started,,synthetic
+T-U013-DB-10,U013,DB,DB-T03,practice,Practice: Normalization,2026-11-16,2026-11-22,25,30,low,in_progress,,synthetic
+T-U013-DB-11,U013,DB,DB-T02,revision,Revision: SQL Joins,2026-10-08,2026-10-15,60,75,low,completed,2026-10-13,synthetic
+T-U014-AI-01,U014,AI,AI-T06,reading,Reading: AI Safety,2026-11-20,2026-11-30,25,30,high,in_progress,,synthetic
+T-U014-AI-02,U014,AI,AI-T02,practice,Practice: Prompt Design,2026-10-27,2026-11-04,75,75,medium,in_progress,,synthetic
+T-U014-AI-03,U014,AI,AI-T02,revision,Revision: Prompt Design,2026-10-22,2026-11-04,75,90,high,not_started,,synthetic
+T-U014-AI-04,U014,AI,AI-T06,assignment,Assignment: AI Safety,2026-10-25,2026-11-08,40,50,high,not_started,,synthetic
+T-U014-AI-05,U014,AI,AI-T04,assignment,Assignment: Agent Tools,2026-10-17,2026-10-25,120,140,medium,not_started,,synthetic
+T-U014-AI-06,U014,AI,AI-T04,revision,Revision: Agent Tools,2026-09-29,2026-10-01,25,30,high,completed,2026-09-29,synthetic
+T-U014-AI-07,U014,AI,AI-T04,revision,Revision: Agent Tools,2026-11-05,2026-11-14,120,110,low,not_started,,synthetic
+T-U014-AI-08,U014,AI,AI-T01,assignment,Assignment: Retrieval-Augmented Generation,2026-11-06,2026-11-16,120,105,high,completed,2026-11-15,synthetic
+T-U014-AI-09,U014,AI,AI-T05,reading,Reading: Model Evaluation,2026-10-28,2026-11-02,25,30,low,completed,2026-11-01,synthetic
+T-U014-AI-10,U014,AI,AI-T05,reading,Reading: Model Evaluation,2026-09-26,2026-10-01,120,140,high,not_started,,synthetic
+T-U014-AI-11,U014,AI,AI-T04,reading,Reading: Agent Tools,2026-11-12,2026-11-25,40,50,low,in_progress,,synthetic
+T-U014-AI-12,U014,AI,AI-T04,assignment,Assignment: Agent Tools,2026-11-06,2026-11-19,150,180,low,completed,2026-11-19,synthetic
+T-U014-DB-01,U014,DB,DB-T06,practice,Practice: Data Warehousing,2026-10-28,2026-11-08,150,175,medium,not_started,,synthetic
+T-U014-DB-02,U014,DB,DB-T04,assignment,Assignment: Transactions,2026-10-09,2026-10-13,75,75,low,completed,2026-10-12,synthetic
+T-U014-DB-03,U014,DB,DB-T05,practice,Practice: Query Optimization,2026-10-29,2026-11-11,25,30,medium,completed,2026-11-09,synthetic
+T-U014-DB-04,U014,DB,DB-T03,reading,Reading: Normalization,2026-10-21,2026-10-30,60,70,low,completed,2026-10-30,synthetic
+T-U014-DB-05,U014,DB,DB-T01,reading,Reading: Relational Modeling,2026-10-14,2026-10-17,75,80,low,completed,2026-10-15,synthetic
+T-U014-DB-06,U014,DB,DB-T06,reading,Reading: Data Warehousing,2026-10-26,2026-10-30,25,25,high,not_started,,synthetic
+T-U014-DB-07,U014,DB,DB-T06,practice,Practice: Data Warehousing,2026-10-09,2026-10-23,75,85,medium,completed,2026-10-22,synthetic
+T-U015-DB-01,U015,DB,DB-T05,assignment,Assignment: Query Optimization,2026-10-09,2026-10-19,40,40,medium,in_progress,,synthetic
+T-U015-DB-02,U015,DB,DB-T06,assignment,Assignment: Data Warehousing,2026-09-28,2026-10-07,25,25,medium,not_started,,synthetic
+T-U015-DB-03,U015,DB,DB-T04,assignment,Assignment: Transactions,2026-10-16,2026-10-29,90,110,high,completed,2026-10-29,synthetic
+T-U015-DB-04,U015,DB,DB-T02,assignment,Assignment: SQL Joins,2026-09-29,2026-10-02,25,30,medium,in_progress,,synthetic
+T-U015-DB-05,U015,DB,DB-T04,practice,Practice: Transactions,2026-11-09,2026-11-15,90,110,low,in_progress,,synthetic
+T-U015-DB-06,U015,DB,DB-T03,revision,Revision: Normalization,2026-10-04,2026-10-06,40,45,medium,not_started,,synthetic
+T-U015-DB-07,U015,DB,DB-T05,reading,Reading: Query Optimization,2026-10-17,2026-10-19,25,25,medium,completed,2026-10-17,synthetic
+T-U015-DB-08,U015,DB,DB-T03,revision,Revision: Normalization,2026-11-17,2026-11-28,25,30,high,completed,2026-11-27,synthetic
+T-U015-DB-09,U015,DB,DB-T02,revision,Revision: SQL Joins,2026-10-29,2026-11-02,60,60,low,not_started,,synthetic
+T-U015-DB-10,U015,DB,DB-T04,assignment,Assignment: Transactions,2026-10-03,2026-10-09,40,35,high,not_started,,synthetic
+T-U015-DB-11,U015,DB,DB-T06,revision,Revision: Data Warehousing,2026-10-14,2026-10-17,90,95,high,completed,2026-10-15,synthetic
+T-U015-DB-12,U015,DB,DB-T06,practice,Practice: Data Warehousing,2026-10-22,2026-11-03,40,35,medium,completed,2026-11-01,synthetic
+T-U015-DM-01,U015,DM,DM-T04,practice,Practice: Apriori Association Rules,2026-09-25,2026-09-30,25,20,low,completed,2026-09-28,synthetic
+T-U015-DM-02,U015,DM,DM-T06,revision,Revision: Anomaly Detection,2026-10-03,2026-10-16,150,130,low,not_started,,synthetic
+T-U015-DM-03,U015,DM,DM-T02,reading,Reading: K-Means Clustering,2026-10-30,2026-11-12,150,155,medium,in_progress,,synthetic
+T-U015-DM-04,U015,DM,DM-T06,practice,Practice: Anomaly Detection,2026-10-22,2026-11-05,40,50,high,completed,2026-11-03,synthetic
+T-U015-DM-05,U015,DM,DM-T03,reading,Reading: DBSCAN,2026-11-03,2026-11-06,120,120,high,completed,2026-11-06,synthetic
+T-U015-DM-06,U015,DM,DM-T05,reading,Reading: Principal Component Analysis,2026-10-26,2026-10-29,150,145,medium,not_started,,synthetic
+T-U015-DM-07,U015,DM,DM-T05,reading,Reading: Principal Component Analysis,2026-10-16,2026-10-22,150,175,high,in_progress,,synthetic
+T-U015-DM-08,U015,DM,DM-T01,revision,Revision: Exploratory Data Analysis,2026-10-15,2026-10-23,25,25,high,in_progress,,synthetic
+T-U015-DM-09,U015,DM,DM-T02,reading,Reading: K-Means Clustering,2026-10-01,2026-10-12,25,25,medium,not_started,,synthetic
+T-U016-RS-01,U016,RS,RS-T02,assignment,Assignment: TF-IDF and Cosine Similarity,2026-11-03,2026-11-09,120,115,medium,completed,2026-11-09,synthetic
+T-U016-RS-02,U016,RS,RS-T02,reading,Reading: TF-IDF and Cosine Similarity,2026-10-16,2026-10-25,25,30,low,in_progress,,synthetic
+T-U016-RS-03,U016,RS,RS-T03,reading,Reading: Collaborative Filtering,2026-09-30,2026-10-13,40,50,medium,not_started,,synthetic
+T-U016-RS-04,U016,RS,RS-T03,revision,Revision: Collaborative Filtering,2026-10-16,2026-10-22,60,65,high,completed,2026-10-20,synthetic
+T-U016-RS-05,U016,RS,RS-T05,revision,Revision: Recommendation Evaluation,2026-10-07,2026-10-10,90,100,medium,completed,2026-10-09,synthetic
+T-U016-RS-06,U016,RS,RS-T04,revision,Revision: Hybrid Recommendation,2026-10-06,2026-10-15,150,160,medium,completed,2026-10-15,synthetic
+T-U016-RS-07,U016,RS,RS-T01,practice,Practice: Content-Based Filtering,2026-10-06,2026-10-18,40,45,high,completed,2026-10-17,synthetic
+T-U016-DM-01,U016,DM,DM-T03,practice,Practice: DBSCAN,2026-10-15,2026-10-22,90,110,high,not_started,,synthetic
+T-U016-DM-02,U016,DM,DM-T01,revision,Revision: Exploratory Data Analysis,2026-10-18,2026-10-24,40,50,medium,not_started,,synthetic
+T-U016-DM-03,U016,DM,DM-T02,practice,Practice: K-Means Clustering,2026-10-31,2026-11-05,150,185,low,not_started,,synthetic
+T-U016-DM-04,U016,DM,DM-T02,reading,Reading: K-Means Clustering,2026-10-07,2026-10-21,75,85,medium,completed,2026-10-21,synthetic
+T-U016-DM-05,U016,DM,DM-T05,revision,Revision: Principal Component Analysis,2026-11-19,2026-12-02,75,85,medium,not_started,,synthetic
+T-U016-DM-06,U016,DM,DM-T04,reading,Reading: Apriori Association Rules,2026-11-12,2026-11-25,75,80,low,completed,2026-11-24,synthetic
+T-U016-DM-07,U016,DM,DM-T02,revision,Revision: K-Means Clustering,2026-10-07,2026-10-11,60,55,low,not_started,,synthetic
+T-U016-DM-08,U016,DM,DM-T01,revision,Revision: Exploratory Data Analysis,2026-09-30,2026-10-02,75,85,high,completed,2026-10-02,synthetic
+T-U016-DM-09,U016,DM,DM-T03,assignment,Assignment: DBSCAN,2026-10-23,2026-11-05,25,30,medium,completed,2026-11-03,synthetic
+T-U016-ML-01,U016,ML,ML-T06,practice,Practice: Model Metrics,2026-10-27,2026-11-04,25,25,medium,not_started,,synthetic
+T-U016-ML-02,U016,ML,ML-T04,revision,Revision: Gradient Boosting,2026-11-01,2026-11-05,90,80,medium,in_progress,,synthetic
+T-U016-ML-03,U016,ML,ML-T01,revision,Revision: Train-Test Split,2026-10-08,2026-10-14,120,140,medium,not_started,,synthetic
+T-U016-ML-04,U016,ML,ML-T03,revision,Revision: Random Forest,2026-11-03,2026-11-09,120,125,high,not_started,,synthetic
+T-U016-ML-05,U016,ML,ML-T05,revision,Revision: Feature Engineering,2026-09-27,2026-10-04,40,35,medium,in_progress,,synthetic
+T-U016-ML-06,U016,ML,ML-T04,assignment,Assignment: Gradient Boosting,2026-10-27,2026-11-09,40,50,high,completed,2026-11-07,synthetic
+T-U016-ML-07,U016,ML,ML-T02,assignment,Assignment: Logistic Regression,2026-11-05,2026-11-07,40,40,high,not_started,,synthetic
+T-U016-ML-08,U016,ML,ML-T01,revision,Revision: Train-Test Split,2026-09-30,2026-10-09,75,75,medium,in_progress,,synthetic
+T-U017-AI-01,U017,AI,AI-T02,practice,Practice: Prompt Design,2026-10-30,2026-11-11,40,40,high,completed,2026-11-09,synthetic
+T-U017-AI-02,U017,AI,AI-T01,assignment,Assignment: Retrieval-Augmented Generation,2026-10-15,2026-10-21,75,90,medium,completed,2026-10-19,synthetic
+T-U017-AI-03,U017,AI,AI-T03,practice,Practice: Embeddings,2026-10-31,2026-11-06,60,70,medium,not_started,,synthetic
+T-U017-AI-04,U017,AI,AI-T05,reading,Reading: Model Evaluation,2026-11-03,2026-11-14,75,65,low,completed,2026-11-13,synthetic
+T-U017-AI-05,U017,AI,AI-T02,assignment,Assignment: Prompt Design,2026-10-08,2026-10-12,75,70,high,in_progress,,synthetic
+T-U017-AI-06,U017,AI,AI-T02,reading,Reading: Prompt Design,2026-10-26,2026-10-29,40,40,high,completed,2026-10-29,synthetic
+T-U017-AI-07,U017,AI,AI-T03,revision,Revision: Embeddings,2026-11-10,2026-11-13,60,70,low,completed,2026-11-11,synthetic
+T-U017-AI-08,U017,AI,AI-T02,reading,Reading: Prompt Design,2026-10-14,2026-10-20,25,25,medium,completed,2026-10-20,synthetic
+T-U017-AI-09,U017,AI,AI-T01,assignment,Assignment: Retrieval-Augmented Generation,2026-11-16,2026-11-25,150,170,low,not_started,,synthetic
+T-U017-AI-10,U017,AI,AI-T03,assignment,Assignment: Embeddings,2026-10-22,2026-11-03,120,145,high,completed,2026-11-02,synthetic
+T-U017-AI-11,U017,AI,AI-T04,revision,Revision: Agent Tools,2026-10-07,2026-10-12,60,70,high,completed,2026-10-10,synthetic
+T-U017-AI-12,U017,AI,AI-T05,reading,Reading: Model Evaluation,2026-10-23,2026-10-27,25,30,low,completed,2026-10-27,synthetic
+T-U017-AI-13,U017,AI,AI-T04,revision,Revision: Agent Tools,2026-11-08,2026-11-20,60,75,medium,completed,2026-11-19,synthetic
+T-U017-DB-01,U017,DB,DB-T02,reading,Reading: SQL Joins,2026-10-15,2026-10-26,150,155,high,not_started,,synthetic
+T-U017-DB-02,U017,DB,DB-T04,assignment,Assignment: Transactions,2026-11-04,2026-11-08,150,185,medium,completed,2026-11-06,synthetic
+T-U017-DB-03,U017,DB,DB-T02,assignment,Assignment: SQL Joins,2026-10-09,2026-10-16,60,55,low,completed,2026-10-15,synthetic
+T-U017-DB-04,U017,DB,DB-T02,revision,Revision: SQL Joins,2026-10-30,2026-11-09,75,65,high,completed,2026-11-07,synthetic
+T-U017-DB-05,U017,DB,DB-T03,assignment,Assignment: Normalization,2026-11-09,2026-11-23,120,150,low,not_started,,synthetic
+T-U017-DB-06,U017,DB,DB-T03,practice,Practice: Normalization,2026-10-19,2026-10-28,120,150,high,completed,2026-10-28,synthetic
+T-U017-DB-07,U017,DB,DB-T01,revision,Revision: Relational Modeling,2026-11-10,2026-11-13,150,140,low,completed,2026-11-12,synthetic
+T-U017-DB-08,U017,DB,DB-T03,reading,Reading: Normalization,2026-10-31,2026-11-12,75,65,medium,completed,2026-11-10,synthetic
+T-U017-DB-09,U017,DB,DB-T01,practice,Practice: Relational Modeling,2026-09-27,2026-10-04,90,80,medium,in_progress,,synthetic
+T-U017-DB-10,U017,DB,DB-T04,reading,Reading: Transactions,2026-10-18,2026-10-24,40,50,low,in_progress,,synthetic
+T-U018-RS-01,U018,RS,RS-T05,practice,Practice: Recommendation Evaluation,2026-10-10,2026-10-16,75,65,high,completed,2026-10-15,synthetic
+T-U018-RS-02,U018,RS,RS-T03,reading,Reading: Collaborative Filtering,2026-11-10,2026-11-24,75,70,high,completed,2026-11-22,synthetic
+T-U018-RS-03,U018,RS,RS-T02,revision,Revision: TF-IDF and Cosine Similarity,2026-10-02,2026-10-14,90,95,low,completed,2026-10-12,synthetic
+T-U018-RS-04,U018,RS,RS-T04,revision,Revision: Hybrid Recommendation,2026-10-04,2026-10-10,120,105,high,completed,2026-10-08,synthetic
+T-U018-RS-05,U018,RS,RS-T02,revision,Revision: TF-IDF and Cosine Similarity,2026-09-27,2026-10-02,90,110,high,completed,2026-10-02,synthetic
+T-U018-RS-06,U018,RS,RS-T06,assignment,Assignment: Cold Start,2026-10-13,2026-10-15,75,85,high,completed,2026-10-14,synthetic
+T-U018-RS-07,U018,RS,RS-T02,practice,Practice: TF-IDF and Cosine Similarity,2026-11-07,2026-11-13,90,95,low,completed,2026-11-12,synthetic
+T-U018-RS-08,U018,RS,RS-T04,reading,Reading: Hybrid Recommendation,2026-11-05,2026-11-07,40,40,low,completed,2026-11-05,synthetic
+T-U018-RS-09,U018,RS,RS-T06,practice,Practice: Cold Start,2026-10-08,2026-10-18,25,25,medium,completed,2026-10-18,synthetic
+T-U018-DB-01,U018,DB,DB-T05,reading,Reading: Query Optimization,2026-10-16,2026-10-26,90,105,high,completed,2026-10-24,synthetic
+T-U018-DB-02,U018,DB,DB-T02,reading,Reading: SQL Joins,2026-10-08,2026-10-11,25,30,low,completed,2026-10-10,synthetic
+T-U018-DB-03,U018,DB,DB-T06,reading,Reading: Data Warehousing,2026-10-05,2026-10-09,90,105,low,completed,2026-10-09,synthetic
+T-U018-DB-04,U018,DB,DB-T05,reading,Reading: Query Optimization,2026-11-15,2026-11-29,120,115,medium,not_started,,synthetic
+T-U018-DB-05,U018,DB,DB-T04,revision,Revision: Transactions,2026-10-30,2026-11-01,40,45,low,not_started,,synthetic
+T-U018-DB-06,U018,DB,DB-T03,assignment,Assignment: Normalization,2026-11-15,2026-11-18,75,70,low,completed,2026-11-18,synthetic
+T-U018-DB-07,U018,DB,DB-T06,practice,Practice: Data Warehousing,2026-10-23,2026-10-30,120,145,high,completed,2026-10-29,synthetic
+T-U018-DB-08,U018,DB,DB-T01,practice,Practice: Relational Modeling,2026-11-17,2026-11-29,90,100,high,not_started,,synthetic
+T-U018-DB-09,U018,DB,DB-T01,practice,Practice: Relational Modeling,2026-10-18,2026-10-23,150,170,medium,completed,2026-10-21,synthetic
+T-U018-DB-10,U018,DB,DB-T02,practice,Practice: SQL Joins,2026-10-06,2026-10-19,60,65,low,completed,2026-10-19,synthetic
+T-U018-DB-11,U018,DB,DB-T01,practice,Practice: Relational Modeling,2026-10-21,2026-11-02,40,45,high,completed,2026-11-01,synthetic
+T-U018-DB-12,U018,DB,DB-T01,assignment,Assignment: Relational Modeling,2026-11-03,2026-11-05,75,80,low,completed,2026-11-05,synthetic
+T-U019-DB-01,U019,DB,DB-T02,reading,Reading: SQL Joins,2026-10-25,2026-10-29,25,25,low,completed,2026-10-27,synthetic
+T-U019-DB-02,U019,DB,DB-T01,practice,Practice: Relational Modeling,2026-10-01,2026-10-15,120,120,low,completed,2026-10-15,synthetic
+T-U019-DB-03,U019,DB,DB-T05,reading,Reading: Query Optimization,2026-10-08,2026-10-12,90,90,low,completed,2026-10-11,synthetic
+T-U019-DB-04,U019,DB,DB-T05,practice,Practice: Query Optimization,2026-11-16,2026-11-27,90,90,medium,completed,2026-11-25,synthetic
+T-U019-DB-05,U019,DB,DB-T06,assignment,Assignment: Data Warehousing,2026-11-18,2026-11-26,25,25,low,completed,2026-11-25,synthetic
+T-U019-DB-06,U019,DB,DB-T05,revision,Revision: Query Optimization,2026-10-27,2026-11-04,60,65,high,completed,2026-11-04,synthetic
+T-U019-DB-07,U019,DB,DB-T01,reading,Reading: Relational Modeling,2026-11-02,2026-11-04,40,35,high,completed,2026-11-02,synthetic
+T-U019-DB-08,U019,DB,DB-T06,assignment,Assignment: Data Warehousing,2026-11-13,2026-11-24,120,105,high,completed,2026-11-22,synthetic
+T-U019-DB-09,U019,DB,DB-T06,reading,Reading: Data Warehousing,2026-11-06,2026-11-09,90,95,high,completed,2026-11-07,synthetic
+T-U019-DB-10,U019,DB,DB-T06,reading,Reading: Data Warehousing,2026-11-08,2026-11-17,60,70,low,completed,2026-11-17,synthetic
+T-U019-DB-11,U019,DB,DB-T02,revision,Revision: SQL Joins,2026-10-18,2026-10-30,150,135,low,completed,2026-10-28,synthetic
+T-U019-ML-01,U019,ML,ML-T02,revision,Revision: Logistic Regression,2026-10-10,2026-10-22,40,35,medium,completed,2026-10-21,synthetic
+T-U019-ML-02,U019,ML,ML-T02,practice,Practice: Logistic Regression,2026-11-14,2026-11-21,25,30,low,completed,2026-11-20,synthetic
+T-U019-ML-03,U019,ML,ML-T04,revision,Revision: Gradient Boosting,2026-11-04,2026-11-11,75,70,low,completed,2026-11-11,synthetic
+T-U019-ML-04,U019,ML,ML-T01,reading,Reading: Train-Test Split,2026-10-11,2026-10-14,60,50,high,completed,2026-10-14,synthetic
+T-U019-ML-05,U019,ML,ML-T01,revision,Revision: Train-Test Split,2026-10-02,2026-10-08,90,110,high,completed,2026-10-08,synthetic
+T-U019-ML-06,U019,ML,ML-T06,practice,Practice: Model Metrics,2026-10-27,2026-10-30,150,185,medium,completed,2026-10-29,synthetic
+T-U019-ML-07,U019,ML,ML-T06,assignment,Assignment: Model Metrics,2026-10-29,2026-10-31,75,70,medium,completed,2026-10-31,synthetic
+T-U020-DB-01,U020,DB,DB-T01,practice,Practice: Relational Modeling,2026-10-10,2026-10-21,25,25,medium,completed,2026-10-21,synthetic
+T-U020-DB-02,U020,DB,DB-T03,practice,Practice: Normalization,2026-09-26,2026-10-09,25,30,medium,in_progress,,synthetic
+T-U020-DB-03,U020,DB,DB-T04,revision,Revision: Transactions,2026-09-28,2026-10-03,75,85,high,completed,2026-10-03,synthetic
+T-U020-DB-04,U020,DB,DB-T06,assignment,Assignment: Data Warehousing,2026-10-14,2026-10-21,120,115,low,completed,2026-10-19,synthetic
+T-U020-DB-05,U020,DB,DB-T04,practice,Practice: Transactions,2026-10-15,2026-10-19,90,80,high,completed,2026-10-18,synthetic
+T-U020-DB-06,U020,DB,DB-T05,assignment,Assignment: Query Optimization,2026-10-11,2026-10-13,25,25,low,completed,2026-10-11,synthetic
+T-U020-DB-07,U020,DB,DB-T05,revision,Revision: Query Optimization,2026-10-07,2026-10-10,75,75,medium,completed,2026-10-10,synthetic
+T-U020-DB-08,U020,DB,DB-T03,revision,Revision: Normalization,2026-11-04,2026-11-15,25,25,medium,completed,2026-11-15,synthetic
+T-U020-DB-09,U020,DB,DB-T02,revision,Revision: SQL Joins,2026-11-12,2026-11-16,60,55,medium,completed,2026-11-16,synthetic
+T-U020-DB-10,U020,DB,DB-T05,assignment,Assignment: Query Optimization,2026-11-20,2026-11-22,120,140,high,not_started,,synthetic
+T-U020-DB-11,U020,DB,DB-T06,assignment,Assignment: Data Warehousing,2026-10-19,2026-10-25,25,20,high,completed,2026-10-25,synthetic
+T-U020-DB-12,U020,DB,DB-T02,practice,Practice: SQL Joins,2026-10-13,2026-10-16,60,70,high,completed,2026-10-15,synthetic
+T-U020-ML-01,U020,ML,ML-T04,practice,Practice: Gradient Boosting,2026-11-12,2026-11-19,40,45,low,not_started,,synthetic
+T-U020-ML-02,U020,ML,ML-T04,practice,Practice: Gradient Boosting,2026-10-14,2026-10-16,150,160,low,not_started,,synthetic
+T-U020-ML-03,U020,ML,ML-T04,practice,Practice: Gradient Boosting,2026-10-26,2026-11-08,90,110,high,completed,2026-11-08,synthetic
+T-U020-ML-04,U020,ML,ML-T03,revision,Revision: Random Forest,2026-10-22,2026-10-29,90,85,high,completed,2026-10-29,synthetic
+T-U020-ML-05,U020,ML,ML-T01,assignment,Assignment: Train-Test Split,2026-10-26,2026-10-31,150,155,medium,completed,2026-10-29,synthetic
+T-U020-ML-06,U020,ML,ML-T01,practice,Practice: Train-Test Split,2026-10-03,2026-10-15,120,130,medium,not_started,,synthetic
+T-U020-ML-07,U020,ML,ML-T01,revision,Revision: Train-Test Split,2026-09-29,2026-10-09,25,25,low,completed,2026-10-09,synthetic
+T-U020-ML-08,U020,ML,ML-T03,assignment,Assignment: Random Forest,2026-11-01,2026-11-04,25,25,high,completed,2026-11-02,synthetic
+T-U020-ML-09,U020,ML,ML-T02,revision,Revision: Logistic Regression,2026-10-17,2026-10-22,75,85,medium,not_started,,synthetic
+T-U020-ML-10,U020,ML,ML-T02,practice,Practice: Logistic Regression,2026-11-13,2026-11-24,60,55,high,not_started,,synthetic
+T-U020-ML-11,U020,ML,ML-T06,practice,Practice: Model Metrics,2026-10-11,2026-10-20,60,60,high,completed,2026-10-19,synthetic
+T-U020-ML-12,U020,ML,ML-T06,revision,Revision: Model Metrics,2026-10-02,2026-10-08,75,80,high,completed,2026-10-07,synthetic
+T-U021-ML-01,U021,ML,ML-T01,assignment,Assignment: Train-Test Split,2026-11-08,2026-11-14,60,70,low,completed,2026-11-14,synthetic
+T-U021-ML-02,U021,ML,ML-T01,revision,Revision: Train-Test Split,2026-10-04,2026-10-08,60,65,medium,completed,2026-10-08,synthetic
+T-U021-ML-03,U021,ML,ML-T05,revision,Revision: Feature Engineering,2026-11-18,2026-11-26,60,60,low,completed,2026-11-26,synthetic
+T-U021-ML-04,U021,ML,ML-T01,assignment,Assignment: Train-Test Split,2026-10-16,2026-10-30,90,80,high,completed,2026-10-28,synthetic
+T-U021-ML-05,U021,ML,ML-T04,revision,Revision: Gradient Boosting,2026-10-20,2026-10-24,150,165,low,completed,2026-10-22,synthetic
+T-U021-ML-06,U021,ML,ML-T01,reading,Reading: Train-Test Split,2026-11-01,2026-11-12,25,25,low,completed,2026-11-10,synthetic
+T-U021-ML-07,U021,ML,ML-T01,revision,Revision: Train-Test Split,2026-10-21,2026-10-31,40,35,medium,completed,2026-10-31,synthetic
+T-U021-ML-08,U021,ML,ML-T02,revision,Revision: Logistic Regression,2026-09-28,2026-10-02,75,65,low,completed,2026-09-30,synthetic
+T-U021-ML-09,U021,ML,ML-T04,practice,Practice: Gradient Boosting,2026-11-01,2026-11-10,120,115,medium,in_progress,,synthetic
+T-U021-ML-10,U021,ML,ML-T05,revision,Revision: Feature Engineering,2026-10-14,2026-10-21,75,90,high,completed,2026-10-20,synthetic
+T-U021-ML-11,U021,ML,ML-T06,assignment,Assignment: Model Metrics,2026-10-29,2026-11-06,75,85,high,completed,2026-11-04,synthetic
+T-U021-DB-01,U021,DB,DB-T04,revision,Revision: Transactions,2026-11-17,2026-11-23,90,105,low,not_started,,synthetic
+T-U021-DB-02,U021,DB,DB-T04,practice,Practice: Transactions,2026-10-23,2026-11-04,40,40,low,completed,2026-11-04,synthetic
+T-U021-DB-03,U021,DB,DB-T06,reading,Reading: Data Warehousing,2026-10-21,2026-10-25,120,150,high,completed,2026-10-25,synthetic
+T-U021-DB-04,U021,DB,DB-T06,assignment,Assignment: Data Warehousing,2026-10-24,2026-10-30,25,20,medium,completed,2026-10-30,synthetic
+T-U021-DB-05,U021,DB,DB-T06,reading,Reading: Data Warehousing,2026-10-05,2026-10-19,120,140,medium,completed,2026-10-17,synthetic
+T-U021-DB-06,U021,DB,DB-T01,reading,Reading: Relational Modeling,2026-10-05,2026-10-11,25,25,medium,completed,2026-10-11,synthetic
+T-U021-DB-07,U021,DB,DB-T06,reading,Reading: Data Warehousing,2026-11-14,2026-11-25,120,115,low,completed,2026-11-25,synthetic
+T-U021-DB-08,U021,DB,DB-T01,practice,Practice: Relational Modeling,2026-10-04,2026-10-08,90,85,low,not_started,,synthetic
+T-U022-ML-01,U022,ML,ML-T02,assignment,Assignment: Logistic Regression,2026-11-02,2026-11-07,150,160,low,completed,2026-11-06,synthetic
+T-U022-ML-02,U022,ML,ML-T06,reading,Reading: Model Metrics,2026-10-26,2026-10-30,120,130,medium,not_started,,synthetic
+T-U022-ML-03,U022,ML,ML-T02,practice,Practice: Logistic Regression,2026-11-14,2026-11-19,60,65,low,completed,2026-11-18,synthetic
+T-U022-ML-04,U022,ML,ML-T03,practice,Practice: Random Forest,2026-10-06,2026-10-19,90,90,high,in_progress,,synthetic
+T-U022-ML-05,U022,ML,ML-T02,reading,Reading: Logistic Regression,2026-10-29,2026-11-10,40,45,low,not_started,,synthetic
+T-U022-ML-06,U022,ML,ML-T05,reading,Reading: Feature Engineering,2026-10-27,2026-11-03,90,105,medium,in_progress,,synthetic
+T-U022-ML-07,U022,ML,ML-T05,practice,Practice: Feature Engineering,2026-10-29,2026-11-09,90,105,medium,in_progress,,synthetic
+T-U022-ML-08,U022,ML,ML-T03,assignment,Assignment: Random Forest,2026-10-08,2026-10-15,90,100,low,completed,2026-10-14,synthetic
+T-U022-ML-09,U022,ML,ML-T02,assignment,Assignment: Logistic Regression,2026-10-24,2026-10-31,120,130,medium,completed,2026-10-31,synthetic
+T-U022-ML-10,U022,ML,ML-T05,practice,Practice: Feature Engineering,2026-11-06,2026-11-14,150,160,high,completed,2026-11-12,synthetic
+T-U022-ML-11,U022,ML,ML-T03,revision,Revision: Random Forest,2026-11-05,2026-11-07,150,150,high,completed,2026-11-05,synthetic
+T-U022-ML-12,U022,ML,ML-T02,practice,Practice: Logistic Regression,2026-11-02,2026-11-13,40,50,low,not_started,,synthetic
+T-U022-RS-01,U022,RS,RS-T04,reading,Reading: Hybrid Recommendation,2026-11-08,2026-11-14,75,80,high,not_started,,synthetic
+T-U022-RS-02,U022,RS,RS-T01,revision,Revision: Content-Based Filtering,2026-11-02,2026-11-10,90,85,high,completed,2026-11-08,synthetic
+T-U022-RS-03,U022,RS,RS-T05,reading,Reading: Recommendation Evaluation,2026-10-28,2026-11-08,90,95,medium,completed,2026-11-08,synthetic
+T-U022-RS-04,U022,RS,RS-T01,practice,Practice: Content-Based Filtering,2026-10-30,2026-11-08,60,55,low,in_progress,,synthetic
+T-U022-RS-05,U022,RS,RS-T01,reading,Reading: Content-Based Filtering,2026-10-05,2026-10-18,75,80,low,not_started,,synthetic
+T-U022-RS-06,U022,RS,RS-T01,practice,Practice: Content-Based Filtering,2026-10-10,2026-10-24,75,85,medium,not_started,,synthetic
+T-U022-RS-07,U022,RS,RS-T01,assignment,Assignment: Content-Based Filtering,2026-10-12,2026-10-17,25,25,high,in_progress,,synthetic
+T-U022-RS-08,U022,RS,RS-T04,assignment,Assignment: Hybrid Recommendation,2026-09-30,2026-10-03,120,145,high,completed,2026-10-02,synthetic
+T-U022-RS-09,U022,RS,RS-T03,assignment,Assignment: Collaborative Filtering,2026-11-08,2026-11-21,90,110,high,not_started,,synthetic
+T-U022-RS-10,U022,RS,RS-T03,practice,Practice: Collaborative Filtering,2026-09-28,2026-10-09,120,125,high,in_progress,,synthetic
+T-U022-RS-11,U022,RS,RS-T04,assignment,Assignment: Hybrid Recommendation,2026-10-31,2026-11-06,75,75,low,completed,2026-11-05,synthetic
+T-U023-AI-01,U023,AI,AI-T04,practice,Practice: Agent Tools,2026-10-21,2026-10-25,90,90,high,not_started,,synthetic
+T-U023-AI-02,U023,AI,AI-T02,revision,Revision: Prompt Design,2026-11-12,2026-11-19,90,95,high,completed,2026-11-18,synthetic
+T-U023-AI-03,U023,AI,AI-T05,practice,Practice: Model Evaluation,2026-11-05,2026-11-09,90,105,low,in_progress,,synthetic
+T-U023-AI-04,U023,AI,AI-T05,revision,Revision: Model Evaluation,2026-11-15,2026-11-21,60,70,high,not_started,,synthetic
+T-U023-AI-05,U023,AI,AI-T02,revision,Revision: Prompt Design,2026-10-02,2026-10-10,150,160,low,completed,2026-10-10,synthetic
+T-U023-AI-06,U023,AI,AI-T05,revision,Revision: Model Evaluation,2026-10-01,2026-10-14,75,85,low,completed,2026-10-12,synthetic
+T-U023-AI-07,U023,AI,AI-T06,practice,Practice: AI Safety,2026-10-07,2026-10-13,150,130,high,completed,2026-10-13,synthetic
+T-U023-AI-08,U023,AI,AI-T03,reading,Reading: Embeddings,2026-10-03,2026-10-05,25,25,high,not_started,,synthetic
+T-U023-AI-09,U023,AI,AI-T04,practice,Practice: Agent Tools,2026-11-17,2026-12-01,120,145,low,in_progress,,synthetic
+T-U023-DM-01,U023,DM,DM-T02,revision,Revision: K-Means Clustering,2026-11-03,2026-11-06,90,110,medium,not_started,,synthetic
+T-U023-DM-02,U023,DM,DM-T01,practice,Practice: Exploratory Data Analysis,2026-10-17,2026-10-25,120,130,medium,in_progress,,synthetic
+T-U023-DM-03,U023,DM,DM-T02,revision,Revision: K-Means Clustering,2026-11-01,2026-11-07,60,50,medium,not_started,,synthetic
+T-U023-DM-04,U023,DM,DM-T06,revision,Revision: Anomaly Detection,2026-11-10,2026-11-14,120,105,high,not_started,,synthetic
+T-U023-DM-05,U023,DM,DM-T06,practice,Practice: Anomaly Detection,2026-10-16,2026-10-22,120,145,medium,in_progress,,synthetic
+T-U023-DM-06,U023,DM,DM-T01,revision,Revision: Exploratory Data Analysis,2026-11-15,2026-11-24,90,110,medium,completed,2026-11-23,synthetic
+T-U023-DM-07,U023,DM,DM-T04,practice,Practice: Apriori Association Rules,2026-10-28,2026-11-09,75,90,high,not_started,,synthetic
+T-U023-DM-08,U023,DM,DM-T05,revision,Revision: Principal Component Analysis,2026-10-02,2026-10-15,90,90,low,completed,2026-10-14,synthetic
+T-U023-DM-09,U023,DM,DM-T06,revision,Revision: Anomaly Detection,2026-10-04,2026-10-08,75,85,high,completed,2026-10-08,synthetic
+T-U023-DM-10,U023,DM,DM-T04,revision,Revision: Apriori Association Rules,2026-10-26,2026-11-03,60,60,high,in_progress,,synthetic
+T-U024-ML-01,U024,ML,ML-T02,reading,Reading: Logistic Regression,2026-11-05,2026-11-17,60,70,high,completed,2026-11-15,synthetic
+T-U024-ML-02,U024,ML,ML-T03,assignment,Assignment: Random Forest,2026-10-18,2026-10-29,60,65,high,completed,2026-10-27,synthetic
+T-U024-ML-03,U024,ML,ML-T06,assignment,Assignment: Model Metrics,2026-09-29,2026-10-08,25,25,low,completed,2026-10-08,synthetic
+T-U024-ML-04,U024,ML,ML-T03,reading,Reading: Random Forest,2026-11-12,2026-11-21,25,30,high,completed,2026-11-20,synthetic
+T-U024-ML-05,U024,ML,ML-T01,reading,Reading: Train-Test Split,2026-10-10,2026-10-21,40,45,low,completed,2026-10-19,synthetic
+T-U024-ML-06,U024,ML,ML-T04,practice,Practice: Gradient Boosting,2026-10-25,2026-11-02,25,30,medium,completed,2026-11-02,synthetic
+T-U024-ML-07,U024,ML,ML-T04,assignment,Assignment: Gradient Boosting,2026-11-15,2026-11-22,150,135,medium,completed,2026-11-22,synthetic
+T-U024-AI-01,U024,AI,AI-T01,assignment,Assignment: Retrieval-Augmented Generation,2026-10-27,2026-11-07,75,90,high,completed,2026-11-05,synthetic
+T-U024-AI-02,U024,AI,AI-T04,practice,Practice: Agent Tools,2026-10-22,2026-10-24,90,105,low,completed,2026-10-24,synthetic
+T-U024-AI-03,U024,AI,AI-T04,revision,Revision: Agent Tools,2026-10-25,2026-11-02,120,110,medium,not_started,,synthetic
+T-U024-AI-04,U024,AI,AI-T04,assignment,Assignment: Agent Tools,2026-10-30,2026-11-13,60,65,medium,completed,2026-11-13,synthetic
+T-U024-AI-05,U024,AI,AI-T04,reading,Reading: Agent Tools,2026-10-03,2026-10-16,25,30,low,completed,2026-10-14,synthetic
+T-U024-AI-06,U024,AI,AI-T01,revision,Revision: Retrieval-Augmented Generation,2026-11-18,2026-11-29,75,85,medium,not_started,,synthetic
+T-U024-AI-07,U024,AI,AI-T05,practice,Practice: Model Evaluation,2026-09-25,2026-10-02,60,70,low,completed,2026-10-02,synthetic
+T-U024-AI-08,U024,AI,AI-T05,revision,Revision: Model Evaluation,2026-10-17,2026-10-21,40,45,low,completed,2026-10-20,synthetic
+T-U024-AI-09,U024,AI,AI-T01,reading,Reading: Retrieval-Augmented Generation,2026-10-17,2026-10-23,60,55,medium,completed,2026-10-21,synthetic
+T-U024-AI-10,U024,AI,AI-T04,reading,Reading: Agent Tools,2026-10-22,2026-10-26,150,130,low,completed,2026-10-25,synthetic
+T-U024-AI-11,U024,AI,AI-T05,reading,Reading: Model Evaluation,2026-10-07,2026-10-16,75,85,medium,completed,2026-10-15,synthetic
+T-U025-RS-01,U025,RS,RS-T06,reading,Reading: Cold Start,2026-10-29,2026-10-31,40,35,medium,completed,2026-10-31,synthetic
+T-U025-RS-02,U025,RS,RS-T01,revision,Revision: Content-Based Filtering,2026-11-17,2026-11-21,60,70,low,completed,2026-11-20,synthetic
+T-U025-RS-03,U025,RS,RS-T06,assignment,Assignment: Cold Start,2026-10-27,2026-11-02,25,25,medium,in_progress,,synthetic
+T-U025-RS-04,U025,RS,RS-T06,reading,Reading: Cold Start,2026-11-20,2026-12-02,150,140,medium,in_progress,,synthetic
+T-U025-RS-05,U025,RS,RS-T04,assignment,Assignment: Hybrid Recommendation,2026-09-30,2026-10-09,25,25,medium,completed,2026-10-09,synthetic
+T-U025-RS-06,U025,RS,RS-T04,assignment,Assignment: Hybrid Recommendation,2026-11-20,2026-12-02,90,80,low,not_started,,synthetic
+T-U025-RS-07,U025,RS,RS-T04,assignment,Assignment: Hybrid Recommendation,2026-11-04,2026-11-12,75,75,medium,not_started,,synthetic
+T-U025-RS-08,U025,RS,RS-T01,revision,Revision: Content-Based Filtering,2026-09-26,2026-09-29,60,55,low,in_progress,,synthetic
+T-U025-RS-09,U025,RS,RS-T03,practice,Practice: Collaborative Filtering,2026-10-01,2026-10-09,60,75,high,completed,2026-10-09,synthetic
+T-U025-RS-10,U025,RS,RS-T06,assignment,Assignment: Cold Start,2026-10-25,2026-11-01,75,65,low,completed,2026-11-01,synthetic
+T-U025-RS-11,U025,RS,RS-T01,reading,Reading: Content-Based Filtering,2026-10-29,2026-11-09,150,180,high,completed,2026-11-07,synthetic
+T-U025-ML-01,U025,ML,ML-T02,practice,Practice: Logistic Regression,2026-09-26,2026-10-06,120,115,low,in_progress,,synthetic
+T-U025-ML-02,U025,ML,ML-T01,revision,Revision: Train-Test Split,2026-11-17,2026-12-01,90,105,medium,in_progress,,synthetic
+T-U025-ML-03,U025,ML,ML-T05,practice,Practice: Feature Engineering,2026-11-14,2026-11-22,25,25,high,in_progress,,synthetic
+T-U025-ML-04,U025,ML,ML-T06,revision,Revision: Model Metrics,2026-10-16,2026-10-18,75,75,medium,completed,2026-10-18,synthetic
+T-U025-ML-05,U025,ML,ML-T06,reading,Reading: Model Metrics,2026-11-03,2026-11-09,150,130,low,completed,2026-11-07,synthetic
+T-U025-ML-06,U025,ML,ML-T06,practice,Practice: Model Metrics,2026-11-07,2026-11-16,150,130,medium,completed,2026-11-14,synthetic
+T-U025-ML-07,U025,ML,ML-T05,assignment,Assignment: Feature Engineering,2026-10-20,2026-10-25,90,90,medium,not_started,,synthetic
+T-U025-ML-08,U025,ML,ML-T04,practice,Practice: Gradient Boosting,2026-11-15,2026-11-19,40,35,low,completed,2026-11-17,synthetic
+T-U025-ML-09,U025,ML,ML-T05,practice,Practice: Feature Engineering,2026-10-09,2026-10-20,90,85,high,completed,2026-10-20,synthetic
+T-U025-ML-10,U025,ML,ML-T05,practice,Practice: Feature Engineering,2026-10-27,2026-11-03,40,40,medium,completed,2026-11-03,synthetic
+T-U025-ML-11,U025,ML,ML-T02,practice,Practice: Logistic Regression,2026-11-15,2026-11-27,75,70,medium,not_started,,synthetic
+T-U025-ML-12,U025,ML,ML-T01,reading,Reading: Train-Test Split,2026-10-04,2026-10-18,120,145,low,completed,2026-10-18,synthetic
+T-U025-ML-13,U025,ML,ML-T02,practice,Practice: Logistic Regression,2026-10-29,2026-11-03,120,140,medium,not_started,,synthetic
+T-U026-DB-01,U026,DB,DB-T06,reading,Reading: Data Warehousing,2026-10-26,2026-11-06,75,85,medium,not_started,,synthetic
+T-U026-DB-02,U026,DB,DB-T02,revision,Revision: SQL Joins,2026-10-23,2026-10-25,120,135,low,not_started,,synthetic
+T-U026-DB-03,U026,DB,DB-T03,assignment,Assignment: Normalization,2026-11-10,2026-11-23,120,120,medium,completed,2026-11-21,synthetic
+T-U026-DB-04,U026,DB,DB-T04,assignment,Assignment: Transactions,2026-10-03,2026-10-11,120,110,low,in_progress,,synthetic
+T-U026-DB-05,U026,DB,DB-T03,revision,Revision: Normalization,2026-10-26,2026-11-02,150,145,medium,completed,2026-11-02,synthetic
+T-U026-DB-06,U026,DB,DB-T03,reading,Reading: Normalization,2026-10-13,2026-10-21,75,85,medium,completed,2026-10-19,synthetic
+T-U026-DB-07,U026,DB,DB-T01,practice,Practice: Relational Modeling,2026-10-31,2026-11-06,150,175,low,not_started,,synthetic
+T-U026-ML-01,U026,ML,ML-T03,reading,Reading: Random Forest,2026-10-21,2026-10-29,150,170,medium,completed,2026-10-28,synthetic
+T-U026-ML-02,U026,ML,ML-T02,practice,Practice: Logistic Regression,2026-11-07,2026-11-21,25,25,medium,completed,2026-11-19,synthetic
+T-U026-ML-03,U026,ML,ML-T06,practice,Practice: Model Metrics,2026-11-17,2026-11-30,75,65,medium,in_progress,,synthetic
+T-U026-ML-04,U026,ML,ML-T03,practice,Practice: Random Forest,2026-10-28,2026-11-11,120,125,high,in_progress,,synthetic
+T-U026-ML-05,U026,ML,ML-T06,reading,Reading: Model Metrics,2026-10-28,2026-11-06,120,140,high,completed,2026-11-04,synthetic
+T-U026-ML-06,U026,ML,ML-T04,assignment,Assignment: Gradient Boosting,2026-11-01,2026-11-05,150,185,low,in_progress,,synthetic
+T-U026-ML-07,U026,ML,ML-T03,practice,Practice: Random Forest,2026-10-06,2026-10-11,25,30,medium,in_progress,,synthetic
+T-U026-ML-08,U026,ML,ML-T05,reading,Reading: Feature Engineering,2026-11-01,2026-11-04,120,130,medium,not_started,,synthetic
+T-U026-ML-09,U026,ML,ML-T06,revision,Revision: Model Metrics,2026-11-16,2026-11-27,25,25,low,in_progress,,synthetic
+T-U026-ML-10,U026,ML,ML-T03,assignment,Assignment: Random Forest,2026-10-30,2026-11-02,25,30,high,completed,2026-11-02,synthetic
+T-U026-ML-11,U026,ML,ML-T03,reading,Reading: Random Forest,2026-10-01,2026-10-12,120,150,medium,not_started,,synthetic
+T-U026-ML-12,U026,ML,ML-T01,practice,Practice: Train-Test Split,2026-10-02,2026-10-12,25,30,medium,completed,2026-10-10,synthetic
+T-U026-ML-13,U026,ML,ML-T01,practice,Practice: Train-Test Split,2026-10-12,2026-10-17,90,85,low,completed,2026-10-16,synthetic
+T-U026-AI-01,U026,AI,AI-T04,practice,Practice: Agent Tools,2026-11-02,2026-11-16,90,95,high,not_started,,synthetic
+T-U026-AI-02,U026,AI,AI-T02,reading,Reading: Prompt Design,2026-11-19,2026-12-02,75,85,low,not_started,,synthetic
+T-U026-AI-03,U026,AI,AI-T06,reading,Reading: AI Safety,2026-09-27,2026-10-09,40,35,medium,completed,2026-10-08,synthetic
+T-U026-AI-04,U026,AI,AI-T05,revision,Revision: Model Evaluation,2026-10-03,2026-10-05,90,100,high,not_started,,synthetic
+T-U026-AI-05,U026,AI,AI-T02,revision,Revision: Prompt Design,2026-11-03,2026-11-09,120,135,low,in_progress,,synthetic
+T-U026-AI-06,U026,AI,AI-T06,revision,Revision: AI Safety,2026-09-30,2026-10-04,40,35,low,not_started,,synthetic
+T-U026-AI-07,U026,AI,AI-T05,practice,Practice: Model Evaluation,2026-11-05,2026-11-12,120,145,medium,not_started,,synthetic
+T-U026-AI-08,U026,AI,AI-T05,practice,Practice: Model Evaluation,2026-11-03,2026-11-17,60,60,medium,completed,2026-11-17,synthetic
+T-U026-AI-09,U026,AI,AI-T03,assignment,Assignment: Embeddings,2026-11-17,2026-11-27,90,105,high,in_progress,,synthetic
+T-U027-DB-01,U027,DB,DB-T04,assignment,Assignment: Transactions,2026-10-27,2026-10-29,40,35,medium,completed,2026-10-28,synthetic
+T-U027-DB-02,U027,DB,DB-T03,practice,Practice: Normalization,2026-09-26,2026-10-03,40,35,medium,in_progress,,synthetic
+T-U027-DB-03,U027,DB,DB-T02,practice,Practice: SQL Joins,2026-09-25,2026-09-29,75,65,medium,completed,2026-09-27,synthetic
+T-U027-DB-04,U027,DB,DB-T04,assignment,Assignment: Transactions,2026-09-25,2026-10-01,75,95,medium,completed,2026-09-29,synthetic
+T-U027-DB-05,U027,DB,DB-T06,assignment,Assignment: Data Warehousing,2026-11-04,2026-11-16,75,75,medium,not_started,,synthetic
+T-U027-DB-06,U027,DB,DB-T02,assignment,Assignment: SQL Joins,2026-09-27,2026-10-05,40,45,high,completed,2026-10-04,synthetic
+T-U027-DB-07,U027,DB,DB-T04,reading,Reading: Transactions,2026-09-27,2026-10-07,40,45,high,completed,2026-10-05,synthetic
+T-U027-DB-08,U027,DB,DB-T01,assignment,Assignment: Relational Modeling,2026-10-01,2026-10-12,120,115,medium,completed,2026-10-10,synthetic
+T-U027-DB-09,U027,DB,DB-T03,reading,Reading: Normalization,2026-11-20,2026-12-01,120,110,medium,in_progress,,synthetic
+T-U027-DB-10,U027,DB,DB-T05,reading,Reading: Query Optimization,2026-11-11,2026-11-25,60,75,high,completed,2026-11-23,synthetic
+T-U027-ML-01,U027,ML,ML-T06,practice,Practice: Model Metrics,2026-09-28,2026-10-05,40,35,high,completed,2026-10-03,synthetic
+T-U027-ML-02,U027,ML,ML-T06,assignment,Assignment: Model Metrics,2026-10-23,2026-11-02,75,85,medium,completed,2026-10-31,synthetic
+T-U027-ML-03,U027,ML,ML-T02,reading,Reading: Logistic Regression,2026-10-22,2026-10-24,90,110,high,not_started,,synthetic
+T-U027-ML-04,U027,ML,ML-T02,practice,Practice: Logistic Regression,2026-09-28,2026-10-03,75,80,high,completed,2026-10-03,synthetic
+T-U027-ML-05,U027,ML,ML-T04,assignment,Assignment: Gradient Boosting,2026-09-27,2026-10-04,25,30,low,in_progress,,synthetic
+T-U027-ML-06,U027,ML,ML-T02,practice,Practice: Logistic Regression,2026-11-07,2026-11-10,90,80,medium,completed,2026-11-08,synthetic
+T-U027-ML-07,U027,ML,ML-T04,practice,Practice: Gradient Boosting,2026-10-14,2026-10-19,150,155,low,completed,2026-10-19,synthetic
+T-U027-ML-08,U027,ML,ML-T01,assignment,Assignment: Train-Test Split,2026-10-17,2026-10-30,120,145,high,in_progress,,synthetic
+T-U027-ML-09,U027,ML,ML-T04,revision,Revision: Gradient Boosting,2026-11-08,2026-11-22,60,60,low,completed,2026-11-20,synthetic
+T-U027-ML-10,U027,ML,ML-T02,practice,Practice: Logistic Regression,2026-09-28,2026-10-08,40,45,medium,completed,2026-10-06,synthetic
+T-U027-ML-11,U027,ML,ML-T06,assignment,Assignment: Model Metrics,2026-10-09,2026-10-13,60,70,medium,not_started,,synthetic
+T-U028-DB-01,U028,DB,DB-T02,reading,Reading: SQL Joins,2026-10-17,2026-10-22,40,50,low,completed,2026-10-22,synthetic
+T-U028-DB-02,U028,DB,DB-T03,revision,Revision: Normalization,2026-11-13,2026-11-22,40,40,low,in_progress,,synthetic
+T-U028-DB-03,U028,DB,DB-T06,reading,Reading: Data Warehousing,2026-11-05,2026-11-19,120,100,low,completed,2026-11-18,synthetic
+T-U028-DB-04,U028,DB,DB-T03,revision,Revision: Normalization,2026-10-28,2026-11-05,90,80,low,not_started,,synthetic
+T-U028-DB-05,U028,DB,DB-T03,reading,Reading: Normalization,2026-11-04,2026-11-12,75,70,medium,completed,2026-11-11,synthetic
+T-U028-DB-06,U028,DB,DB-T03,revision,Revision: Normalization,2026-10-27,2026-11-01,40,40,medium,completed,2026-11-01,synthetic
+T-U028-DB-07,U028,DB,DB-T03,reading,Reading: Normalization,2026-10-26,2026-10-31,150,170,medium,completed,2026-10-29,synthetic
+T-U028-DB-08,U028,DB,DB-T06,reading,Reading: Data Warehousing,2026-11-20,2026-11-22,120,105,high,completed,2026-11-22,synthetic
+T-U028-DB-09,U028,DB,DB-T02,practice,Practice: SQL Joins,2026-11-04,2026-11-11,25,25,medium,completed,2026-11-10,synthetic
+T-U028-DB-10,U028,DB,DB-T06,reading,Reading: Data Warehousing,2026-10-28,2026-11-08,120,130,high,not_started,,synthetic
+T-U028-DB-11,U028,DB,DB-T05,assignment,Assignment: Query Optimization,2026-11-06,2026-11-19,150,165,high,completed,2026-11-19,synthetic
+T-U028-DB-12,U028,DB,DB-T01,assignment,Assignment: Relational Modeling,2026-10-21,2026-10-30,90,85,high,completed,2026-10-30,synthetic
+T-U028-DB-13,U028,DB,DB-T01,assignment,Assignment: Relational Modeling,2026-10-17,2026-10-28,25,25,low,completed,2026-10-27,synthetic
+T-U028-ML-01,U028,ML,ML-T04,assignment,Assignment: Gradient Boosting,2026-10-13,2026-10-17,90,95,high,not_started,,synthetic
+T-U028-ML-02,U028,ML,ML-T01,revision,Revision: Train-Test Split,2026-10-29,2026-10-31,40,35,low,completed,2026-10-29,synthetic
+T-U028-ML-03,U028,ML,ML-T04,revision,Revision: Gradient Boosting,2026-10-12,2026-10-20,120,140,medium,completed,2026-10-20,synthetic
+T-U028-ML-04,U028,ML,ML-T06,reading,Reading: Model Metrics,2026-11-11,2026-11-14,60,50,high,completed,2026-11-12,synthetic
+T-U028-ML-05,U028,ML,ML-T02,practice,Practice: Logistic Regression,2026-09-28,2026-10-05,120,120,high,completed,2026-10-04,synthetic
+T-U028-ML-06,U028,ML,ML-T05,reading,Reading: Feature Engineering,2026-10-08,2026-10-14,25,30,high,completed,2026-10-12,synthetic
+T-U028-ML-07,U028,ML,ML-T06,revision,Revision: Model Metrics,2026-11-02,2026-11-07,150,135,high,completed,2026-11-06,synthetic
+T-U028-DM-01,U028,DM,DM-T01,revision,Revision: Exploratory Data Analysis,2026-09-27,2026-10-05,25,25,high,completed,2026-10-04,synthetic
+T-U028-DM-02,U028,DM,DM-T02,assignment,Assignment: K-Means Clustering,2026-11-15,2026-11-29,75,85,low,in_progress,,synthetic
+T-U028-DM-03,U028,DM,DM-T04,practice,Practice: Apriori Association Rules,2026-10-11,2026-10-18,25,25,low,not_started,,synthetic
+T-U028-DM-04,U028,DM,DM-T03,revision,Revision: DBSCAN,2026-10-07,2026-10-13,25,30,low,completed,2026-10-13,synthetic
+T-U028-DM-05,U028,DM,DM-T03,revision,Revision: DBSCAN,2026-09-27,2026-10-08,40,40,low,completed,2026-10-06,synthetic
+T-U028-DM-06,U028,DM,DM-T03,reading,Reading: DBSCAN,2026-10-17,2026-10-21,25,30,low,completed,2026-10-21,synthetic
+T-U028-DM-07,U028,DM,DM-T05,assignment,Assignment: Principal Component Analysis,2026-10-13,2026-10-19,40,50,low,completed,2026-10-18,synthetic
+T-U028-DM-08,U028,DM,DM-T02,practice,Practice: K-Means Clustering,2026-11-09,2026-11-23,25,30,medium,completed,2026-11-23,synthetic
+T-U028-DM-09,U028,DM,DM-T03,practice,Practice: DBSCAN,2026-10-13,2026-10-27,75,85,high,not_started,,synthetic
+T-U028-DM-10,U028,DM,DM-T05,reading,Reading: Principal Component Analysis,2026-11-11,2026-11-21,25,25,medium,completed,2026-11-20,synthetic
+T-U028-DM-11,U028,DM,DM-T04,practice,Practice: Apriori Association Rules,2026-10-10,2026-10-12,25,25,medium,completed,2026-10-11,synthetic
+T-U028-DM-12,U028,DM,DM-T04,assignment,Assignment: Apriori Association Rules,2026-11-17,2026-11-21,120,115,medium,in_progress,,synthetic
+T-U029-DM-01,U029,DM,DM-T06,revision,Revision: Anomaly Detection,2026-10-02,2026-10-05,150,130,medium,completed,2026-10-04,synthetic
+T-U029-DM-02,U029,DM,DM-T05,revision,Revision: Principal Component Analysis,2026-09-27,2026-09-29,75,90,high,completed,2026-09-29,synthetic
+T-U029-DM-03,U029,DM,DM-T04,reading,Reading: Apriori Association Rules,2026-10-21,2026-10-26,75,65,low,not_started,,synthetic
+T-U029-DM-04,U029,DM,DM-T06,assignment,Assignment: Anomaly Detection,2026-09-30,2026-10-10,75,80,low,not_started,,synthetic
+T-U029-DM-05,U029,DM,DM-T04,practice,Practice: Apriori Association Rules,2026-11-01,2026-11-08,120,105,high,not_started,,synthetic
+T-U029-DM-06,U029,DM,DM-T01,revision,Revision: Exploratory Data Analysis,2026-10-03,2026-10-05,60,55,medium,in_progress,,synthetic
+T-U029-DM-07,U029,DM,DM-T06,reading,Reading: Anomaly Detection,2026-10-15,2026-10-27,120,105,low,in_progress,,synthetic
+T-U029-DM-08,U029,DM,DM-T01,practice,Practice: Exploratory Data Analysis,2026-09-27,2026-10-10,60,65,low,in_progress,,synthetic
+T-U029-DM-09,U029,DM,DM-T06,reading,Reading: Anomaly Detection,2026-10-12,2026-10-20,40,45,medium,in_progress,,synthetic
+T-U029-DM-10,U029,DM,DM-T06,assignment,Assignment: Anomaly Detection,2026-10-09,2026-10-15,75,75,medium,in_progress,,synthetic
+T-U029-DM-11,U029,DM,DM-T06,revision,Revision: Anomaly Detection,2026-10-16,2026-10-19,90,105,low,completed,2026-10-18,synthetic
+T-U029-DM-12,U029,DM,DM-T05,revision,Revision: Principal Component Analysis,2026-10-10,2026-10-24,40,35,medium,not_started,,synthetic
+T-U029-DM-13,U029,DM,DM-T03,assignment,Assignment: DBSCAN,2026-11-02,2026-11-07,150,180,low,not_started,,synthetic
+T-U029-DB-01,U029,DB,DB-T02,reading,Reading: SQL Joins,2026-10-12,2026-10-16,60,55,low,completed,2026-10-15,synthetic
+T-U029-DB-02,U029,DB,DB-T02,practice,Practice: SQL Joins,2026-11-07,2026-11-17,120,105,high,completed,2026-11-15,synthetic
+T-U029-DB-03,U029,DB,DB-T01,reading,Reading: Relational Modeling,2026-10-03,2026-10-17,75,70,high,not_started,,synthetic
+T-U029-DB-04,U029,DB,DB-T01,reading,Reading: Relational Modeling,2026-10-31,2026-11-06,150,140,medium,completed,2026-11-05,synthetic
+T-U029-DB-05,U029,DB,DB-T02,assignment,Assignment: SQL Joins,2026-09-27,2026-10-07,150,170,low,not_started,,synthetic
+T-U029-DB-06,U029,DB,DB-T03,revision,Revision: Normalization,2026-09-25,2026-10-03,120,120,medium,completed,2026-10-03,synthetic
+T-U029-DB-07,U029,DB,DB-T01,revision,Revision: Relational Modeling,2026-11-02,2026-11-13,120,145,medium,completed,2026-11-12,synthetic
+T-U029-DB-08,U029,DB,DB-T04,revision,Revision: Transactions,2026-11-17,2026-12-01,120,145,medium,not_started,,synthetic
+T-U030-DB-01,U030,DB,DB-T03,reading,Reading: Normalization,2026-09-25,2026-10-04,75,85,medium,not_started,,synthetic
+T-U030-DB-02,U030,DB,DB-T04,revision,Revision: Transactions,2026-10-08,2026-10-17,120,105,medium,completed,2026-10-16,synthetic
+T-U030-DB-03,U030,DB,DB-T02,revision,Revision: SQL Joins,2026-11-06,2026-11-18,25,30,medium,not_started,,synthetic
+T-U030-DB-04,U030,DB,DB-T04,practice,Practice: Transactions,2026-10-26,2026-11-03,75,80,low,completed,2026-11-03,synthetic
+T-U030-DB-05,U030,DB,DB-T02,assignment,Assignment: SQL Joins,2026-10-17,2026-10-26,90,105,low,completed,2026-10-24,synthetic
+T-U030-DB-06,U030,DB,DB-T04,revision,Revision: Transactions,2026-11-05,2026-11-18,60,70,medium,completed,2026-11-18,synthetic
+T-U030-DB-07,U030,DB,DB-T06,reading,Reading: Data Warehousing,2026-10-03,2026-10-08,90,100,low,completed,2026-10-08,synthetic
+T-U030-DB-08,U030,DB,DB-T03,revision,Revision: Normalization,2026-10-21,2026-10-25,25,25,low,completed,2026-10-23,synthetic
+T-U030-DB-09,U030,DB,DB-T06,reading,Reading: Data Warehousing,2026-11-06,2026-11-17,120,125,medium,completed,2026-11-17,synthetic
+T-U030-DB-10,U030,DB,DB-T04,reading,Reading: Transactions,2026-10-26,2026-10-29,40,45,medium,completed,2026-10-28,synthetic
+T-U030-DB-11,U030,DB,DB-T03,revision,Revision: Normalization,2026-11-16,2026-11-24,120,140,low,completed,2026-11-22,synthetic
+T-U030-AI-01,U030,AI,AI-T02,reading,Reading: Prompt Design,2026-10-14,2026-10-16,25,25,high,completed,2026-10-16,synthetic
+T-U030-AI-02,U030,AI,AI-T03,reading,Reading: Embeddings,2026-10-16,2026-10-18,25,25,medium,completed,2026-10-18,synthetic
+T-U030-AI-03,U030,AI,AI-T03,assignment,Assignment: Embeddings,2026-10-08,2026-10-10,25,25,high,completed,2026-10-10,synthetic
+T-U030-AI-04,U030,AI,AI-T03,assignment,Assignment: Embeddings,2026-11-08,2026-11-13,90,100,low,completed,2026-11-13,synthetic
+T-U030-AI-05,U030,AI,AI-T01,assignment,Assignment: Retrieval-Augmented Generation,2026-10-16,2026-10-26,120,145,high,completed,2026-10-26,synthetic
+T-U030-AI-06,U030,AI,AI-T05,reading,Reading: Model Evaluation,2026-10-09,2026-10-15,120,115,medium,completed,2026-10-14,synthetic
+T-U030-AI-07,U030,AI,AI-T06,practice,Practice: AI Safety,2026-10-08,2026-10-12,150,160,low,not_started,,synthetic
+T-U030-AI-08,U030,AI,AI-T02,assignment,Assignment: Prompt Design,2026-11-01,2026-11-15,150,130,medium,not_started,,synthetic
+T-U030-AI-09,U030,AI,AI-T05,practice,Practice: Model Evaluation,2026-11-08,2026-11-13,60,75,high,not_started,,synthetic
+T-U030-AI-10,U030,AI,AI-T05,revision,Revision: Model Evaluation,2026-10-11,2026-10-25,40,50,medium,completed,2026-10-23,synthetic
+T-U030-AI-11,U030,AI,AI-T03,revision,Revision: Embeddings,2026-10-18,2026-10-27,25,30,medium,completed,2026-10-25,synthetic
+T-U031-DM-01,U031,DM,DM-T05,revision,Revision: Principal Component Analysis,2026-09-29,2026-10-08,90,110,medium,completed,2026-10-07,synthetic
+T-U031-DM-02,U031,DM,DM-T06,assignment,Assignment: Anomaly Detection,2026-10-04,2026-10-18,90,90,medium,completed,2026-10-17,synthetic
+T-U031-DM-03,U031,DM,DM-T01,assignment,Assignment: Exploratory Data Analysis,2026-11-17,2026-11-23,40,50,high,completed,2026-11-23,synthetic
+T-U031-DM-04,U031,DM,DM-T06,reading,Reading: Anomaly Detection,2026-10-09,2026-10-13,25,25,medium,completed,2026-10-11,synthetic
+T-U031-DM-05,U031,DM,DM-T01,revision,Revision: Exploratory Data Analysis,2026-11-01,2026-11-10,40,50,low,not_started,,synthetic
+T-U031-DM-06,U031,DM,DM-T02,revision,Revision: K-Means Clustering,2026-10-30,2026-11-09,25,30,low,completed,2026-11-07,synthetic
+T-U031-DM-07,U031,DM,DM-T02,practice,Practice: K-Means Clustering,2026-11-16,2026-11-18,75,70,medium,completed,2026-11-18,synthetic
+T-U031-DM-08,U031,DM,DM-T06,revision,Revision: Anomaly Detection,2026-11-18,2026-11-21,120,130,high,completed,2026-11-19,synthetic
+T-U031-DM-09,U031,DM,DM-T05,reading,Reading: Principal Component Analysis,2026-11-19,2026-11-23,75,70,low,not_started,,synthetic
+T-U031-DM-10,U031,DM,DM-T06,revision,Revision: Anomaly Detection,2026-11-09,2026-11-18,40,40,low,completed,2026-11-18,synthetic
+T-U031-DM-11,U031,DM,DM-T04,practice,Practice: Apriori Association Rules,2026-10-02,2026-10-05,25,30,low,completed,2026-10-04,synthetic
+T-U031-DM-12,U031,DM,DM-T03,assignment,Assignment: DBSCAN,2026-11-16,2026-11-25,60,60,low,not_started,,synthetic
+T-U031-DM-13,U031,DM,DM-T02,revision,Revision: K-Means Clustering,2026-11-15,2026-11-24,150,165,low,completed,2026-11-23,synthetic
+T-U031-AI-01,U031,AI,AI-T01,revision,Revision: Retrieval-Augmented Generation,2026-11-04,2026-11-06,120,120,low,not_started,,synthetic
+T-U031-AI-02,U031,AI,AI-T01,practice,Practice: Retrieval-Augmented Generation,2026-10-24,2026-11-07,25,25,medium,not_started,,synthetic
+T-U031-AI-03,U031,AI,AI-T01,assignment,Assignment: Retrieval-Augmented Generation,2026-10-29,2026-11-11,120,110,high,completed,2026-11-09,synthetic
+T-U031-AI-04,U031,AI,AI-T06,revision,Revision: AI Safety,2026-10-26,2026-11-02,120,115,low,not_started,,synthetic
+T-U031-AI-05,U031,AI,AI-T05,practice,Practice: Model Evaluation,2026-10-23,2026-10-26,25,30,low,completed,2026-10-25,synthetic
+T-U031-AI-06,U031,AI,AI-T03,revision,Revision: Embeddings,2026-09-29,2026-10-09,60,60,high,completed,2026-10-07,synthetic
+T-U031-AI-07,U031,AI,AI-T03,reading,Reading: Embeddings,2026-10-21,2026-10-27,60,70,medium,completed,2026-10-25,synthetic
+T-U031-AI-08,U031,AI,AI-T05,assignment,Assignment: Model Evaluation,2026-10-10,2026-10-16,25,20,medium,not_started,,synthetic
+T-U031-AI-09,U031,AI,AI-T04,practice,Practice: Agent Tools,2026-10-27,2026-11-01,90,105,high,completed,2026-11-01,synthetic
+T-U031-AI-10,U031,AI,AI-T05,revision,Revision: Model Evaluation,2026-09-30,2026-10-07,75,85,medium,completed,2026-10-06,synthetic
+T-U031-AI-11,U031,AI,AI-T01,revision,Revision: Retrieval-Augmented Generation,2026-10-29,2026-11-06,25,25,medium,completed,2026-11-05,synthetic
+T-U031-AI-12,U031,AI,AI-T01,practice,Practice: Retrieval-Augmented Generation,2026-10-15,2026-10-17,25,25,high,completed,2026-10-16,synthetic
+T-U032-DM-01,U032,DM,DM-T03,practice,Practice: DBSCAN,2026-10-23,2026-10-28,120,140,medium,completed,2026-10-26,synthetic
+T-U032-DM-02,U032,DM,DM-T04,revision,Revision: Apriori Association Rules,2026-10-23,2026-11-04,75,75,low,completed,2026-11-03,synthetic
+T-U032-DM-03,U032,DM,DM-T04,practice,Practice: Apriori Association Rules,2026-10-13,2026-10-27,75,80,high,completed,2026-10-27,synthetic
+T-U032-DM-04,U032,DM,DM-T06,practice,Practice: Anomaly Detection,2026-11-09,2026-11-23,75,70,low,completed,2026-11-21,synthetic
+T-U032-DM-05,U032,DM,DM-T06,practice,Practice: Anomaly Detection,2026-09-26,2026-10-04,150,170,medium,completed,2026-10-03,synthetic
+T-U032-DM-06,U032,DM,DM-T06,practice,Practice: Anomaly Detection,2026-10-12,2026-10-20,150,140,low,completed,2026-10-19,synthetic
+T-U032-DM-07,U032,DM,DM-T01,revision,Revision: Exploratory Data Analysis,2026-09-29,2026-10-03,90,85,low,completed,2026-10-01,synthetic
+T-U032-DM-08,U032,DM,DM-T02,revision,Revision: K-Means Clustering,2026-11-14,2026-11-28,75,85,low,completed,2026-11-27,synthetic
+T-U032-DM-09,U032,DM,DM-T03,assignment,Assignment: DBSCAN,2026-10-28,2026-10-30,40,40,low,not_started,,synthetic
+T-U032-DM-10,U032,DM,DM-T01,reading,Reading: Exploratory Data Analysis,2026-10-08,2026-10-15,25,25,medium,completed,2026-10-15,synthetic
+T-U032-DM-11,U032,DM,DM-T05,revision,Revision: Principal Component Analysis,2026-11-06,2026-11-11,150,165,low,completed,2026-11-10,synthetic
+T-U032-DM-12,U032,DM,DM-T01,reading,Reading: Exploratory Data Analysis,2026-10-22,2026-10-25,120,135,high,not_started,,synthetic
+T-U032-ML-01,U032,ML,ML-T02,reading,Reading: Logistic Regression,2026-11-19,2026-11-22,150,175,high,completed,2026-11-20,synthetic
+T-U032-ML-02,U032,ML,ML-T03,practice,Practice: Random Forest,2026-10-10,2026-10-21,25,30,low,completed,2026-10-21,synthetic
+T-U032-ML-03,U032,ML,ML-T03,assignment,Assignment: Random Forest,2026-10-30,2026-11-01,90,100,low,completed,2026-10-31,synthetic
+T-U032-ML-04,U032,ML,ML-T05,revision,Revision: Feature Engineering,2026-11-15,2026-11-23,120,140,high,completed,2026-11-23,synthetic
+T-U032-ML-05,U032,ML,ML-T05,practice,Practice: Feature Engineering,2026-10-23,2026-10-26,120,100,high,completed,2026-10-26,synthetic
+T-U032-ML-06,U032,ML,ML-T06,revision,Revision: Model Metrics,2026-09-27,2026-10-03,40,40,medium,completed,2026-10-01,synthetic
+T-U032-ML-07,U032,ML,ML-T06,revision,Revision: Model Metrics,2026-11-11,2026-11-23,25,25,low,completed,2026-11-23,synthetic
+T-U032-ML-08,U032,ML,ML-T06,revision,Revision: Model Metrics,2026-10-16,2026-10-26,90,85,medium,completed,2026-10-25,synthetic
+T-U032-ML-09,U032,ML,ML-T06,practice,Practice: Model Metrics,2026-10-17,2026-10-21,150,165,medium,completed,2026-10-21,synthetic
+T-U032-ML-10,U032,ML,ML-T03,practice,Practice: Random Forest,2026-11-12,2026-11-17,25,30,medium,completed,2026-11-17,synthetic
+T-U032-ML-11,U032,ML,ML-T04,practice,Practice: Gradient Boosting,2026-11-08,2026-11-16,90,85,medium,completed,2026-11-16,synthetic
+T-U033-DB-01,U033,DB,DB-T02,assignment,Assignment: SQL Joins,2026-09-27,2026-09-29,40,35,high,completed,2026-09-27,synthetic
+T-U033-DB-02,U033,DB,DB-T01,assignment,Assignment: Relational Modeling,2026-11-07,2026-11-17,40,35,low,completed,2026-11-15,synthetic
+T-U033-DB-03,U033,DB,DB-T06,revision,Revision: Data Warehousing,2026-11-08,2026-11-19,120,145,medium,completed,2026-11-18,synthetic
+T-U033-DB-04,U033,DB,DB-T02,revision,Revision: SQL Joins,2026-10-05,2026-10-19,60,65,low,completed,2026-10-18,synthetic
+T-U033-DB-05,U033,DB,DB-T05,reading,Reading: Query Optimization,2026-09-29,2026-10-11,120,115,high,completed,2026-10-11,synthetic
+T-U033-DB-06,U033,DB,DB-T03,reading,Reading: Normalization,2026-11-16,2026-11-30,25,25,high,not_started,,synthetic
+T-U033-DB-07,U033,DB,DB-T02,reading,Reading: SQL Joins,2026-11-18,2026-11-24,90,75,high,not_started,,synthetic
+T-U033-DB-08,U033,DB,DB-T01,revision,Revision: Relational Modeling,2026-11-14,2026-11-23,120,125,high,not_started,,synthetic
+T-U033-DB-09,U033,DB,DB-T04,assignment,Assignment: Transactions,2026-11-01,2026-11-12,150,150,high,in_progress,,synthetic
+T-U033-DB-10,U033,DB,DB-T02,practice,Practice: SQL Joins,2026-10-02,2026-10-04,40,45,high,in_progress,,synthetic
+T-U033-DB-11,U033,DB,DB-T05,assignment,Assignment: Query Optimization,2026-11-17,2026-11-20,120,130,low,completed,2026-11-19,synthetic
+T-U033-DB-12,U033,DB,DB-T04,revision,Revision: Transactions,2026-10-25,2026-11-06,150,150,low,completed,2026-11-06,synthetic
+T-U033-RS-01,U033,RS,RS-T02,revision,Revision: TF-IDF and Cosine Similarity,2026-10-06,2026-10-13,25,20,medium,completed,2026-10-11,synthetic
+T-U033-RS-02,U033,RS,RS-T06,revision,Revision: Cold Start,2026-11-04,2026-11-14,25,25,medium,completed,2026-11-14,synthetic
+T-U033-RS-03,U033,RS,RS-T01,assignment,Assignment: Content-Based Filtering,2026-09-26,2026-10-07,120,105,low,completed,2026-10-05,synthetic
+T-U033-RS-04,U033,RS,RS-T01,practice,Practice: Content-Based Filtering,2026-10-10,2026-10-12,120,130,high,completed,2026-10-11,synthetic
+T-U033-RS-05,U033,RS,RS-T01,practice,Practice: Content-Based Filtering,2026-11-18,2026-11-28,120,125,low,completed,2026-11-28,synthetic
+T-U033-RS-06,U033,RS,RS-T05,revision,Revision: Recommendation Evaluation,2026-10-26,2026-11-01,40,45,high,completed,2026-10-31,synthetic
+T-U033-RS-07,U033,RS,RS-T04,practice,Practice: Hybrid Recommendation,2026-11-13,2026-11-26,90,80,low,completed,2026-11-25,synthetic
+T-U033-RS-08,U033,RS,RS-T04,practice,Practice: Hybrid Recommendation,2026-10-08,2026-10-11,40,35,medium,completed,2026-10-10,synthetic
+T-U033-RS-09,U033,RS,RS-T01,practice,Practice: Content-Based Filtering,2026-10-11,2026-10-16,25,25,medium,not_started,,synthetic
+T-U033-RS-10,U033,RS,RS-T03,revision,Revision: Collaborative Filtering,2026-10-13,2026-10-18,90,105,high,completed,2026-10-18,synthetic
+T-U033-RS-11,U033,RS,RS-T04,assignment,Assignment: Hybrid Recommendation,2026-10-11,2026-10-18,120,125,low,completed,2026-10-16,synthetic
+T-U033-RS-12,U033,RS,RS-T06,practice,Practice: Cold Start,2026-11-09,2026-11-15,25,30,high,in_progress,,synthetic
+T-U033-RS-13,U033,RS,RS-T04,reading,Reading: Hybrid Recommendation,2026-10-26,2026-11-03,40,45,low,completed,2026-11-03,synthetic
+T-U034-RS-01,U034,RS,RS-T02,revision,Revision: TF-IDF and Cosine Similarity,2026-10-03,2026-10-11,75,90,high,completed,2026-10-09,synthetic
+T-U034-RS-02,U034,RS,RS-T03,practice,Practice: Collaborative Filtering,2026-10-12,2026-10-20,25,20,low,completed,2026-10-20,synthetic
+T-U034-RS-03,U034,RS,RS-T06,practice,Practice: Cold Start,2026-11-15,2026-11-27,120,120,medium,completed,2026-11-26,synthetic
+T-U034-RS-04,U034,RS,RS-T03,practice,Practice: Collaborative Filtering,2026-11-11,2026-11-21,150,155,low,completed,2026-11-19,synthetic
+T-U034-RS-05,U034,RS,RS-T06,assignment,Assignment: Cold Start,2026-10-28,2026-11-08,90,110,low,not_started,,synthetic
+T-U034-RS-06,U034,RS,RS-T06,practice,Practice: Cold Start,2026-11-17,2026-11-24,150,175,low,in_progress,,synthetic
+T-U034-RS-07,U034,RS,RS-T03,assignment,Assignment: Collaborative Filtering,2026-10-20,2026-10-31,120,145,low,completed,2026-10-31,synthetic
+T-U034-RS-08,U034,RS,RS-T04,assignment,Assignment: Hybrid Recommendation,2026-10-04,2026-10-11,120,125,high,in_progress,,synthetic
+T-U034-RS-09,U034,RS,RS-T01,reading,Reading: Content-Based Filtering,2026-09-25,2026-10-07,75,90,medium,not_started,,synthetic
+T-U034-RS-10,U034,RS,RS-T05,reading,Reading: Recommendation Evaluation,2026-09-29,2026-10-11,150,180,high,completed,2026-10-09,synthetic
+T-U034-RS-11,U034,RS,RS-T02,assignment,Assignment: TF-IDF and Cosine Similarity,2026-10-30,2026-11-12,75,70,medium,not_started,,synthetic
+T-U034-RS-12,U034,RS,RS-T05,reading,Reading: Recommendation Evaluation,2026-10-24,2026-10-29,25,25,medium,completed,2026-10-29,synthetic
+T-U034-RS-13,U034,RS,RS-T06,reading,Reading: Cold Start,2026-11-03,2026-11-17,150,145,medium,not_started,,synthetic
+T-U034-ML-01,U034,ML,ML-T01,reading,Reading: Train-Test Split,2026-09-27,2026-10-05,60,60,low,not_started,,synthetic
+T-U034-ML-02,U034,ML,ML-T01,revision,Revision: Train-Test Split,2026-11-06,2026-11-17,60,65,high,completed,2026-11-16,synthetic
+T-U034-ML-03,U034,ML,ML-T04,practice,Practice: Gradient Boosting,2026-10-05,2026-10-09,25,25,low,completed,2026-10-08,synthetic
+T-U034-ML-04,U034,ML,ML-T04,assignment,Assignment: Gradient Boosting,2026-10-14,2026-10-21,150,150,high,not_started,,synthetic
+T-U034-ML-05,U034,ML,ML-T03,assignment,Assignment: Random Forest,2026-11-03,2026-11-06,150,135,medium,completed,2026-11-05,synthetic
+T-U034-ML-06,U034,ML,ML-T06,revision,Revision: Model Metrics,2026-10-31,2026-11-13,90,80,low,in_progress,,synthetic
+T-U034-ML-07,U034,ML,ML-T06,assignment,Assignment: Model Metrics,2026-11-08,2026-11-18,75,65,medium,in_progress,,synthetic
+T-U034-DB-01,U034,DB,DB-T05,assignment,Assignment: Query Optimization,2026-11-10,2026-11-24,90,105,low,completed,2026-11-22,synthetic
+T-U034-DB-02,U034,DB,DB-T01,practice,Practice: Relational Modeling,2026-11-10,2026-11-24,40,35,medium,completed,2026-11-23,synthetic
+T-U034-DB-03,U034,DB,DB-T02,revision,Revision: SQL Joins,2026-10-14,2026-10-26,40,45,low,in_progress,,synthetic
+T-U034-DB-04,U034,DB,DB-T06,revision,Revision: Data Warehousing,2026-10-03,2026-10-17,150,160,low,not_started,,synthetic
+T-U034-DB-05,U034,DB,DB-T02,reading,Reading: SQL Joins,2026-11-08,2026-11-19,75,90,medium,completed,2026-11-19,synthetic
+T-U034-DB-06,U034,DB,DB-T04,assignment,Assignment: Transactions,2026-10-26,2026-11-06,150,130,high,completed,2026-11-05,synthetic
+T-U034-DB-07,U034,DB,DB-T02,practice,Practice: SQL Joins,2026-11-02,2026-11-10,75,75,low,completed,2026-11-09,synthetic
+T-U034-DB-08,U034,DB,DB-T01,reading,Reading: Relational Modeling,2026-10-11,2026-10-15,90,90,medium,not_started,,synthetic
+T-U034-DB-09,U034,DB,DB-T02,reading,Reading: SQL Joins,2026-10-12,2026-10-14,75,70,low,completed,2026-10-14,synthetic
+T-U035-DM-01,U035,DM,DM-T01,practice,Practice: Exploratory Data Analysis,2026-10-18,2026-11-01,75,65,high,completed,2026-11-01,synthetic
+T-U035-DM-02,U035,DM,DM-T02,practice,Practice: K-Means Clustering,2026-10-31,2026-11-13,25,25,low,completed,2026-11-11,synthetic
+T-U035-DM-03,U035,DM,DM-T04,revision,Revision: Apriori Association Rules,2026-10-08,2026-10-17,40,45,high,completed,2026-10-16,synthetic
+T-U035-DM-04,U035,DM,DM-T04,assignment,Assignment: Apriori Association Rules,2026-09-30,2026-10-06,40,45,low,completed,2026-10-06,synthetic
+T-U035-DM-05,U035,DM,DM-T03,revision,Revision: DBSCAN,2026-10-09,2026-10-22,60,60,medium,completed,2026-10-20,synthetic
+T-U035-DM-06,U035,DM,DM-T04,reading,Reading: Apriori Association Rules,2026-10-23,2026-10-29,90,90,low,not_started,,synthetic
+T-U035-DM-07,U035,DM,DM-T04,reading,Reading: Apriori Association Rules,2026-10-07,2026-10-11,90,105,low,completed,2026-10-10,synthetic
+T-U035-DM-08,U035,DM,DM-T01,revision,Revision: Exploratory Data Analysis,2026-11-11,2026-11-22,150,145,low,not_started,,synthetic
+T-U035-DM-09,U035,DM,DM-T06,reading,Reading: Anomaly Detection,2026-09-30,2026-10-12,75,65,low,completed,2026-10-10,synthetic
+T-U035-DM-10,U035,DM,DM-T03,practice,Practice: DBSCAN,2026-11-02,2026-11-11,90,90,low,completed,2026-11-11,synthetic
+T-U035-DM-11,U035,DM,DM-T01,revision,Revision: Exploratory Data Analysis,2026-11-20,2026-12-02,120,115,high,not_started,,synthetic
+T-U035-DM-12,U035,DM,DM-T01,revision,Revision: Exploratory Data Analysis,2026-10-10,2026-10-20,75,80,high,completed,2026-10-19,synthetic
+T-U035-DM-13,U035,DM,DM-T04,revision,Revision: Apriori Association Rules,2026-11-20,2026-12-03,150,150,medium,not_started,,synthetic
+T-U035-AI-01,U035,AI,AI-T02,revision,Revision: Prompt Design,2026-10-20,2026-10-28,90,85,high,completed,2026-10-28,synthetic
+T-U035-AI-02,U035,AI,AI-T06,practice,Practice: AI Safety,2026-10-20,2026-10-31,60,65,medium,in_progress,,synthetic
+T-U035-AI-03,U035,AI,AI-T02,revision,Revision: Prompt Design,2026-10-12,2026-10-26,120,110,low,completed,2026-10-26,synthetic
+T-U035-AI-04,U035,AI,AI-T05,revision,Revision: Model Evaluation,2026-11-09,2026-11-11,40,35,low,completed,2026-11-09,synthetic
+T-U035-AI-05,U035,AI,AI-T05,practice,Practice: Model Evaluation,2026-10-14,2026-10-19,120,130,medium,completed,2026-10-17,synthetic
+T-U035-AI-06,U035,AI,AI-T02,revision,Revision: Prompt Design,2026-10-25,2026-11-02,40,45,low,in_progress,,synthetic
+T-U035-AI-07,U035,AI,AI-T01,practice,Practice: Retrieval-Augmented Generation,2026-11-11,2026-11-23,75,80,low,not_started,,synthetic
+T-U035-AI-08,U035,AI,AI-T02,practice,Practice: Prompt Design,2026-10-31,2026-11-06,75,70,high,completed,2026-11-04,synthetic
+T-U035-AI-09,U035,AI,AI-T02,assignment,Assignment: Prompt Design,2026-11-13,2026-11-23,25,25,medium,in_progress,,synthetic
+T-U035-AI-10,U035,AI,AI-T01,assignment,Assignment: Retrieval-Augmented Generation,2026-10-11,2026-10-24,150,155,high,not_started,,synthetic
+T-U035-AI-11,U035,AI,AI-T02,reading,Reading: Prompt Design,2026-10-14,2026-10-17,75,70,high,completed,2026-10-15,synthetic
+T-U035-AI-12,U035,AI,AI-T03,revision,Revision: Embeddings,2026-11-03,2026-11-11,40,50,high,not_started,,synthetic
+T-U036-DB-01,U036,DB,DB-T04,assignment,Assignment: Transactions,2026-10-01,2026-10-09,25,25,low,completed,2026-10-08,synthetic
+T-U036-DB-02,U036,DB,DB-T04,reading,Reading: Transactions,2026-10-02,2026-10-04,40,40,medium,in_progress,,synthetic
+T-U036-DB-03,U036,DB,DB-T04,practice,Practice: Transactions,2026-11-11,2026-11-19,25,25,low,not_started,,synthetic
+T-U036-DB-04,U036,DB,DB-T02,assignment,Assignment: SQL Joins,2026-10-14,2026-10-24,150,180,high,completed,2026-10-23,synthetic
+T-U036-DB-05,U036,DB,DB-T02,revision,Revision: SQL Joins,2026-11-12,2026-11-20,75,70,high,completed,2026-11-19,synthetic
+T-U036-DB-06,U036,DB,DB-T03,practice,Practice: Normalization,2026-10-10,2026-10-22,25,25,high,not_started,,synthetic
+T-U036-DB-07,U036,DB,DB-T04,practice,Practice: Transactions,2026-11-10,2026-11-24,75,70,low,not_started,,synthetic
+T-U036-AI-01,U036,AI,AI-T04,revision,Revision: Agent Tools,2026-10-08,2026-10-14,75,85,medium,completed,2026-10-14,synthetic
+T-U036-AI-02,U036,AI,AI-T04,assignment,Assignment: Agent Tools,2026-10-17,2026-10-20,90,105,low,completed,2026-10-19,synthetic
+T-U036-AI-03,U036,AI,AI-T03,practice,Practice: Embeddings,2026-10-17,2026-10-31,150,155,high,not_started,,synthetic
+T-U036-AI-04,U036,AI,AI-T01,revision,Revision: Retrieval-Augmented Generation,2026-10-09,2026-10-13,150,175,medium,completed,2026-10-13,synthetic
+T-U036-AI-05,U036,AI,AI-T05,assignment,Assignment: Model Evaluation,2026-09-30,2026-10-11,75,80,low,completed,2026-10-10,synthetic
+T-U036-AI-06,U036,AI,AI-T06,practice,Practice: AI Safety,2026-11-17,2026-11-21,75,95,low,completed,2026-11-20,synthetic
+T-U036-AI-07,U036,AI,AI-T04,practice,Practice: Agent Tools,2026-11-19,2026-12-03,40,35,medium,in_progress,,synthetic
+T-U036-AI-08,U036,AI,AI-T05,practice,Practice: Model Evaluation,2026-11-02,2026-11-15,90,100,medium,completed,2026-11-14,synthetic
+T-U036-AI-09,U036,AI,AI-T04,practice,Practice: Agent Tools,2026-10-09,2026-10-14,120,105,high,completed,2026-10-14,synthetic
+T-U036-AI-10,U036,AI,AI-T06,practice,Practice: AI Safety,2026-10-28,2026-11-03,120,105,low,completed,2026-11-02,synthetic
+T-U036-AI-11,U036,AI,AI-T01,reading,Reading: Retrieval-Augmented Generation,2026-10-12,2026-10-24,40,35,medium,completed,2026-10-24,synthetic
+T-U036-AI-12,U036,AI,AI-T01,practice,Practice: Retrieval-Augmented Generation,2026-11-14,2026-11-20,40,35,high,completed,2026-11-18,synthetic
+T-U036-AI-13,U036,AI,AI-T04,revision,Revision: Agent Tools,2026-10-03,2026-10-17,90,110,low,completed,2026-10-16,synthetic
+T-U037-RS-01,U037,RS,RS-T03,reading,Reading: Collaborative Filtering,2026-09-27,2026-10-11,75,75,low,completed,2026-10-11,synthetic
+T-U037-RS-02,U037,RS,RS-T04,assignment,Assignment: Hybrid Recommendation,2026-10-09,2026-10-13,150,185,low,completed,2026-10-13,synthetic
+T-U037-RS-03,U037,RS,RS-T05,revision,Revision: Recommendation Evaluation,2026-11-16,2026-11-29,150,170,low,not_started,,synthetic
+T-U037-RS-04,U037,RS,RS-T02,practice,Practice: TF-IDF and Cosine Similarity,2026-09-27,2026-10-01,75,75,high,completed,2026-10-01,synthetic
+T-U037-RS-05,U037,RS,RS-T05,revision,Revision: Recommendation Evaluation,2026-11-11,2026-11-19,150,130,medium,completed,2026-11-17,synthetic
+T-U037-RS-06,U037,RS,RS-T03,assignment,Assignment: Collaborative Filtering,2026-10-21,2026-10-28,75,65,low,completed,2026-10-28,synthetic
+T-U037-RS-07,U037,RS,RS-T05,practice,Practice: Recommendation Evaluation,2026-10-09,2026-10-21,90,110,medium,completed,2026-10-21,synthetic
+T-U037-RS-08,U037,RS,RS-T04,reading,Reading: Hybrid Recommendation,2026-10-03,2026-10-06,150,140,low,completed,2026-10-05,synthetic
+T-U037-RS-09,U037,RS,RS-T03,reading,Reading: Collaborative Filtering,2026-10-03,2026-10-17,25,30,medium,completed,2026-10-17,synthetic
+T-U037-RS-10,U037,RS,RS-T06,reading,Reading: Cold Start,2026-10-19,2026-10-24,60,60,low,completed,2026-10-24,synthetic
+T-U037-RS-11,U037,RS,RS-T05,assignment,Assignment: Recommendation Evaluation,2026-10-10,2026-10-20,25,30,high,completed,2026-10-19,synthetic
+T-U037-DB-01,U037,DB,DB-T04,revision,Revision: Transactions,2026-09-27,2026-10-04,120,120,low,completed,2026-10-02,synthetic
+T-U037-DB-02,U037,DB,DB-T04,reading,Reading: Transactions,2026-10-03,2026-10-12,60,75,low,completed,2026-10-10,synthetic
+T-U037-DB-03,U037,DB,DB-T01,revision,Revision: Relational Modeling,2026-09-30,2026-10-14,25,25,medium,not_started,,synthetic
+T-U037-DB-04,U037,DB,DB-T01,revision,Revision: Relational Modeling,2026-10-12,2026-10-17,40,40,low,completed,2026-10-15,synthetic
+T-U037-DB-05,U037,DB,DB-T03,revision,Revision: Normalization,2026-10-20,2026-10-31,75,80,low,completed,2026-10-29,synthetic
+T-U037-DB-06,U037,DB,DB-T04,revision,Revision: Transactions,2026-09-25,2026-09-29,60,65,low,completed,2026-09-27,synthetic
+T-U037-DB-07,U037,DB,DB-T05,assignment,Assignment: Query Optimization,2026-10-16,2026-10-27,25,30,high,completed,2026-10-27,synthetic
+T-U037-DB-08,U037,DB,DB-T03,practice,Practice: Normalization,2026-11-03,2026-11-05,75,75,high,completed,2026-11-05,synthetic
+T-U037-DB-09,U037,DB,DB-T01,practice,Practice: Relational Modeling,2026-11-02,2026-11-06,60,70,low,completed,2026-11-04,synthetic
+T-U037-DB-10,U037,DB,DB-T04,assignment,Assignment: Transactions,2026-11-18,2026-11-30,150,185,high,not_started,,synthetic
+T-U037-DB-11,U037,DB,DB-T05,assignment,Assignment: Query Optimization,2026-11-09,2026-11-18,75,85,low,completed,2026-11-17,synthetic
+T-U037-DB-12,U037,DB,DB-T06,reading,Reading: Data Warehousing,2026-09-27,2026-10-10,150,140,high,completed,2026-10-10,synthetic
+T-U037-DB-13,U037,DB,DB-T01,assignment,Assignment: Relational Modeling,2026-10-18,2026-10-31,120,125,low,completed,2026-10-31,synthetic
+T-U038-AI-01,U038,AI,AI-T01,practice,Practice: Retrieval-Augmented Generation,2026-11-18,2026-11-23,25,30,low,not_started,,synthetic
+T-U038-AI-02,U038,AI,AI-T02,revision,Revision: Prompt Design,2026-11-04,2026-11-13,60,55,high,in_progress,,synthetic
+T-U038-AI-03,U038,AI,AI-T05,practice,Practice: Model Evaluation,2026-10-27,2026-10-31,75,95,medium,in_progress,,synthetic
+T-U038-AI-04,U038,AI,AI-T06,practice,Practice: AI Safety,2026-10-31,2026-11-11,60,70,medium,not_started,,synthetic
+T-U038-AI-05,U038,AI,AI-T03,revision,Revision: Embeddings,2026-11-02,2026-11-10,25,25,low,completed,2026-11-08,synthetic
+T-U038-AI-06,U038,AI,AI-T02,revision,Revision: Prompt Design,2026-10-19,2026-10-28,75,75,medium,not_started,,synthetic
+T-U038-AI-07,U038,AI,AI-T01,reading,Reading: Retrieval-Augmented Generation,2026-10-17,2026-10-19,120,145,medium,completed,2026-10-17,synthetic
+T-U038-AI-08,U038,AI,AI-T06,practice,Practice: AI Safety,2026-10-19,2026-10-29,25,30,medium,completed,2026-10-28,synthetic
+T-U038-AI-09,U038,AI,AI-T04,practice,Practice: Agent Tools,2026-10-07,2026-10-17,60,65,medium,in_progress,,synthetic
+T-U038-DB-01,U038,DB,DB-T04,reading,Reading: Transactions,2026-11-16,2026-11-27,60,70,low,completed,2026-11-25,synthetic
+T-U038-DB-02,U038,DB,DB-T03,assignment,Assignment: Normalization,2026-10-12,2026-10-20,150,155,low,completed,2026-10-20,synthetic
+T-U038-DB-03,U038,DB,DB-T04,practice,Practice: Transactions,2026-11-10,2026-11-21,40,40,high,completed,2026-11-20,synthetic
+T-U038-DB-04,U038,DB,DB-T05,revision,Revision: Query Optimization,2026-11-01,2026-11-14,120,115,high,in_progress,,synthetic
+T-U038-DB-05,U038,DB,DB-T06,reading,Reading: Data Warehousing,2026-10-14,2026-10-24,90,110,medium,completed,2026-10-24,synthetic
+T-U038-DB-06,U038,DB,DB-T03,assignment,Assignment: Normalization,2026-09-26,2026-10-10,120,130,medium,in_progress,,synthetic
+T-U038-DB-07,U038,DB,DB-T04,practice,Practice: Transactions,2026-11-20,2026-11-24,150,155,medium,completed,2026-11-24,synthetic
+T-U039-DB-01,U039,DB,DB-T02,reading,Reading: SQL Joins,2026-11-13,2026-11-23,150,175,low,completed,2026-11-23,synthetic
+T-U039-DB-02,U039,DB,DB-T05,revision,Revision: Query Optimization,2026-10-31,2026-11-05,120,150,low,completed,2026-11-05,synthetic
+T-U039-DB-03,U039,DB,DB-T03,reading,Reading: Normalization,2026-11-01,2026-11-08,120,105,low,completed,2026-11-07,synthetic
+T-U039-DB-04,U039,DB,DB-T04,reading,Reading: Transactions,2026-11-15,2026-11-17,40,35,high,completed,2026-11-15,synthetic
+T-U039-DB-05,U039,DB,DB-T03,assignment,Assignment: Normalization,2026-10-28,2026-11-03,60,55,low,completed,2026-11-01,synthetic
+T-U039-DB-06,U039,DB,DB-T01,practice,Practice: Relational Modeling,2026-10-10,2026-10-21,40,40,low,completed,2026-10-19,synthetic
+T-U039-DB-07,U039,DB,DB-T04,reading,Reading: Transactions,2026-09-27,2026-09-29,40,40,low,not_started,,synthetic
+T-U039-DB-08,U039,DB,DB-T02,reading,Reading: SQL Joins,2026-10-09,2026-10-16,90,100,medium,not_started,,synthetic
+T-U039-DB-09,U039,DB,DB-T03,assignment,Assignment: Normalization,2026-11-04,2026-11-12,120,150,low,in_progress,,synthetic
+T-U039-DB-10,U039,DB,DB-T03,practice,Practice: Normalization,2026-11-16,2026-11-22,75,75,low,completed,2026-11-20,synthetic
+T-U039-DB-11,U039,DB,DB-T05,practice,Practice: Query Optimization,2026-10-26,2026-11-02,120,130,low,completed,2026-11-01,synthetic
+T-U039-RS-01,U039,RS,RS-T05,revision,Revision: Recommendation Evaluation,2026-10-29,2026-11-05,120,150,medium,completed,2026-11-04,synthetic
+T-U039-RS-02,U039,RS,RS-T05,practice,Practice: Recommendation Evaluation,2026-11-08,2026-11-19,40,50,high,completed,2026-11-18,synthetic
+T-U039-RS-03,U039,RS,RS-T03,assignment,Assignment: Collaborative Filtering,2026-10-10,2026-10-20,90,80,high,in_progress,,synthetic
+T-U039-RS-04,U039,RS,RS-T04,assignment,Assignment: Hybrid Recommendation,2026-11-18,2026-12-01,120,105,high,not_started,,synthetic
+T-U039-RS-05,U039,RS,RS-T04,reading,Reading: Hybrid Recommendation,2026-10-11,2026-10-16,120,140,high,completed,2026-10-16,synthetic
+T-U039-RS-06,U039,RS,RS-T02,practice,Practice: TF-IDF and Cosine Similarity,2026-10-16,2026-10-22,60,75,low,in_progress,,synthetic
+T-U039-RS-07,U039,RS,RS-T01,practice,Practice: Content-Based Filtering,2026-11-15,2026-11-21,60,65,high,completed,2026-11-19,synthetic
+T-U039-RS-08,U039,RS,RS-T05,reading,Reading: Recommendation Evaluation,2026-11-14,2026-11-19,25,25,low,completed,2026-11-19,synthetic
+T-U039-RS-09,U039,RS,RS-T03,practice,Practice: Collaborative Filtering,2026-11-10,2026-11-22,150,130,medium,not_started,,synthetic
+T-U040-RS-01,U040,RS,RS-T01,assignment,Assignment: Content-Based Filtering,2026-10-01,2026-10-05,60,60,medium,completed,2026-10-04,synthetic
+T-U040-RS-02,U040,RS,RS-T01,practice,Practice: Content-Based Filtering,2026-11-15,2026-11-27,120,115,high,completed,2026-11-25,synthetic
+T-U040-RS-03,U040,RS,RS-T01,reading,Reading: Content-Based Filtering,2026-09-25,2026-10-07,75,95,high,not_started,,synthetic
+T-U040-RS-04,U040,RS,RS-T05,assignment,Assignment: Recommendation Evaluation,2026-10-22,2026-10-26,90,75,high,completed,2026-10-25,synthetic
+T-U040-RS-05,U040,RS,RS-T05,reading,Reading: Recommendation Evaluation,2026-10-13,2026-10-21,25,30,low,not_started,,synthetic
+T-U040-RS-06,U040,RS,RS-T06,revision,Revision: Cold Start,2026-10-05,2026-10-10,120,125,medium,in_progress,,synthetic
+T-U040-RS-07,U040,RS,RS-T05,revision,Revision: Recommendation Evaluation,2026-11-20,2026-11-27,75,75,high,not_started,,synthetic
+T-U040-RS-08,U040,RS,RS-T06,revision,Revision: Cold Start,2026-11-02,2026-11-11,120,125,low,not_started,,synthetic
+T-U040-RS-09,U040,RS,RS-T01,assignment,Assignment: Content-Based Filtering,2026-10-18,2026-10-24,40,35,low,completed,2026-10-24,synthetic
+T-U040-RS-10,U040,RS,RS-T04,revision,Revision: Hybrid Recommendation,2026-11-17,2026-11-24,25,20,medium,completed,2026-11-24,synthetic
+T-U040-RS-11,U040,RS,RS-T01,reading,Reading: Content-Based Filtering,2026-10-24,2026-10-29,60,55,medium,not_started,,synthetic
+T-U040-RS-12,U040,RS,RS-T01,practice,Practice: Content-Based Filtering,2026-11-03,2026-11-17,90,110,low,not_started,,synthetic
+T-U040-AI-01,U040,AI,AI-T04,assignment,Assignment: Agent Tools,2026-10-31,2026-11-12,75,75,low,not_started,,synthetic
+T-U040-AI-02,U040,AI,AI-T01,practice,Practice: Retrieval-Augmented Generation,2026-11-19,2026-12-03,60,55,medium,not_started,,synthetic
+T-U040-AI-03,U040,AI,AI-T03,reading,Reading: Embeddings,2026-11-07,2026-11-11,90,90,high,completed,2026-11-10,synthetic
+T-U040-AI-04,U040,AI,AI-T01,reading,Reading: Retrieval-Augmented Generation,2026-11-09,2026-11-20,40,45,low,in_progress,,synthetic
+T-U040-AI-05,U040,AI,AI-T03,assignment,Assignment: Embeddings,2026-10-30,2026-11-09,120,125,high,in_progress,,synthetic
+T-U040-AI-06,U040,AI,AI-T05,reading,Reading: Model Evaluation,2026-10-05,2026-10-17,90,110,low,completed,2026-10-15,synthetic
+T-U040-AI-07,U040,AI,AI-T04,reading,Reading: Agent Tools,2026-09-29,2026-10-11,25,25,medium,in_progress,,synthetic
+T-U041-RS-01,U041,RS,RS-T04,reading,Reading: Hybrid Recommendation,2026-11-05,2026-11-09,90,105,low,completed,2026-11-07,synthetic
+T-U041-RS-02,U041,RS,RS-T03,assignment,Assignment: Collaborative Filtering,2026-11-20,2026-11-25,120,120,medium,completed,2026-11-23,synthetic
+T-U041-RS-03,U041,RS,RS-T06,revision,Revision: Cold Start,2026-10-08,2026-10-21,75,75,low,completed,2026-10-21,synthetic
+T-U041-RS-04,U041,RS,RS-T04,revision,Revision: Hybrid Recommendation,2026-10-13,2026-10-15,150,160,low,completed,2026-10-14,synthetic
+T-U041-RS-05,U041,RS,RS-T01,practice,Practice: Content-Based Filtering,2026-10-07,2026-10-13,150,185,low,completed,2026-10-13,synthetic
+T-U041-RS-06,U041,RS,RS-T02,assignment,Assignment: TF-IDF and Cosine Similarity,2026-11-09,2026-11-20,75,95,high,not_started,,synthetic
+T-U041-RS-07,U041,RS,RS-T03,reading,Reading: Collaborative Filtering,2026-09-30,2026-10-10,150,130,low,completed,2026-10-10,synthetic
+T-U041-RS-08,U041,RS,RS-T02,practice,Practice: TF-IDF and Cosine Similarity,2026-10-07,2026-10-11,75,85,high,completed,2026-10-10,synthetic
+T-U041-RS-09,U041,RS,RS-T05,revision,Revision: Recommendation Evaluation,2026-10-16,2026-10-24,75,70,high,completed,2026-10-23,synthetic
+T-U041-RS-10,U041,RS,RS-T05,assignment,Assignment: Recommendation Evaluation,2026-10-17,2026-10-30,75,85,medium,completed,2026-10-29,synthetic
+T-U041-RS-11,U041,RS,RS-T03,assignment,Assignment: Collaborative Filtering,2026-11-03,2026-11-07,60,65,low,completed,2026-11-06,synthetic
+T-U041-ML-01,U041,ML,ML-T03,revision,Revision: Random Forest,2026-11-16,2026-11-29,75,90,low,not_started,,synthetic
+T-U041-ML-02,U041,ML,ML-T05,reading,Reading: Feature Engineering,2026-10-12,2026-10-18,150,180,low,completed,2026-10-18,synthetic
+T-U041-ML-03,U041,ML,ML-T04,revision,Revision: Gradient Boosting,2026-10-14,2026-10-24,25,25,medium,completed,2026-10-24,synthetic
+T-U041-ML-04,U041,ML,ML-T04,assignment,Assignment: Gradient Boosting,2026-10-23,2026-11-03,25,30,high,completed,2026-11-03,synthetic
+T-U041-ML-05,U041,ML,ML-T04,revision,Revision: Gradient Boosting,2026-11-07,2026-11-19,150,170,medium,completed,2026-11-19,synthetic
+T-U041-ML-06,U041,ML,ML-T04,reading,Reading: Gradient Boosting,2026-10-19,2026-10-21,25,25,high,completed,2026-10-21,synthetic
+T-U041-ML-07,U041,ML,ML-T05,revision,Revision: Feature Engineering,2026-10-31,2026-11-11,60,70,low,completed,2026-11-09,synthetic
+T-U041-ML-08,U041,ML,ML-T04,reading,Reading: Gradient Boosting,2026-11-15,2026-11-19,40,35,low,completed,2026-11-18,synthetic
+T-U041-ML-09,U041,ML,ML-T03,reading,Reading: Random Forest,2026-10-17,2026-10-28,25,25,low,completed,2026-10-28,synthetic
+T-U041-ML-10,U041,ML,ML-T02,assignment,Assignment: Logistic Regression,2026-10-30,2026-11-01,60,55,medium,completed,2026-10-31,synthetic
+T-U042-ML-01,U042,ML,ML-T04,practice,Practice: Gradient Boosting,2026-10-29,2026-10-31,40,35,medium,not_started,,synthetic
+T-U042-ML-02,U042,ML,ML-T04,revision,Revision: Gradient Boosting,2026-11-20,2026-11-29,90,110,low,not_started,,synthetic
+T-U042-ML-03,U042,ML,ML-T01,practice,Practice: Train-Test Split,2026-10-29,2026-11-06,150,165,medium,not_started,,synthetic
+T-U042-ML-04,U042,ML,ML-T03,revision,Revision: Random Forest,2026-10-19,2026-10-22,75,90,high,completed,2026-10-22,synthetic
+T-U042-ML-05,U042,ML,ML-T04,practice,Practice: Gradient Boosting,2026-11-12,2026-11-22,40,40,low,not_started,,synthetic
+T-U042-ML-06,U042,ML,ML-T05,revision,Revision: Feature Engineering,2026-11-07,2026-11-15,60,75,medium,completed,2026-11-14,synthetic
+T-U042-ML-07,U042,ML,ML-T02,assignment,Assignment: Logistic Regression,2026-10-01,2026-10-15,60,65,medium,in_progress,,synthetic
+T-U042-ML-08,U042,ML,ML-T03,reading,Reading: Random Forest,2026-10-12,2026-10-23,120,130,high,not_started,,synthetic
+T-U042-DB-01,U042,DB,DB-T02,practice,Practice: SQL Joins,2026-11-04,2026-11-08,40,40,low,not_started,,synthetic
+T-U042-DB-02,U042,DB,DB-T03,reading,Reading: Normalization,2026-10-08,2026-10-17,120,130,high,completed,2026-10-15,synthetic
+T-U042-DB-03,U042,DB,DB-T01,reading,Reading: Relational Modeling,2026-11-15,2026-11-25,120,140,low,in_progress,,synthetic
+T-U042-DB-04,U042,DB,DB-T06,reading,Reading: Data Warehousing,2026-10-21,2026-10-24,75,65,low,in_progress,,synthetic
+T-U042-DB-05,U042,DB,DB-T05,practice,Practice: Query Optimization,2026-10-08,2026-10-11,150,175,low,completed,2026-10-10,synthetic
+T-U042-DB-06,U042,DB,DB-T05,revision,Revision: Query Optimization,2026-10-16,2026-10-23,90,80,high,in_progress,,synthetic
+T-U042-DB-07,U042,DB,DB-T05,practice,Practice: Query Optimization,2026-10-31,2026-11-07,150,150,low,completed,2026-11-05,synthetic
+T-U042-DB-08,U042,DB,DB-T01,reading,Reading: Relational Modeling,2026-10-19,2026-10-27,150,135,medium,not_started,,synthetic
+T-U042-DB-09,U042,DB,DB-T05,revision,Revision: Query Optimization,2026-11-07,2026-11-21,150,185,medium,completed,2026-11-19,synthetic
+T-U042-DB-10,U042,DB,DB-T01,revision,Revision: Relational Modeling,2026-11-10,2026-11-19,75,65,medium,not_started,,synthetic
+T-U042-DB-11,U042,DB,DB-T06,revision,Revision: Data Warehousing,2026-11-14,2026-11-24,150,165,low,completed,2026-11-22,synthetic
+T-U043-AI-01,U043,AI,AI-T05,assignment,Assignment: Model Evaluation,2026-09-27,2026-10-03,25,25,low,not_started,,synthetic
+T-U043-AI-02,U043,AI,AI-T05,reading,Reading: Model Evaluation,2026-11-16,2026-11-24,120,120,low,completed,2026-11-22,synthetic
+T-U043-AI-03,U043,AI,AI-T03,reading,Reading: Embeddings,2026-10-25,2026-10-29,25,25,medium,completed,2026-10-28,synthetic
+T-U043-AI-04,U043,AI,AI-T02,revision,Revision: Prompt Design,2026-09-25,2026-10-07,90,80,medium,completed,2026-10-07,synthetic
+T-U043-AI-05,U043,AI,AI-T04,revision,Revision: Agent Tools,2026-10-29,2026-10-31,60,75,low,completed,2026-10-29,synthetic
+T-U043-AI-06,U043,AI,AI-T01,practice,Practice: Retrieval-Augmented Generation,2026-10-03,2026-10-05,90,95,low,completed,2026-10-05,synthetic
+T-U043-AI-07,U043,AI,AI-T06,reading,Reading: AI Safety,2026-10-27,2026-11-04,40,35,low,not_started,,synthetic
+T-U043-AI-08,U043,AI,AI-T06,practice,Practice: AI Safety,2026-10-24,2026-11-06,75,70,low,not_started,,synthetic
+T-U043-AI-09,U043,AI,AI-T05,revision,Revision: Model Evaluation,2026-10-01,2026-10-11,90,85,high,in_progress,,synthetic
+T-U043-AI-10,U043,AI,AI-T01,reading,Reading: Retrieval-Augmented Generation,2026-10-24,2026-10-30,60,65,medium,completed,2026-10-29,synthetic
+T-U043-AI-11,U043,AI,AI-T02,revision,Revision: Prompt Design,2026-11-18,2026-11-29,60,70,low,in_progress,,synthetic
+T-U043-DB-01,U043,DB,DB-T04,revision,Revision: Transactions,2026-10-15,2026-10-17,25,30,low,completed,2026-10-16,synthetic
+T-U043-DB-02,U043,DB,DB-T06,revision,Revision: Data Warehousing,2026-10-31,2026-11-13,120,125,low,not_started,,synthetic
+T-U043-DB-03,U043,DB,DB-T01,reading,Reading: Relational Modeling,2026-10-24,2026-10-26,90,85,low,completed,2026-10-24,synthetic
+T-U043-DB-04,U043,DB,DB-T02,assignment,Assignment: SQL Joins,2026-09-28,2026-10-09,90,110,low,completed,2026-10-08,synthetic
+T-U043-DB-05,U043,DB,DB-T03,reading,Reading: Normalization,2026-11-15,2026-11-24,120,125,high,completed,2026-11-23,synthetic
+T-U043-DB-06,U043,DB,DB-T03,revision,Revision: Normalization,2026-10-07,2026-10-15,25,30,low,completed,2026-10-14,synthetic
+T-U043-DB-07,U043,DB,DB-T01,practice,Practice: Relational Modeling,2026-11-07,2026-11-10,25,25,medium,completed,2026-11-09,synthetic
+T-U043-DB-08,U043,DB,DB-T02,revision,Revision: SQL Joins,2026-10-09,2026-10-14,40,50,low,not_started,,synthetic
+T-U043-DB-09,U043,DB,DB-T01,revision,Revision: Relational Modeling,2026-11-14,2026-11-18,25,25,low,completed,2026-11-16,synthetic
+T-U043-DB-10,U043,DB,DB-T06,assignment,Assignment: Data Warehousing,2026-10-18,2026-10-29,60,65,high,completed,2026-10-27,synthetic
+T-U043-RS-01,U043,RS,RS-T02,assignment,Assignment: TF-IDF and Cosine Similarity,2026-09-30,2026-10-11,40,40,high,completed,2026-10-11,synthetic
+T-U043-RS-02,U043,RS,RS-T01,practice,Practice: Content-Based Filtering,2026-11-18,2026-11-22,75,65,medium,completed,2026-11-21,synthetic
+T-U043-RS-03,U043,RS,RS-T04,reading,Reading: Hybrid Recommendation,2026-10-24,2026-11-06,60,70,low,completed,2026-11-05,synthetic
+T-U043-RS-04,U043,RS,RS-T04,practice,Practice: Hybrid Recommendation,2026-10-30,2026-11-06,120,110,low,completed,2026-11-06,synthetic
+T-U043-RS-05,U043,RS,RS-T02,assignment,Assignment: TF-IDF and Cosine Similarity,2026-10-26,2026-11-03,90,110,low,completed,2026-11-01,synthetic
+T-U043-RS-06,U043,RS,RS-T04,practice,Practice: Hybrid Recommendation,2026-10-26,2026-10-29,60,70,medium,completed,2026-10-28,synthetic
+T-U043-RS-07,U043,RS,RS-T04,reading,Reading: Hybrid Recommendation,2026-10-26,2026-11-02,120,110,medium,completed,2026-11-01,synthetic
+T-U043-RS-08,U043,RS,RS-T03,reading,Reading: Collaborative Filtering,2026-11-13,2026-11-23,60,70,medium,not_started,,synthetic
+T-U043-RS-09,U043,RS,RS-T04,revision,Revision: Hybrid Recommendation,2026-10-09,2026-10-12,60,50,high,completed,2026-10-10,synthetic
+T-U043-RS-10,U043,RS,RS-T06,revision,Revision: Cold Start,2026-10-15,2026-10-25,40,35,medium,completed,2026-10-23,synthetic
+T-U043-RS-11,U043,RS,RS-T04,revision,Revision: Hybrid Recommendation,2026-10-01,2026-10-06,150,140,medium,completed,2026-10-04,synthetic
+T-U043-RS-12,U043,RS,RS-T05,assignment,Assignment: Recommendation Evaluation,2026-11-12,2026-11-24,120,145,low,completed,2026-11-22,synthetic
+T-U043-RS-13,U043,RS,RS-T06,reading,Reading: Cold Start,2026-10-02,2026-10-13,25,20,low,completed,2026-10-11,synthetic
+T-U044-ML-01,U044,ML,ML-T02,assignment,Assignment: Logistic Regression,2026-10-11,2026-10-16,60,55,medium,completed,2026-10-16,synthetic
+T-U044-ML-02,U044,ML,ML-T01,practice,Practice: Train-Test Split,2026-10-24,2026-10-28,40,35,high,completed,2026-10-27,synthetic
+T-U044-ML-03,U044,ML,ML-T01,assignment,Assignment: Train-Test Split,2026-10-06,2026-10-15,120,120,low,completed,2026-10-13,synthetic
+T-U044-ML-04,U044,ML,ML-T04,reading,Reading: Gradient Boosting,2026-11-07,2026-11-16,90,80,medium,not_started,,synthetic
+T-U044-ML-05,U044,ML,ML-T06,practice,Practice: Model Metrics,2026-09-28,2026-09-30,90,90,medium,in_progress,,synthetic
+T-U044-ML-06,U044,ML,ML-T03,revision,Revision: Random Forest,2026-11-20,2026-11-30,60,70,medium,not_started,,synthetic
+T-U044-ML-07,U044,ML,ML-T02,reading,Reading: Logistic Regression,2026-10-10,2026-10-18,25,30,high,not_started,,synthetic
+T-U044-ML-08,U044,ML,ML-T03,practice,Practice: Random Forest,2026-11-08,2026-11-21,40,45,low,in_progress,,synthetic
+T-U044-AI-01,U044,AI,AI-T06,revision,Revision: AI Safety,2026-10-22,2026-10-29,90,85,medium,completed,2026-10-28,synthetic
+T-U044-AI-02,U044,AI,AI-T01,revision,Revision: Retrieval-Augmented Generation,2026-10-14,2026-10-16,90,105,low,completed,2026-10-16,synthetic
+T-U044-AI-03,U044,AI,AI-T06,reading,Reading: AI Safety,2026-10-31,2026-11-13,40,45,high,completed,2026-11-12,synthetic
+T-U044-AI-04,U044,AI,AI-T01,practice,Practice: Retrieval-Augmented Generation,2026-11-04,2026-11-14,120,125,low,completed,2026-11-12,synthetic
+T-U044-AI-05,U044,AI,AI-T05,assignment,Assignment: Model Evaluation,2026-11-08,2026-11-10,25,25,medium,completed,2026-11-10,synthetic
+T-U044-AI-06,U044,AI,AI-T06,revision,Revision: AI Safety,2026-10-09,2026-10-15,25,20,high,completed,2026-10-14,synthetic
+T-U044-AI-07,U044,AI,AI-T01,reading,Reading: Retrieval-Augmented Generation,2026-10-29,2026-11-04,25,30,medium,completed,2026-11-03,synthetic
+T-U044-AI-08,U044,AI,AI-T03,practice,Practice: Embeddings,2026-09-27,2026-10-08,90,105,low,completed,2026-10-08,synthetic
+T-U044-AI-09,U044,AI,AI-T03,assignment,Assignment: Embeddings,2026-10-21,2026-10-31,40,35,medium,completed,2026-10-30,synthetic
+T-U044-AI-10,U044,AI,AI-T01,practice,Practice: Retrieval-Augmented Generation,2026-10-12,2026-10-16,60,70,low,not_started,,synthetic
+T-U044-AI-11,U044,AI,AI-T06,assignment,Assignment: AI Safety,2026-10-15,2026-10-28,25,25,low,completed,2026-10-27,synthetic
+T-U044-AI-12,U044,AI,AI-T05,practice,Practice: Model Evaluation,2026-11-07,2026-11-12,40,50,medium,completed,2026-11-10,synthetic
+T-U044-AI-13,U044,AI,AI-T02,reading,Reading: Prompt Design,2026-09-26,2026-09-28,40,35,low,completed,2026-09-27,synthetic
+T-U044-DM-01,U044,DM,DM-T01,practice,Practice: Exploratory Data Analysis,2026-10-22,2026-11-04,60,70,medium,completed,2026-11-03,synthetic
+T-U044-DM-02,U044,DM,DM-T03,assignment,Assignment: DBSCAN,2026-11-12,2026-11-15,90,80,high,in_progress,,synthetic
+T-U044-DM-03,U044,DM,DM-T03,reading,Reading: DBSCAN,2026-10-09,2026-10-11,25,20,low,completed,2026-10-10,synthetic
+T-U044-DM-04,U044,DM,DM-T04,reading,Reading: Apriori Association Rules,2026-11-08,2026-11-13,120,105,medium,completed,2026-11-13,synthetic
+T-U044-DM-05,U044,DM,DM-T01,assignment,Assignment: Exploratory Data Analysis,2026-11-18,2026-11-24,120,150,medium,completed,2026-11-23,synthetic
+T-U044-DM-06,U044,DM,DM-T03,practice,Practice: DBSCAN,2026-10-03,2026-10-14,120,120,medium,completed,2026-10-14,synthetic
+T-U044-DM-07,U044,DM,DM-T04,practice,Practice: Apriori Association Rules,2026-11-08,2026-11-14,90,105,medium,not_started,,synthetic
+T-U045-DB-01,U045,DB,DB-T02,practice,Practice: SQL Joins,2026-10-10,2026-10-17,150,150,medium,completed,2026-10-15,synthetic
+T-U045-DB-02,U045,DB,DB-T06,assignment,Assignment: Data Warehousing,2026-10-10,2026-10-16,25,30,high,completed,2026-10-14,synthetic
+T-U045-DB-03,U045,DB,DB-T05,revision,Revision: Query Optimization,2026-09-25,2026-10-06,90,110,medium,completed,2026-10-05,synthetic
+T-U045-DB-04,U045,DB,DB-T05,reading,Reading: Query Optimization,2026-11-19,2026-11-25,60,70,medium,completed,2026-11-24,synthetic
+T-U045-DB-05,U045,DB,DB-T03,reading,Reading: Normalization,2026-10-13,2026-10-17,75,90,medium,not_started,,synthetic
+T-U045-DB-06,U045,DB,DB-T05,reading,Reading: Query Optimization,2026-11-17,2026-11-29,150,185,medium,not_started,,synthetic
+T-U045-DB-07,U045,DB,DB-T03,assignment,Assignment: Normalization,2026-09-27,2026-10-01,60,65,low,not_started,,synthetic
+T-U045-DB-08,U045,DB,DB-T02,assignment,Assignment: SQL Joins,2026-10-10,2026-10-14,150,140,medium,completed,2026-10-12,synthetic
+T-U045-DB-09,U045,DB,DB-T01,practice,Practice: Relational Modeling,2026-10-01,2026-10-08,40,45,high,completed,2026-10-07,synthetic
+T-U045-RS-01,U045,RS,RS-T05,assignment,Assignment: Recommendation Evaluation,2026-11-14,2026-11-21,25,25,medium,completed,2026-11-20,synthetic
+T-U045-RS-02,U045,RS,RS-T01,revision,Revision: Content-Based Filtering,2026-10-26,2026-11-09,150,180,high,not_started,,synthetic
+T-U045-RS-03,U045,RS,RS-T06,reading,Reading: Cold Start,2026-11-11,2026-11-20,40,35,high,completed,2026-11-19,synthetic
+T-U045-RS-04,U045,RS,RS-T04,practice,Practice: Hybrid Recommendation,2026-10-22,2026-10-26,75,70,low,completed,2026-10-25,synthetic
+T-U045-RS-05,U045,RS,RS-T06,assignment,Assignment: Cold Start,2026-10-14,2026-10-17,120,135,high,not_started,,synthetic
+T-U045-RS-06,U045,RS,RS-T05,practice,Practice: Recommendation Evaluation,2026-10-25,2026-10-31,90,110,low,completed,2026-10-31,synthetic
+T-U045-RS-07,U045,RS,RS-T03,assignment,Assignment: Collaborative Filtering,2026-11-07,2026-11-11,25,30,high,completed,2026-11-11,synthetic
+T-U045-RS-08,U045,RS,RS-T06,assignment,Assignment: Cold Start,2026-10-21,2026-11-02,150,145,low,not_started,,synthetic
+T-U045-RS-09,U045,RS,RS-T03,assignment,Assignment: Collaborative Filtering,2026-11-11,2026-11-24,150,180,high,not_started,,synthetic
+T-U045-AI-01,U045,AI,AI-T04,assignment,Assignment: Agent Tools,2026-10-18,2026-10-21,150,165,medium,completed,2026-10-19,synthetic
+T-U045-AI-02,U045,AI,AI-T03,assignment,Assignment: Embeddings,2026-11-03,2026-11-17,60,75,high,completed,2026-11-15,synthetic
+T-U045-AI-03,U045,AI,AI-T02,revision,Revision: Prompt Design,2026-11-13,2026-11-21,40,45,medium,completed,2026-11-21,synthetic
+T-U045-AI-04,U045,AI,AI-T03,reading,Reading: Embeddings,2026-10-26,2026-11-01,75,90,low,completed,2026-11-01,synthetic
+T-U045-AI-05,U045,AI,AI-T04,reading,Reading: Agent Tools,2026-10-12,2026-10-16,90,85,medium,completed,2026-10-15,synthetic
+T-U045-AI-06,U045,AI,AI-T05,revision,Revision: Model Evaluation,2026-11-06,2026-11-13,75,65,high,in_progress,,synthetic
+T-U045-AI-07,U045,AI,AI-T02,revision,Revision: Prompt Design,2026-11-05,2026-11-14,75,75,high,not_started,,synthetic
+T-U046-AI-01,U046,AI,AI-T03,practice,Practice: Embeddings,2026-09-26,2026-10-03,120,135,high,completed,2026-10-02,synthetic
+T-U046-AI-02,U046,AI,AI-T05,assignment,Assignment: Model Evaluation,2026-10-24,2026-10-27,150,180,low,completed,2026-10-27,synthetic
+T-U046-AI-03,U046,AI,AI-T06,revision,Revision: AI Safety,2026-09-27,2026-09-30,60,75,high,completed,2026-09-28,synthetic
+T-U046-AI-04,U046,AI,AI-T06,practice,Practice: AI Safety,2026-11-04,2026-11-07,25,25,medium,completed,2026-11-06,synthetic
+T-U046-AI-05,U046,AI,AI-T05,assignment,Assignment: Model Evaluation,2026-09-28,2026-10-07,25,25,high,completed,2026-10-06,synthetic
+T-U046-AI-06,U046,AI,AI-T03,revision,Revision: Embeddings,2026-11-17,2026-11-24,25,25,high,completed,2026-11-24,synthetic
+T-U046-AI-07,U046,AI,AI-T01,reading,Reading: Retrieval-Augmented Generation,2026-11-13,2026-11-23,150,185,low,completed,2026-11-22,synthetic
+T-U046-AI-08,U046,AI,AI-T06,reading,Reading: AI Safety,2026-10-17,2026-10-26,120,140,high,completed,2026-10-26,synthetic
+T-U046-ML-01,U046,ML,ML-T04,revision,Revision: Gradient Boosting,2026-10-13,2026-10-27,90,105,low,completed,2026-10-26,synthetic
+T-U046-ML-02,U046,ML,ML-T04,assignment,Assignment: Gradient Boosting,2026-11-05,2026-11-19,40,45,medium,completed,2026-11-19,synthetic
+T-U046-ML-03,U046,ML,ML-T02,assignment,Assignment: Logistic Regression,2026-10-29,2026-11-08,75,80,low,completed,2026-11-07,synthetic
+T-U046-ML-04,U046,ML,ML-T06,assignment,Assignment: Model Metrics,2026-11-07,2026-11-11,90,110,low,completed,2026-11-09,synthetic
+T-U046-ML-05,U046,ML,ML-T01,practice,Practice: Train-Test Split,2026-10-22,2026-10-26,40,40,low,completed,2026-10-24,synthetic
+T-U046-ML-06,U046,ML,ML-T01,revision,Revision: Train-Test Split,2026-10-20,2026-10-27,120,140,medium,completed,2026-10-26,synthetic
+T-U046-ML-07,U046,ML,ML-T02,practice,Practice: Logistic Regression,2026-11-14,2026-11-22,75,65,high,not_started,,synthetic
+T-U046-ML-08,U046,ML,ML-T04,practice,Practice: Gradient Boosting,2026-10-18,2026-10-30,75,90,medium,completed,2026-10-30,synthetic
+T-U046-ML-09,U046,ML,ML-T05,revision,Revision: Feature Engineering,2026-11-06,2026-11-15,40,40,high,completed,2026-11-14,synthetic
+T-U046-ML-10,U046,ML,ML-T02,revision,Revision: Logistic Regression,2026-11-10,2026-11-16,90,100,medium,completed,2026-11-15,synthetic
+T-U047-RS-01,U047,RS,RS-T03,practice,Practice: Collaborative Filtering,2026-11-13,2026-11-27,150,165,high,completed,2026-11-25,synthetic
+T-U047-RS-02,U047,RS,RS-T02,practice,Practice: TF-IDF and Cosine Similarity,2026-10-18,2026-10-27,75,90,high,completed,2026-10-25,synthetic
+T-U047-RS-03,U047,RS,RS-T06,practice,Practice: Cold Start,2026-10-01,2026-10-08,25,30,medium,in_progress,,synthetic
+T-U047-RS-04,U047,RS,RS-T02,reading,Reading: TF-IDF and Cosine Similarity,2026-11-19,2026-11-27,60,60,medium,not_started,,synthetic
+T-U047-RS-05,U047,RS,RS-T02,assignment,Assignment: TF-IDF and Cosine Similarity,2026-10-19,2026-10-22,75,65,medium,completed,2026-10-22,synthetic
+T-U047-RS-06,U047,RS,RS-T01,assignment,Assignment: Content-Based Filtering,2026-10-12,2026-10-24,90,80,medium,completed,2026-10-24,synthetic
+T-U047-RS-07,U047,RS,RS-T01,practice,Practice: Content-Based Filtering,2026-10-17,2026-10-20,75,90,high,completed,2026-10-18,synthetic
+T-U047-RS-08,U047,RS,RS-T02,assignment,Assignment: TF-IDF and Cosine Similarity,2026-10-30,2026-11-05,90,95,low,completed,2026-11-03,synthetic
+T-U047-RS-09,U047,RS,RS-T02,reading,Reading: TF-IDF and Cosine Similarity,2026-11-07,2026-11-12,90,100,medium,completed,2026-11-12,synthetic
+T-U047-RS-10,U047,RS,RS-T04,revision,Revision: Hybrid Recommendation,2026-11-20,2026-11-28,150,145,medium,completed,2026-11-26,synthetic
+T-U047-RS-11,U047,RS,RS-T02,reading,Reading: TF-IDF and Cosine Similarity,2026-09-29,2026-10-03,75,65,medium,completed,2026-10-03,synthetic
+T-U047-RS-12,U047,RS,RS-T02,practice,Practice: TF-IDF and Cosine Similarity,2026-09-27,2026-09-29,150,140,low,completed,2026-09-29,synthetic
+T-U047-RS-13,U047,RS,RS-T03,revision,Revision: Collaborative Filtering,2026-11-08,2026-11-20,90,110,medium,not_started,,synthetic
+T-U047-ML-01,U047,ML,ML-T04,revision,Revision: Gradient Boosting,2026-11-02,2026-11-05,25,30,high,completed,2026-11-03,synthetic
+T-U047-ML-02,U047,ML,ML-T03,reading,Reading: Random Forest,2026-11-02,2026-11-08,75,75,medium,completed,2026-11-08,synthetic
+T-U047-ML-03,U047,ML,ML-T03,assignment,Assignment: Random Forest,2026-10-18,2026-10-30,75,65,low,in_progress,,synthetic
+T-U047-ML-04,U047,ML,ML-T06,assignment,Assignment: Model Metrics,2026-10-06,2026-10-19,90,100,high,not_started,,synthetic
+T-U047-ML-05,U047,ML,ML-T05,reading,Reading: Feature Engineering,2026-11-09,2026-11-17,120,115,high,not_started,,synthetic
+T-U047-ML-06,U047,ML,ML-T01,reading,Reading: Train-Test Split,2026-11-01,2026-11-14,75,70,low,not_started,,synthetic
+T-U047-ML-07,U047,ML,ML-T01,reading,Reading: Train-Test Split,2026-09-25,2026-09-28,60,65,high,completed,2026-09-27,synthetic
+T-U047-ML-08,U047,ML,ML-T04,assignment,Assignment: Gradient Boosting,2026-11-17,2026-11-30,40,35,low,not_started,,synthetic
+T-U047-ML-09,U047,ML,ML-T01,assignment,Assignment: Train-Test Split,2026-10-15,2026-10-21,90,105,low,completed,2026-10-21,synthetic
+T-U047-ML-10,U047,ML,ML-T06,practice,Practice: Model Metrics,2026-10-15,2026-10-18,120,140,medium,not_started,,synthetic
+T-U047-ML-11,U047,ML,ML-T01,reading,Reading: Train-Test Split,2026-11-14,2026-11-20,25,30,medium,not_started,,synthetic
+T-U048-ML-01,U048,ML,ML-T04,revision,Revision: Gradient Boosting,2026-10-14,2026-10-20,150,135,medium,not_started,,synthetic
+T-U048-ML-02,U048,ML,ML-T06,practice,Practice: Model Metrics,2026-11-15,2026-11-24,25,30,low,not_started,,synthetic
+T-U048-ML-03,U048,ML,ML-T02,reading,Reading: Logistic Regression,2026-10-09,2026-10-17,40,35,low,completed,2026-10-16,synthetic
+T-U048-ML-04,U048,ML,ML-T02,revision,Revision: Logistic Regression,2026-11-01,2026-11-11,25,25,low,not_started,,synthetic
+T-U048-ML-05,U048,ML,ML-T04,reading,Reading: Gradient Boosting,2026-10-10,2026-10-22,150,160,high,in_progress,,synthetic
+T-U048-ML-06,U048,ML,ML-T05,assignment,Assignment: Feature Engineering,2026-11-03,2026-11-14,75,80,low,not_started,,synthetic
+T-U048-ML-07,U048,ML,ML-T05,reading,Reading: Feature Engineering,2026-10-28,2026-11-08,60,75,medium,completed,2026-11-08,synthetic
+T-U048-ML-08,U048,ML,ML-T06,reading,Reading: Model Metrics,2026-10-27,2026-11-04,40,40,high,completed,2026-11-03,synthetic
+T-U048-ML-09,U048,ML,ML-T02,assignment,Assignment: Logistic Regression,2026-10-24,2026-10-27,40,50,medium,in_progress,,synthetic
+T-U048-ML-10,U048,ML,ML-T06,assignment,Assignment: Model Metrics,2026-10-03,2026-10-07,120,145,low,in_progress,,synthetic
+T-U048-ML-11,U048,ML,ML-T04,reading,Reading: Gradient Boosting,2026-10-11,2026-10-15,90,85,medium,completed,2026-10-13,synthetic
+T-U048-AI-01,U048,AI,AI-T06,reading,Reading: AI Safety,2026-10-06,2026-10-20,90,85,medium,completed,2026-10-18,synthetic
+T-U048-AI-02,U048,AI,AI-T04,assignment,Assignment: Agent Tools,2026-11-12,2026-11-15,120,130,low,in_progress,,synthetic
+T-U048-AI-03,U048,AI,AI-T03,assignment,Assignment: Embeddings,2026-11-04,2026-11-13,150,135,high,completed,2026-11-13,synthetic
+T-U048-AI-04,U048,AI,AI-T02,practice,Practice: Prompt Design,2026-11-13,2026-11-27,60,75,medium,in_progress,,synthetic
+T-U048-AI-05,U048,AI,AI-T01,assignment,Assignment: Retrieval-Augmented Generation,2026-10-06,2026-10-13,60,70,medium,completed,2026-10-11,synthetic
+T-U048-AI-06,U048,AI,AI-T01,revision,Revision: Retrieval-Augmented Generation,2026-11-14,2026-11-17,25,25,medium,completed,2026-11-17,synthetic
+T-U048-AI-07,U048,AI,AI-T04,assignment,Assignment: Agent Tools,2026-11-03,2026-11-11,60,60,medium,completed,2026-11-09,synthetic
+T-U048-AI-08,U048,AI,AI-T03,practice,Practice: Embeddings,2026-10-16,2026-10-22,40,40,high,not_started,,synthetic
+T-U048-AI-09,U048,AI,AI-T03,reading,Reading: Embeddings,2026-10-10,2026-10-18,75,90,low,completed,2026-10-16,synthetic

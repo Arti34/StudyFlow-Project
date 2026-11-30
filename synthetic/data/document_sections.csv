@@ -1,0 +1,625 @@
+section_id,document_id,topic_id,section_number,heading,text_excerpt,source_label,provenance
+S-D-U001-DM-1,D-U001-DM,DM-T01,1,Exploratory Data Analysis,"Explore and visualize data distributions, missing values, and patterns.",Section 1,synthetic
+S-D-U001-DM-2,D-U001-DM,DM-T02,2,K-Means Clustering,Partition numerical observations into K groups by minimizing within-cluster squared distances.,Section 2,synthetic
+S-D-U001-DM-3,D-U001-DM,DM-T03,3,DBSCAN,Identify dense clusters and noise using neighborhood density without fixing the number of clusters.,Section 3,synthetic
+S-D-U001-DM-4,D-U001-DM,DM-T04,4,Apriori Association Rules,"Discover frequent itemsets with minimum support, then form rules measured by confidence and lift.",Section 4,synthetic
+S-D-U001-DM-5,D-U001-DM,DM-T05,5,Principal Component Analysis,Project centered numerical data onto orthogonal directions capturing high variance.,Section 5,synthetic
+S-D-U001-DM-6,D-U001-DM,DM-T06,6,Anomaly Detection,Identify unusual observations using methods such as Isolation Forest.,Section 6,synthetic
+S-D-U001-RS-1,D-U001-RS,RS-T01,1,Content-Based Filtering,Recommend resources whose content attributes match a learner profile.,Section 1,synthetic
+S-D-U001-RS-2,D-U001-RS,RS-T02,2,TF-IDF and Cosine Similarity,Represent text by term-weighted vectors and rank items using vector similarity.,Section 2,synthetic
+S-D-U001-RS-3,D-U001-RS,RS-T03,3,Collaborative Filtering,Learn user-item preferences from shared interaction patterns.,Section 3,synthetic
+S-D-U001-RS-4,D-U001-RS,RS-T04,4,Hybrid Recommendation,"Combine content, interactions, constraints and popularity signals.",Section 4,synthetic
+S-D-U001-RS-5,D-U001-RS,RS-T05,5,Recommendation Evaluation,"Evaluate ranking quality with Precision at K, Recall at K and NDCG at K.",Section 5,synthetic
+S-D-U001-RS-6,D-U001-RS,RS-T06,6,Cold Start,Provide relevant recommendations when a new user or item has little interaction history.,Section 6,synthetic
+S-D-U002-DM-1,D-U002-DM,DM-T01,1,Exploratory Data Analysis,"Explore and visualize data distributions, missing values, and patterns.",Section 1,synthetic
+S-D-U002-DM-2,D-U002-DM,DM-T02,2,K-Means Clustering,Partition numerical observations into K groups by minimizing within-cluster squared distances.,Section 2,synthetic
+S-D-U002-DM-3,D-U002-DM,DM-T03,3,DBSCAN,Identify dense clusters and noise using neighborhood density without fixing the number of clusters.,Section 3,synthetic
+S-D-U002-DM-4,D-U002-DM,DM-T04,4,Apriori Association Rules,"Discover frequent itemsets with minimum support, then form rules measured by confidence and lift.",Section 4,synthetic
+S-D-U002-DM-5,D-U002-DM,DM-T05,5,Principal Component Analysis,Project centered numerical data onto orthogonal directions capturing high variance.,Section 5,synthetic
+S-D-U002-DM-6,D-U002-DM,DM-T06,6,Anomaly Detection,Identify unusual observations using methods such as Isolation Forest.,Section 6,synthetic
+S-D-U002-RS-1,D-U002-RS,RS-T01,1,Content-Based Filtering,Recommend resources whose content attributes match a learner profile.,Section 1,synthetic
+S-D-U002-RS-2,D-U002-RS,RS-T02,2,TF-IDF and Cosine Similarity,Represent text by term-weighted vectors and rank items using vector similarity.,Section 2,synthetic
+S-D-U002-RS-3,D-U002-RS,RS-T03,3,Collaborative Filtering,Learn user-item preferences from shared interaction patterns.,Section 3,synthetic
+S-D-U002-RS-4,D-U002-RS,RS-T04,4,Hybrid Recommendation,"Combine content, interactions, constraints and popularity signals.",Section 4,synthetic
+S-D-U002-RS-5,D-U002-RS,RS-T05,5,Recommendation Evaluation,"Evaluate ranking quality with Precision at K, Recall at K and NDCG at K.",Section 5,synthetic
+S-D-U002-RS-6,D-U002-RS,RS-T06,6,Cold Start,Provide relevant recommendations when a new user or item has little interaction history.,Section 6,synthetic
+S-D-U003-DM-1,D-U003-DM,DM-T01,1,Exploratory Data Analysis,"Explore and visualize data distributions, missing values, and patterns.",Section 1,synthetic
+S-D-U003-DM-2,D-U003-DM,DM-T02,2,K-Means Clustering,Partition numerical observations into K groups by minimizing within-cluster squared distances.,Section 2,synthetic
+S-D-U003-DM-3,D-U003-DM,DM-T03,3,DBSCAN,Identify dense clusters and noise using neighborhood density without fixing the number of clusters.,Section 3,synthetic
+S-D-U003-DM-4,D-U003-DM,DM-T04,4,Apriori Association Rules,"Discover frequent itemsets with minimum support, then form rules measured by confidence and lift.",Section 4,synthetic
+S-D-U003-DM-5,D-U003-DM,DM-T05,5,Principal Component Analysis,Project centered numerical data onto orthogonal directions capturing high variance.,Section 5,synthetic
+S-D-U003-DM-6,D-U003-DM,DM-T06,6,Anomaly Detection,Identify unusual observations using methods such as Isolation Forest.,Section 6,synthetic
+S-D-U003-RS-1,D-U003-RS,RS-T01,1,Content-Based Filtering,Recommend resources whose content attributes match a learner profile.,Section 1,synthetic
+S-D-U003-RS-2,D-U003-RS,RS-T02,2,TF-IDF and Cosine Similarity,Represent text by term-weighted vectors and rank items using vector similarity.,Section 2,synthetic
+S-D-U003-RS-3,D-U003-RS,RS-T03,3,Collaborative Filtering,Learn user-item preferences from shared interaction patterns.,Section 3,synthetic
+S-D-U003-RS-4,D-U003-RS,RS-T04,4,Hybrid Recommendation,"Combine content, interactions, constraints and popularity signals.",Section 4,synthetic
+S-D-U003-RS-5,D-U003-RS,RS-T05,5,Recommendation Evaluation,"Evaluate ranking quality with Precision at K, Recall at K and NDCG at K.",Section 5,synthetic
+S-D-U003-RS-6,D-U003-RS,RS-T06,6,Cold Start,Provide relevant recommendations when a new user or item has little interaction history.,Section 6,synthetic
+S-D-U004-DM-1,D-U004-DM,DM-T01,1,Exploratory Data Analysis,"Explore and visualize data distributions, missing values, and patterns.",Section 1,synthetic
+S-D-U004-DM-2,D-U004-DM,DM-T02,2,K-Means Clustering,Partition numerical observations into K groups by minimizing within-cluster squared distances.,Section 2,synthetic
+S-D-U004-DM-3,D-U004-DM,DM-T03,3,DBSCAN,Identify dense clusters and noise using neighborhood density without fixing the number of clusters.,Section 3,synthetic
+S-D-U004-DM-4,D-U004-DM,DM-T04,4,Apriori Association Rules,"Discover frequent itemsets with minimum support, then form rules measured by confidence and lift.",Section 4,synthetic
+S-D-U004-DM-5,D-U004-DM,DM-T05,5,Principal Component Analysis,Project centered numerical data onto orthogonal directions capturing high variance.,Section 5,synthetic
+S-D-U004-DM-6,D-U004-DM,DM-T06,6,Anomaly Detection,Identify unusual observations using methods such as Isolation Forest.,Section 6,synthetic
+S-D-U004-RS-1,D-U004-RS,RS-T01,1,Content-Based Filtering,Recommend resources whose content attributes match a learner profile.,Section 1,synthetic
+S-D-U004-RS-2,D-U004-RS,RS-T02,2,TF-IDF and Cosine Similarity,Represent text by term-weighted vectors and rank items using vector similarity.,Section 2,synthetic
+S-D-U004-RS-3,D-U004-RS,RS-T03,3,Collaborative Filtering,Learn user-item preferences from shared interaction patterns.,Section 3,synthetic
+S-D-U004-RS-4,D-U004-RS,RS-T04,4,Hybrid Recommendation,"Combine content, interactions, constraints and popularity signals.",Section 4,synthetic
+S-D-U004-RS-5,D-U004-RS,RS-T05,5,Recommendation Evaluation,"Evaluate ranking quality with Precision at K, Recall at K and NDCG at K.",Section 5,synthetic
+S-D-U004-RS-6,D-U004-RS,RS-T06,6,Cold Start,Provide relevant recommendations when a new user or item has little interaction history.,Section 6,synthetic
+S-D-U005-DM-1,D-U005-DM,DM-T01,1,Exploratory Data Analysis,"Explore and visualize data distributions, missing values, and patterns.",Section 1,synthetic
+S-D-U005-DM-2,D-U005-DM,DM-T02,2,K-Means Clustering,Partition numerical observations into K groups by minimizing within-cluster squared distances.,Section 2,synthetic
+S-D-U005-DM-3,D-U005-DM,DM-T03,3,DBSCAN,Identify dense clusters and noise using neighborhood density without fixing the number of clusters.,Section 3,synthetic
+S-D-U005-DM-4,D-U005-DM,DM-T04,4,Apriori Association Rules,"Discover frequent itemsets with minimum support, then form rules measured by confidence and lift.",Section 4,synthetic
+S-D-U005-DM-5,D-U005-DM,DM-T05,5,Principal Component Analysis,Project centered numerical data onto orthogonal directions capturing high variance.,Section 5,synthetic
+S-D-U005-DM-6,D-U005-DM,DM-T06,6,Anomaly Detection,Identify unusual observations using methods such as Isolation Forest.,Section 6,synthetic
+S-D-U005-RS-1,D-U005-RS,RS-T01,1,Content-Based Filtering,Recommend resources whose content attributes match a learner profile.,Section 1,synthetic
+S-D-U005-RS-2,D-U005-RS,RS-T02,2,TF-IDF and Cosine Similarity,Represent text by term-weighted vectors and rank items using vector similarity.,Section 2,synthetic
+S-D-U005-RS-3,D-U005-RS,RS-T03,3,Collaborative Filtering,Learn user-item preferences from shared interaction patterns.,Section 3,synthetic
+S-D-U005-RS-4,D-U005-RS,RS-T04,4,Hybrid Recommendation,"Combine content, interactions, constraints and popularity signals.",Section 4,synthetic
+S-D-U005-RS-5,D-U005-RS,RS-T05,5,Recommendation Evaluation,"Evaluate ranking quality with Precision at K, Recall at K and NDCG at K.",Section 5,synthetic
+S-D-U005-RS-6,D-U005-RS,RS-T06,6,Cold Start,Provide relevant recommendations when a new user or item has little interaction history.,Section 6,synthetic
+S-D-U006-DM-1,D-U006-DM,DM-T01,1,Exploratory Data Analysis,"Explore and visualize data distributions, missing values, and patterns.",Section 1,synthetic
+S-D-U006-DM-2,D-U006-DM,DM-T02,2,K-Means Clustering,Partition numerical observations into K groups by minimizing within-cluster squared distances.,Section 2,synthetic
+S-D-U006-DM-3,D-U006-DM,DM-T03,3,DBSCAN,Identify dense clusters and noise using neighborhood density without fixing the number of clusters.,Section 3,synthetic
+S-D-U006-DM-4,D-U006-DM,DM-T04,4,Apriori Association Rules,"Discover frequent itemsets with minimum support, then form rules measured by confidence and lift.",Section 4,synthetic
+S-D-U006-DM-5,D-U006-DM,DM-T05,5,Principal Component Analysis,Project centered numerical data onto orthogonal directions capturing high variance.,Section 5,synthetic
+S-D-U006-DM-6,D-U006-DM,DM-T06,6,Anomaly Detection,Identify unusual observations using methods such as Isolation Forest.,Section 6,synthetic
+S-D-U006-RS-1,D-U006-RS,RS-T01,1,Content-Based Filtering,Recommend resources whose content attributes match a learner profile.,Section 1,synthetic
+S-D-U006-RS-2,D-U006-RS,RS-T02,2,TF-IDF and Cosine Similarity,Represent text by term-weighted vectors and rank items using vector similarity.,Section 2,synthetic
+S-D-U006-RS-3,D-U006-RS,RS-T03,3,Collaborative Filtering,Learn user-item preferences from shared interaction patterns.,Section 3,synthetic
+S-D-U006-RS-4,D-U006-RS,RS-T04,4,Hybrid Recommendation,"Combine content, interactions, constraints and popularity signals.",Section 4,synthetic
+S-D-U006-RS-5,D-U006-RS,RS-T05,5,Recommendation Evaluation,"Evaluate ranking quality with Precision at K, Recall at K and NDCG at K.",Section 5,synthetic
+S-D-U006-RS-6,D-U006-RS,RS-T06,6,Cold Start,Provide relevant recommendations when a new user or item has little interaction history.,Section 6,synthetic
+S-D-U007-DM-1,D-U007-DM,DM-T01,1,Exploratory Data Analysis,"Explore and visualize data distributions, missing values, and patterns.",Section 1,synthetic
+S-D-U007-DM-2,D-U007-DM,DM-T02,2,K-Means Clustering,Partition numerical observations into K groups by minimizing within-cluster squared distances.,Section 2,synthetic
+S-D-U007-DM-3,D-U007-DM,DM-T03,3,DBSCAN,Identify dense clusters and noise using neighborhood density without fixing the number of clusters.,Section 3,synthetic
+S-D-U007-DM-4,D-U007-DM,DM-T04,4,Apriori Association Rules,"Discover frequent itemsets with minimum support, then form rules measured by confidence and lift.",Section 4,synthetic
+S-D-U007-DM-5,D-U007-DM,DM-T05,5,Principal Component Analysis,Project centered numerical data onto orthogonal directions capturing high variance.,Section 5,synthetic
+S-D-U007-DM-6,D-U007-DM,DM-T06,6,Anomaly Detection,Identify unusual observations using methods such as Isolation Forest.,Section 6,synthetic
+S-D-U007-RS-1,D-U007-RS,RS-T01,1,Content-Based Filtering,Recommend resources whose content attributes match a learner profile.,Section 1,synthetic
+S-D-U007-RS-2,D-U007-RS,RS-T02,2,TF-IDF and Cosine Similarity,Represent text by term-weighted vectors and rank items using vector similarity.,Section 2,synthetic
+S-D-U007-RS-3,D-U007-RS,RS-T03,3,Collaborative Filtering,Learn user-item preferences from shared interaction patterns.,Section 3,synthetic
+S-D-U007-RS-4,D-U007-RS,RS-T04,4,Hybrid Recommendation,"Combine content, interactions, constraints and popularity signals.",Section 4,synthetic
+S-D-U007-RS-5,D-U007-RS,RS-T05,5,Recommendation Evaluation,"Evaluate ranking quality with Precision at K, Recall at K and NDCG at K.",Section 5,synthetic
+S-D-U007-RS-6,D-U007-RS,RS-T06,6,Cold Start,Provide relevant recommendations when a new user or item has little interaction history.,Section 6,synthetic
+S-D-U008-DM-1,D-U008-DM,DM-T01,1,Exploratory Data Analysis,"Explore and visualize data distributions, missing values, and patterns.",Section 1,synthetic
+S-D-U008-DM-2,D-U008-DM,DM-T02,2,K-Means Clustering,Partition numerical observations into K groups by minimizing within-cluster squared distances.,Section 2,synthetic
+S-D-U008-DM-3,D-U008-DM,DM-T03,3,DBSCAN,Identify dense clusters and noise using neighborhood density without fixing the number of clusters.,Section 3,synthetic
+S-D-U008-DM-4,D-U008-DM,DM-T04,4,Apriori Association Rules,"Discover frequent itemsets with minimum support, then form rules measured by confidence and lift.",Section 4,synthetic
+S-D-U008-DM-5,D-U008-DM,DM-T05,5,Principal Component Analysis,Project centered numerical data onto orthogonal directions capturing high variance.,Section 5,synthetic
+S-D-U008-DM-6,D-U008-DM,DM-T06,6,Anomaly Detection,Identify unusual observations using methods such as Isolation Forest.,Section 6,synthetic
+S-D-U008-RS-1,D-U008-RS,RS-T01,1,Content-Based Filtering,Recommend resources whose content attributes match a learner profile.,Section 1,synthetic
+S-D-U008-RS-2,D-U008-RS,RS-T02,2,TF-IDF and Cosine Similarity,Represent text by term-weighted vectors and rank items using vector similarity.,Section 2,synthetic
+S-D-U008-RS-3,D-U008-RS,RS-T03,3,Collaborative Filtering,Learn user-item preferences from shared interaction patterns.,Section 3,synthetic
+S-D-U008-RS-4,D-U008-RS,RS-T04,4,Hybrid Recommendation,"Combine content, interactions, constraints and popularity signals.",Section 4,synthetic
+S-D-U008-RS-5,D-U008-RS,RS-T05,5,Recommendation Evaluation,"Evaluate ranking quality with Precision at K, Recall at K and NDCG at K.",Section 5,synthetic
+S-D-U008-RS-6,D-U008-RS,RS-T06,6,Cold Start,Provide relevant recommendations when a new user or item has little interaction history.,Section 6,synthetic
+S-D-U009-DB-1,D-U009-DB,DB-T01,1,Relational Modeling,"Organize entities, attributes and keys into relational tables.",Section 1,synthetic
+S-D-U009-DB-2,D-U009-DB,DB-T02,2,SQL Joins,Combine related records using explicit joining conditions.,Section 2,synthetic
+S-D-U009-DB-3,D-U009-DB,DB-T03,3,Normalization,Reduce update anomalies by selecting suitable relational dependencies.,Section 3,synthetic
+S-D-U009-DB-4,D-U009-DB,DB-T04,4,Transactions,Preserve database consistency with atomic and isolated changes.,Section 4,synthetic
+S-D-U009-DB-5,D-U009-DB,DB-T05,5,Query Optimization,Reduce database query cost with indexes and appropriate execution plans.,Section 5,synthetic
+S-D-U009-DB-6,D-U009-DB,DB-T06,6,Data Warehousing,Organize analytical facts and dimensions for reporting.,Section 6,synthetic
+S-D-U009-RS-1,D-U009-RS,RS-T01,1,Content-Based Filtering,Recommend resources whose content attributes match a learner profile.,Section 1,synthetic
+S-D-U009-RS-2,D-U009-RS,RS-T02,2,TF-IDF and Cosine Similarity,Represent text by term-weighted vectors and rank items using vector similarity.,Section 2,synthetic
+S-D-U009-RS-3,D-U009-RS,RS-T03,3,Collaborative Filtering,Learn user-item preferences from shared interaction patterns.,Section 3,synthetic
+S-D-U009-RS-4,D-U009-RS,RS-T04,4,Hybrid Recommendation,"Combine content, interactions, constraints and popularity signals.",Section 4,synthetic
+S-D-U009-RS-5,D-U009-RS,RS-T05,5,Recommendation Evaluation,"Evaluate ranking quality with Precision at K, Recall at K and NDCG at K.",Section 5,synthetic
+S-D-U009-RS-6,D-U009-RS,RS-T06,6,Cold Start,Provide relevant recommendations when a new user or item has little interaction history.,Section 6,synthetic
+S-D-U010-ML-1,D-U010-ML,ML-T01,1,Train-Test Split,Hold out unseen examples to estimate model performance.,Section 1,synthetic
+S-D-U010-ML-2,D-U010-ML,ML-T02,2,Logistic Regression,Estimate class probabilities using a linear model and logistic link.,Section 2,synthetic
+S-D-U010-ML-3,D-U010-ML,ML-T03,3,Random Forest,Aggregate decision trees trained on bootstrapped data with randomized features.,Section 3,synthetic
+S-D-U010-ML-4,D-U010-ML,ML-T04,4,Gradient Boosting,Build an ensemble sequentially to correct prior prediction errors.,Section 4,synthetic
+S-D-U010-ML-5,D-U010-ML,ML-T05,5,Feature Engineering,Transform raw columns into useful predictors without target leakage.,Section 5,synthetic
+S-D-U010-ML-6,D-U010-ML,ML-T06,6,Model Metrics,Choose appropriate metrics such as F1 and ROC-AUC for classification.,Section 6,synthetic
+S-D-U010-RS-1,D-U010-RS,RS-T01,1,Content-Based Filtering,Recommend resources whose content attributes match a learner profile.,Section 1,synthetic
+S-D-U010-RS-2,D-U010-RS,RS-T02,2,TF-IDF and Cosine Similarity,Represent text by term-weighted vectors and rank items using vector similarity.,Section 2,synthetic
+S-D-U010-RS-3,D-U010-RS,RS-T03,3,Collaborative Filtering,Learn user-item preferences from shared interaction patterns.,Section 3,synthetic
+S-D-U010-RS-4,D-U010-RS,RS-T04,4,Hybrid Recommendation,"Combine content, interactions, constraints and popularity signals.",Section 4,synthetic
+S-D-U010-RS-5,D-U010-RS,RS-T05,5,Recommendation Evaluation,"Evaluate ranking quality with Precision at K, Recall at K and NDCG at K.",Section 5,synthetic
+S-D-U010-RS-6,D-U010-RS,RS-T06,6,Cold Start,Provide relevant recommendations when a new user or item has little interaction history.,Section 6,synthetic
+S-D-U010-DM-1,D-U010-DM,DM-T01,1,Exploratory Data Analysis,"Explore and visualize data distributions, missing values, and patterns.",Section 1,synthetic
+S-D-U010-DM-2,D-U010-DM,DM-T02,2,K-Means Clustering,Partition numerical observations into K groups by minimizing within-cluster squared distances.,Section 2,synthetic
+S-D-U010-DM-3,D-U010-DM,DM-T03,3,DBSCAN,Identify dense clusters and noise using neighborhood density without fixing the number of clusters.,Section 3,synthetic
+S-D-U010-DM-4,D-U010-DM,DM-T04,4,Apriori Association Rules,"Discover frequent itemsets with minimum support, then form rules measured by confidence and lift.",Section 4,synthetic
+S-D-U010-DM-5,D-U010-DM,DM-T05,5,Principal Component Analysis,Project centered numerical data onto orthogonal directions capturing high variance.,Section 5,synthetic
+S-D-U010-DM-6,D-U010-DM,DM-T06,6,Anomaly Detection,Identify unusual observations using methods such as Isolation Forest.,Section 6,synthetic
+S-D-U011-DM-1,D-U011-DM,DM-T01,1,Exploratory Data Analysis,"Explore and visualize data distributions, missing values, and patterns.",Section 1,synthetic
+S-D-U011-DM-2,D-U011-DM,DM-T02,2,K-Means Clustering,Partition numerical observations into K groups by minimizing within-cluster squared distances.,Section 2,synthetic
+S-D-U011-DM-3,D-U011-DM,DM-T03,3,DBSCAN,Identify dense clusters and noise using neighborhood density without fixing the number of clusters.,Section 3,synthetic
+S-D-U011-DM-4,D-U011-DM,DM-T04,4,Apriori Association Rules,"Discover frequent itemsets with minimum support, then form rules measured by confidence and lift.",Section 4,synthetic
+S-D-U011-DM-5,D-U011-DM,DM-T05,5,Principal Component Analysis,Project centered numerical data onto orthogonal directions capturing high variance.,Section 5,synthetic
+S-D-U011-DM-6,D-U011-DM,DM-T06,6,Anomaly Detection,Identify unusual observations using methods such as Isolation Forest.,Section 6,synthetic
+S-D-U011-RS-1,D-U011-RS,RS-T01,1,Content-Based Filtering,Recommend resources whose content attributes match a learner profile.,Section 1,synthetic
+S-D-U011-RS-2,D-U011-RS,RS-T02,2,TF-IDF and Cosine Similarity,Represent text by term-weighted vectors and rank items using vector similarity.,Section 2,synthetic
+S-D-U011-RS-3,D-U011-RS,RS-T03,3,Collaborative Filtering,Learn user-item preferences from shared interaction patterns.,Section 3,synthetic
+S-D-U011-RS-4,D-U011-RS,RS-T04,4,Hybrid Recommendation,"Combine content, interactions, constraints and popularity signals.",Section 4,synthetic
+S-D-U011-RS-5,D-U011-RS,RS-T05,5,Recommendation Evaluation,"Evaluate ranking quality with Precision at K, Recall at K and NDCG at K.",Section 5,synthetic
+S-D-U011-RS-6,D-U011-RS,RS-T06,6,Cold Start,Provide relevant recommendations when a new user or item has little interaction history.,Section 6,synthetic
+S-D-U012-DM-1,D-U012-DM,DM-T01,1,Exploratory Data Analysis,"Explore and visualize data distributions, missing values, and patterns.",Section 1,synthetic
+S-D-U012-DM-2,D-U012-DM,DM-T02,2,K-Means Clustering,Partition numerical observations into K groups by minimizing within-cluster squared distances.,Section 2,synthetic
+S-D-U012-DM-3,D-U012-DM,DM-T03,3,DBSCAN,Identify dense clusters and noise using neighborhood density without fixing the number of clusters.,Section 3,synthetic
+S-D-U012-DM-4,D-U012-DM,DM-T04,4,Apriori Association Rules,"Discover frequent itemsets with minimum support, then form rules measured by confidence and lift.",Section 4,synthetic
+S-D-U012-DM-5,D-U012-DM,DM-T05,5,Principal Component Analysis,Project centered numerical data onto orthogonal directions capturing high variance.,Section 5,synthetic
+S-D-U012-DM-6,D-U012-DM,DM-T06,6,Anomaly Detection,Identify unusual observations using methods such as Isolation Forest.,Section 6,synthetic
+S-D-U012-RS-1,D-U012-RS,RS-T01,1,Content-Based Filtering,Recommend resources whose content attributes match a learner profile.,Section 1,synthetic
+S-D-U012-RS-2,D-U012-RS,RS-T02,2,TF-IDF and Cosine Similarity,Represent text by term-weighted vectors and rank items using vector similarity.,Section 2,synthetic
+S-D-U012-RS-3,D-U012-RS,RS-T03,3,Collaborative Filtering,Learn user-item preferences from shared interaction patterns.,Section 3,synthetic
+S-D-U012-RS-4,D-U012-RS,RS-T04,4,Hybrid Recommendation,"Combine content, interactions, constraints and popularity signals.",Section 4,synthetic
+S-D-U012-RS-5,D-U012-RS,RS-T05,5,Recommendation Evaluation,"Evaluate ranking quality with Precision at K, Recall at K and NDCG at K.",Section 5,synthetic
+S-D-U012-RS-6,D-U012-RS,RS-T06,6,Cold Start,Provide relevant recommendations when a new user or item has little interaction history.,Section 6,synthetic
+S-D-U013-AI-1,D-U013-AI,AI-T01,1,Retrieval-Augmented Generation,Retrieve relevant documents and condition model responses on source evidence.,Section 1,synthetic
+S-D-U013-AI-2,D-U013-AI,AI-T02,2,Prompt Design,"Write clear instructions, delimit source text, and constrain output formats.",Section 2,synthetic
+S-D-U013-AI-3,D-U013-AI,AI-T03,3,Embeddings,Map text into numerical vectors so similarity can be compared.,Section 3,synthetic
+S-D-U013-AI-4,D-U013-AI,AI-T04,4,Agent Tools,Route bounded tasks through explicit tools with permissions and validation.,Section 4,synthetic
+S-D-U013-AI-5,D-U013-AI,AI-T05,5,Model Evaluation,"Use representative test cases to assess accuracy, groundedness and failures.",Section 5,synthetic
+S-D-U013-AI-6,D-U013-AI,AI-T06,6,AI Safety,"Manage unsafe input, sensitive information and untrusted retrieved content.",Section 6,synthetic
+S-D-U013-DB-1,D-U013-DB,DB-T01,1,Relational Modeling,"Organize entities, attributes and keys into relational tables.",Section 1,synthetic
+S-D-U013-DB-2,D-U013-DB,DB-T02,2,SQL Joins,Combine related records using explicit joining conditions.,Section 2,synthetic
+S-D-U013-DB-3,D-U013-DB,DB-T03,3,Normalization,Reduce update anomalies by selecting suitable relational dependencies.,Section 3,synthetic
+S-D-U013-DB-4,D-U013-DB,DB-T04,4,Transactions,Preserve database consistency with atomic and isolated changes.,Section 4,synthetic
+S-D-U013-DB-5,D-U013-DB,DB-T05,5,Query Optimization,Reduce database query cost with indexes and appropriate execution plans.,Section 5,synthetic
+S-D-U013-DB-6,D-U013-DB,DB-T06,6,Data Warehousing,Organize analytical facts and dimensions for reporting.,Section 6,synthetic
+S-D-U014-AI-1,D-U014-AI,AI-T01,1,Retrieval-Augmented Generation,Retrieve relevant documents and condition model responses on source evidence.,Section 1,synthetic
+S-D-U014-AI-2,D-U014-AI,AI-T02,2,Prompt Design,"Write clear instructions, delimit source text, and constrain output formats.",Section 2,synthetic
+S-D-U014-AI-3,D-U014-AI,AI-T03,3,Embeddings,Map text into numerical vectors so similarity can be compared.,Section 3,synthetic
+S-D-U014-AI-4,D-U014-AI,AI-T04,4,Agent Tools,Route bounded tasks through explicit tools with permissions and validation.,Section 4,synthetic
+S-D-U014-AI-5,D-U014-AI,AI-T05,5,Model Evaluation,"Use representative test cases to assess accuracy, groundedness and failures.",Section 5,synthetic
+S-D-U014-AI-6,D-U014-AI,AI-T06,6,AI Safety,"Manage unsafe input, sensitive information and untrusted retrieved content.",Section 6,synthetic
+S-D-U014-DB-1,D-U014-DB,DB-T01,1,Relational Modeling,"Organize entities, attributes and keys into relational tables.",Section 1,synthetic
+S-D-U014-DB-2,D-U014-DB,DB-T02,2,SQL Joins,Combine related records using explicit joining conditions.,Section 2,synthetic
+S-D-U014-DB-3,D-U014-DB,DB-T03,3,Normalization,Reduce update anomalies by selecting suitable relational dependencies.,Section 3,synthetic
+S-D-U014-DB-4,D-U014-DB,DB-T04,4,Transactions,Preserve database consistency with atomic and isolated changes.,Section 4,synthetic
+S-D-U014-DB-5,D-U014-DB,DB-T05,5,Query Optimization,Reduce database query cost with indexes and appropriate execution plans.,Section 5,synthetic
+S-D-U014-DB-6,D-U014-DB,DB-T06,6,Data Warehousing,Organize analytical facts and dimensions for reporting.,Section 6,synthetic
+S-D-U015-DB-1,D-U015-DB,DB-T01,1,Relational Modeling,"Organize entities, attributes and keys into relational tables.",Section 1,synthetic
+S-D-U015-DB-2,D-U015-DB,DB-T02,2,SQL Joins,Combine related records using explicit joining conditions.,Section 2,synthetic
+S-D-U015-DB-3,D-U015-DB,DB-T03,3,Normalization,Reduce update anomalies by selecting suitable relational dependencies.,Section 3,synthetic
+S-D-U015-DB-4,D-U015-DB,DB-T04,4,Transactions,Preserve database consistency with atomic and isolated changes.,Section 4,synthetic
+S-D-U015-DB-5,D-U015-DB,DB-T05,5,Query Optimization,Reduce database query cost with indexes and appropriate execution plans.,Section 5,synthetic
+S-D-U015-DB-6,D-U015-DB,DB-T06,6,Data Warehousing,Organize analytical facts and dimensions for reporting.,Section 6,synthetic
+S-D-U015-DM-1,D-U015-DM,DM-T01,1,Exploratory Data Analysis,"Explore and visualize data distributions, missing values, and patterns.",Section 1,synthetic
+S-D-U015-DM-2,D-U015-DM,DM-T02,2,K-Means Clustering,Partition numerical observations into K groups by minimizing within-cluster squared distances.,Section 2,synthetic
+S-D-U015-DM-3,D-U015-DM,DM-T03,3,DBSCAN,Identify dense clusters and noise using neighborhood density without fixing the number of clusters.,Section 3,synthetic
+S-D-U015-DM-4,D-U015-DM,DM-T04,4,Apriori Association Rules,"Discover frequent itemsets with minimum support, then form rules measured by confidence and lift.",Section 4,synthetic
+S-D-U015-DM-5,D-U015-DM,DM-T05,5,Principal Component Analysis,Project centered numerical data onto orthogonal directions capturing high variance.,Section 5,synthetic
+S-D-U015-DM-6,D-U015-DM,DM-T06,6,Anomaly Detection,Identify unusual observations using methods such as Isolation Forest.,Section 6,synthetic
+S-D-U016-RS-1,D-U016-RS,RS-T01,1,Content-Based Filtering,Recommend resources whose content attributes match a learner profile.,Section 1,synthetic
+S-D-U016-RS-2,D-U016-RS,RS-T02,2,TF-IDF and Cosine Similarity,Represent text by term-weighted vectors and rank items using vector similarity.,Section 2,synthetic
+S-D-U016-RS-3,D-U016-RS,RS-T03,3,Collaborative Filtering,Learn user-item preferences from shared interaction patterns.,Section 3,synthetic
+S-D-U016-RS-4,D-U016-RS,RS-T04,4,Hybrid Recommendation,"Combine content, interactions, constraints and popularity signals.",Section 4,synthetic
+S-D-U016-RS-5,D-U016-RS,RS-T05,5,Recommendation Evaluation,"Evaluate ranking quality with Precision at K, Recall at K and NDCG at K.",Section 5,synthetic
+S-D-U016-RS-6,D-U016-RS,RS-T06,6,Cold Start,Provide relevant recommendations when a new user or item has little interaction history.,Section 6,synthetic
+S-D-U016-DM-1,D-U016-DM,DM-T01,1,Exploratory Data Analysis,"Explore and visualize data distributions, missing values, and patterns.",Section 1,synthetic
+S-D-U016-DM-2,D-U016-DM,DM-T02,2,K-Means Clustering,Partition numerical observations into K groups by minimizing within-cluster squared distances.,Section 2,synthetic
+S-D-U016-DM-3,D-U016-DM,DM-T03,3,DBSCAN,Identify dense clusters and noise using neighborhood density without fixing the number of clusters.,Section 3,synthetic
+S-D-U016-DM-4,D-U016-DM,DM-T04,4,Apriori Association Rules,"Discover frequent itemsets with minimum support, then form rules measured by confidence and lift.",Section 4,synthetic
+S-D-U016-DM-5,D-U016-DM,DM-T05,5,Principal Component Analysis,Project centered numerical data onto orthogonal directions capturing high variance.,Section 5,synthetic
+S-D-U016-DM-6,D-U016-DM,DM-T06,6,Anomaly Detection,Identify unusual observations using methods such as Isolation Forest.,Section 6,synthetic
+S-D-U016-ML-1,D-U016-ML,ML-T01,1,Train-Test Split,Hold out unseen examples to estimate model performance.,Section 1,synthetic
+S-D-U016-ML-2,D-U016-ML,ML-T02,2,Logistic Regression,Estimate class probabilities using a linear model and logistic link.,Section 2,synthetic
+S-D-U016-ML-3,D-U016-ML,ML-T03,3,Random Forest,Aggregate decision trees trained on bootstrapped data with randomized features.,Section 3,synthetic
+S-D-U016-ML-4,D-U016-ML,ML-T04,4,Gradient Boosting,Build an ensemble sequentially to correct prior prediction errors.,Section 4,synthetic
+S-D-U016-ML-5,D-U016-ML,ML-T05,5,Feature Engineering,Transform raw columns into useful predictors without target leakage.,Section 5,synthetic
+S-D-U016-ML-6,D-U016-ML,ML-T06,6,Model Metrics,Choose appropriate metrics such as F1 and ROC-AUC for classification.,Section 6,synthetic
+S-D-U017-AI-1,D-U017-AI,AI-T01,1,Retrieval-Augmented Generation,Retrieve relevant documents and condition model responses on source evidence.,Section 1,synthetic
+S-D-U017-AI-2,D-U017-AI,AI-T02,2,Prompt Design,"Write clear instructions, delimit source text, and constrain output formats.",Section 2,synthetic
+S-D-U017-AI-3,D-U017-AI,AI-T03,3,Embeddings,Map text into numerical vectors so similarity can be compared.,Section 3,synthetic
+S-D-U017-AI-4,D-U017-AI,AI-T04,4,Agent Tools,Route bounded tasks through explicit tools with permissions and validation.,Section 4,synthetic
+S-D-U017-AI-5,D-U017-AI,AI-T05,5,Model Evaluation,"Use representative test cases to assess accuracy, groundedness and failures.",Section 5,synthetic
+S-D-U017-AI-6,D-U017-AI,AI-T06,6,AI Safety,"Manage unsafe input, sensitive information and untrusted retrieved content.",Section 6,synthetic
+S-D-U017-DB-1,D-U017-DB,DB-T01,1,Relational Modeling,"Organize entities, attributes and keys into relational tables.",Section 1,synthetic
+S-D-U017-DB-2,D-U017-DB,DB-T02,2,SQL Joins,Combine related records using explicit joining conditions.,Section 2,synthetic
+S-D-U017-DB-3,D-U017-DB,DB-T03,3,Normalization,Reduce update anomalies by selecting suitable relational dependencies.,Section 3,synthetic
+S-D-U017-DB-4,D-U017-DB,DB-T04,4,Transactions,Preserve database consistency with atomic and isolated changes.,Section 4,synthetic
+S-D-U017-DB-5,D-U017-DB,DB-T05,5,Query Optimization,Reduce database query cost with indexes and appropriate execution plans.,Section 5,synthetic
+S-D-U017-DB-6,D-U017-DB,DB-T06,6,Data Warehousing,Organize analytical facts and dimensions for reporting.,Section 6,synthetic
+S-D-U018-RS-1,D-U018-RS,RS-T01,1,Content-Based Filtering,Recommend resources whose content attributes match a learner profile.,Section 1,synthetic
+S-D-U018-RS-2,D-U018-RS,RS-T02,2,TF-IDF and Cosine Similarity,Represent text by term-weighted vectors and rank items using vector similarity.,Section 2,synthetic
+S-D-U018-RS-3,D-U018-RS,RS-T03,3,Collaborative Filtering,Learn user-item preferences from shared interaction patterns.,Section 3,synthetic
+S-D-U018-RS-4,D-U018-RS,RS-T04,4,Hybrid Recommendation,"Combine content, interactions, constraints and popularity signals.",Section 4,synthetic
+S-D-U018-RS-5,D-U018-RS,RS-T05,5,Recommendation Evaluation,"Evaluate ranking quality with Precision at K, Recall at K and NDCG at K.",Section 5,synthetic
+S-D-U018-RS-6,D-U018-RS,RS-T06,6,Cold Start,Provide relevant recommendations when a new user or item has little interaction history.,Section 6,synthetic
+S-D-U018-DB-1,D-U018-DB,DB-T01,1,Relational Modeling,"Organize entities, attributes and keys into relational tables.",Section 1,synthetic
+S-D-U018-DB-2,D-U018-DB,DB-T02,2,SQL Joins,Combine related records using explicit joining conditions.,Section 2,synthetic
+S-D-U018-DB-3,D-U018-DB,DB-T03,3,Normalization,Reduce update anomalies by selecting suitable relational dependencies.,Section 3,synthetic
+S-D-U018-DB-4,D-U018-DB,DB-T04,4,Transactions,Preserve database consistency with atomic and isolated changes.,Section 4,synthetic
+S-D-U018-DB-5,D-U018-DB,DB-T05,5,Query Optimization,Reduce database query cost with indexes and appropriate execution plans.,Section 5,synthetic
+S-D-U018-DB-6,D-U018-DB,DB-T06,6,Data Warehousing,Organize analytical facts and dimensions for reporting.,Section 6,synthetic
+S-D-U019-DB-1,D-U019-DB,DB-T01,1,Relational Modeling,"Organize entities, attributes and keys into relational tables.",Section 1,synthetic
+S-D-U019-DB-2,D-U019-DB,DB-T02,2,SQL Joins,Combine related records using explicit joining conditions.,Section 2,synthetic
+S-D-U019-DB-3,D-U019-DB,DB-T03,3,Normalization,Reduce update anomalies by selecting suitable relational dependencies.,Section 3,synthetic
+S-D-U019-DB-4,D-U019-DB,DB-T04,4,Transactions,Preserve database consistency with atomic and isolated changes.,Section 4,synthetic
+S-D-U019-DB-5,D-U019-DB,DB-T05,5,Query Optimization,Reduce database query cost with indexes and appropriate execution plans.,Section 5,synthetic
+S-D-U019-DB-6,D-U019-DB,DB-T06,6,Data Warehousing,Organize analytical facts and dimensions for reporting.,Section 6,synthetic
+S-D-U019-ML-1,D-U019-ML,ML-T01,1,Train-Test Split,Hold out unseen examples to estimate model performance.,Section 1,synthetic
+S-D-U019-ML-2,D-U019-ML,ML-T02,2,Logistic Regression,Estimate class probabilities using a linear model and logistic link.,Section 2,synthetic
+S-D-U019-ML-3,D-U019-ML,ML-T03,3,Random Forest,Aggregate decision trees trained on bootstrapped data with randomized features.,Section 3,synthetic
+S-D-U019-ML-4,D-U019-ML,ML-T04,4,Gradient Boosting,Build an ensemble sequentially to correct prior prediction errors.,Section 4,synthetic
+S-D-U019-ML-5,D-U019-ML,ML-T05,5,Feature Engineering,Transform raw columns into useful predictors without target leakage.,Section 5,synthetic
+S-D-U019-ML-6,D-U019-ML,ML-T06,6,Model Metrics,Choose appropriate metrics such as F1 and ROC-AUC for classification.,Section 6,synthetic
+S-D-U020-DB-1,D-U020-DB,DB-T01,1,Relational Modeling,"Organize entities, attributes and keys into relational tables.",Section 1,synthetic
+S-D-U020-DB-2,D-U020-DB,DB-T02,2,SQL Joins,Combine related records using explicit joining conditions.,Section 2,synthetic
+S-D-U020-DB-3,D-U020-DB,DB-T03,3,Normalization,Reduce update anomalies by selecting suitable relational dependencies.,Section 3,synthetic
+S-D-U020-DB-4,D-U020-DB,DB-T04,4,Transactions,Preserve database consistency with atomic and isolated changes.,Section 4,synthetic
+S-D-U020-DB-5,D-U020-DB,DB-T05,5,Query Optimization,Reduce database query cost with indexes and appropriate execution plans.,Section 5,synthetic
+S-D-U020-DB-6,D-U020-DB,DB-T06,6,Data Warehousing,Organize analytical facts and dimensions for reporting.,Section 6,synthetic
+S-D-U020-ML-1,D-U020-ML,ML-T01,1,Train-Test Split,Hold out unseen examples to estimate model performance.,Section 1,synthetic
+S-D-U020-ML-2,D-U020-ML,ML-T02,2,Logistic Regression,Estimate class probabilities using a linear model and logistic link.,Section 2,synthetic
+S-D-U020-ML-3,D-U020-ML,ML-T03,3,Random Forest,Aggregate decision trees trained on bootstrapped data with randomized features.,Section 3,synthetic
+S-D-U020-ML-4,D-U020-ML,ML-T04,4,Gradient Boosting,Build an ensemble sequentially to correct prior prediction errors.,Section 4,synthetic
+S-D-U020-ML-5,D-U020-ML,ML-T05,5,Feature Engineering,Transform raw columns into useful predictors without target leakage.,Section 5,synthetic
+S-D-U020-ML-6,D-U020-ML,ML-T06,6,Model Metrics,Choose appropriate metrics such as F1 and ROC-AUC for classification.,Section 6,synthetic
+S-D-U021-ML-1,D-U021-ML,ML-T01,1,Train-Test Split,Hold out unseen examples to estimate model performance.,Section 1,synthetic
+S-D-U021-ML-2,D-U021-ML,ML-T02,2,Logistic Regression,Estimate class probabilities using a linear model and logistic link.,Section 2,synthetic
+S-D-U021-ML-3,D-U021-ML,ML-T03,3,Random Forest,Aggregate decision trees trained on bootstrapped data with randomized features.,Section 3,synthetic
+S-D-U021-ML-4,D-U021-ML,ML-T04,4,Gradient Boosting,Build an ensemble sequentially to correct prior prediction errors.,Section 4,synthetic
+S-D-U021-ML-5,D-U021-ML,ML-T05,5,Feature Engineering,Transform raw columns into useful predictors without target leakage.,Section 5,synthetic
+S-D-U021-ML-6,D-U021-ML,ML-T06,6,Model Metrics,Choose appropriate metrics such as F1 and ROC-AUC for classification.,Section 6,synthetic
+S-D-U021-DB-1,D-U021-DB,DB-T01,1,Relational Modeling,"Organize entities, attributes and keys into relational tables.",Section 1,synthetic
+S-D-U021-DB-2,D-U021-DB,DB-T02,2,SQL Joins,Combine related records using explicit joining conditions.,Section 2,synthetic
+S-D-U021-DB-3,D-U021-DB,DB-T03,3,Normalization,Reduce update anomalies by selecting suitable relational dependencies.,Section 3,synthetic
+S-D-U021-DB-4,D-U021-DB,DB-T04,4,Transactions,Preserve database consistency with atomic and isolated changes.,Section 4,synthetic
+S-D-U021-DB-5,D-U021-DB,DB-T05,5,Query Optimization,Reduce database query cost with indexes and appropriate execution plans.,Section 5,synthetic
+S-D-U021-DB-6,D-U021-DB,DB-T06,6,Data Warehousing,Organize analytical facts and dimensions for reporting.,Section 6,synthetic
+S-D-U022-ML-1,D-U022-ML,ML-T01,1,Train-Test Split,Hold out unseen examples to estimate model performance.,Section 1,synthetic
+S-D-U022-ML-2,D-U022-ML,ML-T02,2,Logistic Regression,Estimate class probabilities using a linear model and logistic link.,Section 2,synthetic
+S-D-U022-ML-3,D-U022-ML,ML-T03,3,Random Forest,Aggregate decision trees trained on bootstrapped data with randomized features.,Section 3,synthetic
+S-D-U022-ML-4,D-U022-ML,ML-T04,4,Gradient Boosting,Build an ensemble sequentially to correct prior prediction errors.,Section 4,synthetic
+S-D-U022-ML-5,D-U022-ML,ML-T05,5,Feature Engineering,Transform raw columns into useful predictors without target leakage.,Section 5,synthetic
+S-D-U022-ML-6,D-U022-ML,ML-T06,6,Model Metrics,Choose appropriate metrics such as F1 and ROC-AUC for classification.,Section 6,synthetic
+S-D-U022-RS-1,D-U022-RS,RS-T01,1,Content-Based Filtering,Recommend resources whose content attributes match a learner profile.,Section 1,synthetic
+S-D-U022-RS-2,D-U022-RS,RS-T02,2,TF-IDF and Cosine Similarity,Represent text by term-weighted vectors and rank items using vector similarity.,Section 2,synthetic
+S-D-U022-RS-3,D-U022-RS,RS-T03,3,Collaborative Filtering,Learn user-item preferences from shared interaction patterns.,Section 3,synthetic
+S-D-U022-RS-4,D-U022-RS,RS-T04,4,Hybrid Recommendation,"Combine content, interactions, constraints and popularity signals.",Section 4,synthetic
+S-D-U022-RS-5,D-U022-RS,RS-T05,5,Recommendation Evaluation,"Evaluate ranking quality with Precision at K, Recall at K and NDCG at K.",Section 5,synthetic
+S-D-U022-RS-6,D-U022-RS,RS-T06,6,Cold Start,Provide relevant recommendations when a new user or item has little interaction history.,Section 6,synthetic
+S-D-U023-AI-1,D-U023-AI,AI-T01,1,Retrieval-Augmented Generation,Retrieve relevant documents and condition model responses on source evidence.,Section 1,synthetic
+S-D-U023-AI-2,D-U023-AI,AI-T02,2,Prompt Design,"Write clear instructions, delimit source text, and constrain output formats.",Section 2,synthetic
+S-D-U023-AI-3,D-U023-AI,AI-T03,3,Embeddings,Map text into numerical vectors so similarity can be compared.,Section 3,synthetic
+S-D-U023-AI-4,D-U023-AI,AI-T04,4,Agent Tools,Route bounded tasks through explicit tools with permissions and validation.,Section 4,synthetic
+S-D-U023-AI-5,D-U023-AI,AI-T05,5,Model Evaluation,"Use representative test cases to assess accuracy, groundedness and failures.",Section 5,synthetic
+S-D-U023-AI-6,D-U023-AI,AI-T06,6,AI Safety,"Manage unsafe input, sensitive information and untrusted retrieved content.",Section 6,synthetic
+S-D-U023-DM-1,D-U023-DM,DM-T01,1,Exploratory Data Analysis,"Explore and visualize data distributions, missing values, and patterns.",Section 1,synthetic
+S-D-U023-DM-2,D-U023-DM,DM-T02,2,K-Means Clustering,Partition numerical observations into K groups by minimizing within-cluster squared distances.,Section 2,synthetic
+S-D-U023-DM-3,D-U023-DM,DM-T03,3,DBSCAN,Identify dense clusters and noise using neighborhood density without fixing the number of clusters.,Section 3,synthetic
+S-D-U023-DM-4,D-U023-DM,DM-T04,4,Apriori Association Rules,"Discover frequent itemsets with minimum support, then form rules measured by confidence and lift.",Section 4,synthetic
+S-D-U023-DM-5,D-U023-DM,DM-T05,5,Principal Component Analysis,Project centered numerical data onto orthogonal directions capturing high variance.,Section 5,synthetic
+S-D-U023-DM-6,D-U023-DM,DM-T06,6,Anomaly Detection,Identify unusual observations using methods such as Isolation Forest.,Section 6,synthetic
+S-D-U024-ML-1,D-U024-ML,ML-T01,1,Train-Test Split,Hold out unseen examples to estimate model performance.,Section 1,synthetic
+S-D-U024-ML-2,D-U024-ML,ML-T02,2,Logistic Regression,Estimate class probabilities using a linear model and logistic link.,Section 2,synthetic
+S-D-U024-ML-3,D-U024-ML,ML-T03,3,Random Forest,Aggregate decision trees trained on bootstrapped data with randomized features.,Section 3,synthetic
+S-D-U024-ML-4,D-U024-ML,ML-T04,4,Gradient Boosting,Build an ensemble sequentially to correct prior prediction errors.,Section 4,synthetic
+S-D-U024-ML-5,D-U024-ML,ML-T05,5,Feature Engineering,Transform raw columns into useful predictors without target leakage.,Section 5,synthetic
+S-D-U024-ML-6,D-U024-ML,ML-T06,6,Model Metrics,Choose appropriate metrics such as F1 and ROC-AUC for classification.,Section 6,synthetic
+S-D-U024-AI-1,D-U024-AI,AI-T01,1,Retrieval-Augmented Generation,Retrieve relevant documents and condition model responses on source evidence.,Section 1,synthetic
+S-D-U024-AI-2,D-U024-AI,AI-T02,2,Prompt Design,"Write clear instructions, delimit source text, and constrain output formats.",Section 2,synthetic
+S-D-U024-AI-3,D-U024-AI,AI-T03,3,Embeddings,Map text into numerical vectors so similarity can be compared.,Section 3,synthetic
+S-D-U024-AI-4,D-U024-AI,AI-T04,4,Agent Tools,Route bounded tasks through explicit tools with permissions and validation.,Section 4,synthetic
+S-D-U024-AI-5,D-U024-AI,AI-T05,5,Model Evaluation,"Use representative test cases to assess accuracy, groundedness and failures.",Section 5,synthetic
+S-D-U024-AI-6,D-U024-AI,AI-T06,6,AI Safety,"Manage unsafe input, sensitive information and untrusted retrieved content.",Section 6,synthetic
+S-D-U025-RS-1,D-U025-RS,RS-T01,1,Content-Based Filtering,Recommend resources whose content attributes match a learner profile.,Section 1,synthetic
+S-D-U025-RS-2,D-U025-RS,RS-T02,2,TF-IDF and Cosine Similarity,Represent text by term-weighted vectors and rank items using vector similarity.,Section 2,synthetic
+S-D-U025-RS-3,D-U025-RS,RS-T03,3,Collaborative Filtering,Learn user-item preferences from shared interaction patterns.,Section 3,synthetic
+S-D-U025-RS-4,D-U025-RS,RS-T04,4,Hybrid Recommendation,"Combine content, interactions, constraints and popularity signals.",Section 4,synthetic
+S-D-U025-RS-5,D-U025-RS,RS-T05,5,Recommendation Evaluation,"Evaluate ranking quality with Precision at K, Recall at K and NDCG at K.",Section 5,synthetic
+S-D-U025-RS-6,D-U025-RS,RS-T06,6,Cold Start,Provide relevant recommendations when a new user or item has little interaction history.,Section 6,synthetic
+S-D-U025-ML-1,D-U025-ML,ML-T01,1,Train-Test Split,Hold out unseen examples to estimate model performance.,Section 1,synthetic
+S-D-U025-ML-2,D-U025-ML,ML-T02,2,Logistic Regression,Estimate class probabilities using a linear model and logistic link.,Section 2,synthetic
+S-D-U025-ML-3,D-U025-ML,ML-T03,3,Random Forest,Aggregate decision trees trained on bootstrapped data with randomized features.,Section 3,synthetic
+S-D-U025-ML-4,D-U025-ML,ML-T04,4,Gradient Boosting,Build an ensemble sequentially to correct prior prediction errors.,Section 4,synthetic
+S-D-U025-ML-5,D-U025-ML,ML-T05,5,Feature Engineering,Transform raw columns into useful predictors without target leakage.,Section 5,synthetic
+S-D-U025-ML-6,D-U025-ML,ML-T06,6,Model Metrics,Choose appropriate metrics such as F1 and ROC-AUC for classification.,Section 6,synthetic
+S-D-U026-DB-1,D-U026-DB,DB-T01,1,Relational Modeling,"Organize entities, attributes and keys into relational tables.",Section 1,synthetic
+S-D-U026-DB-2,D-U026-DB,DB-T02,2,SQL Joins,Combine related records using explicit joining conditions.,Section 2,synthetic
+S-D-U026-DB-3,D-U026-DB,DB-T03,3,Normalization,Reduce update anomalies by selecting suitable relational dependencies.,Section 3,synthetic
+S-D-U026-DB-4,D-U026-DB,DB-T04,4,Transactions,Preserve database consistency with atomic and isolated changes.,Section 4,synthetic
+S-D-U026-DB-5,D-U026-DB,DB-T05,5,Query Optimization,Reduce database query cost with indexes and appropriate execution plans.,Section 5,synthetic
+S-D-U026-DB-6,D-U026-DB,DB-T06,6,Data Warehousing,Organize analytical facts and dimensions for reporting.,Section 6,synthetic
+S-D-U026-ML-1,D-U026-ML,ML-T01,1,Train-Test Split,Hold out unseen examples to estimate model performance.,Section 1,synthetic
+S-D-U026-ML-2,D-U026-ML,ML-T02,2,Logistic Regression,Estimate class probabilities using a linear model and logistic link.,Section 2,synthetic
+S-D-U026-ML-3,D-U026-ML,ML-T03,3,Random Forest,Aggregate decision trees trained on bootstrapped data with randomized features.,Section 3,synthetic
+S-D-U026-ML-4,D-U026-ML,ML-T04,4,Gradient Boosting,Build an ensemble sequentially to correct prior prediction errors.,Section 4,synthetic
+S-D-U026-ML-5,D-U026-ML,ML-T05,5,Feature Engineering,Transform raw columns into useful predictors without target leakage.,Section 5,synthetic
+S-D-U026-ML-6,D-U026-ML,ML-T06,6,Model Metrics,Choose appropriate metrics such as F1 and ROC-AUC for classification.,Section 6,synthetic
+S-D-U026-AI-1,D-U026-AI,AI-T01,1,Retrieval-Augmented Generation,Retrieve relevant documents and condition model responses on source evidence.,Section 1,synthetic
+S-D-U026-AI-2,D-U026-AI,AI-T02,2,Prompt Design,"Write clear instructions, delimit source text, and constrain output formats.",Section 2,synthetic
+S-D-U026-AI-3,D-U026-AI,AI-T03,3,Embeddings,Map text into numerical vectors so similarity can be compared.,Section 3,synthetic
+S-D-U026-AI-4,D-U026-AI,AI-T04,4,Agent Tools,Route bounded tasks through explicit tools with permissions and validation.,Section 4,synthetic
+S-D-U026-AI-5,D-U026-AI,AI-T05,5,Model Evaluation,"Use representative test cases to assess accuracy, groundedness and failures.",Section 5,synthetic
+S-D-U026-AI-6,D-U026-AI,AI-T06,6,AI Safety,"Manage unsafe input, sensitive information and untrusted retrieved content.",Section 6,synthetic
+S-D-U027-DB-1,D-U027-DB,DB-T01,1,Relational Modeling,"Organize entities, attributes and keys into relational tables.",Section 1,synthetic
+S-D-U027-DB-2,D-U027-DB,DB-T02,2,SQL Joins,Combine related records using explicit joining conditions.,Section 2,synthetic
+S-D-U027-DB-3,D-U027-DB,DB-T03,3,Normalization,Reduce update anomalies by selecting suitable relational dependencies.,Section 3,synthetic
+S-D-U027-DB-4,D-U027-DB,DB-T04,4,Transactions,Preserve database consistency with atomic and isolated changes.,Section 4,synthetic
+S-D-U027-DB-5,D-U027-DB,DB-T05,5,Query Optimization,Reduce database query cost with indexes and appropriate execution plans.,Section 5,synthetic
+S-D-U027-DB-6,D-U027-DB,DB-T06,6,Data Warehousing,Organize analytical facts and dimensions for reporting.,Section 6,synthetic
+S-D-U027-ML-1,D-U027-ML,ML-T01,1,Train-Test Split,Hold out unseen examples to estimate model performance.,Section 1,synthetic
+S-D-U027-ML-2,D-U027-ML,ML-T02,2,Logistic Regression,Estimate class probabilities using a linear model and logistic link.,Section 2,synthetic
+S-D-U027-ML-3,D-U027-ML,ML-T03,3,Random Forest,Aggregate decision trees trained on bootstrapped data with randomized features.,Section 3,synthetic
+S-D-U027-ML-4,D-U027-ML,ML-T04,4,Gradient Boosting,Build an ensemble sequentially to correct prior prediction errors.,Section 4,synthetic
+S-D-U027-ML-5,D-U027-ML,ML-T05,5,Feature Engineering,Transform raw columns into useful predictors without target leakage.,Section 5,synthetic
+S-D-U027-ML-6,D-U027-ML,ML-T06,6,Model Metrics,Choose appropriate metrics such as F1 and ROC-AUC for classification.,Section 6,synthetic
+S-D-U028-DB-1,D-U028-DB,DB-T01,1,Relational Modeling,"Organize entities, attributes and keys into relational tables.",Section 1,synthetic
+S-D-U028-DB-2,D-U028-DB,DB-T02,2,SQL Joins,Combine related records using explicit joining conditions.,Section 2,synthetic
+S-D-U028-DB-3,D-U028-DB,DB-T03,3,Normalization,Reduce update anomalies by selecting suitable relational dependencies.,Section 3,synthetic
+S-D-U028-DB-4,D-U028-DB,DB-T04,4,Transactions,Preserve database consistency with atomic and isolated changes.,Section 4,synthetic
+S-D-U028-DB-5,D-U028-DB,DB-T05,5,Query Optimization,Reduce database query cost with indexes and appropriate execution plans.,Section 5,synthetic
+S-D-U028-DB-6,D-U028-DB,DB-T06,6,Data Warehousing,Organize analytical facts and dimensions for reporting.,Section 6,synthetic
+S-D-U028-ML-1,D-U028-ML,ML-T01,1,Train-Test Split,Hold out unseen examples to estimate model performance.,Section 1,synthetic
+S-D-U028-ML-2,D-U028-ML,ML-T02,2,Logistic Regression,Estimate class probabilities using a linear model and logistic link.,Section 2,synthetic
+S-D-U028-ML-3,D-U028-ML,ML-T03,3,Random Forest,Aggregate decision trees trained on bootstrapped data with randomized features.,Section 3,synthetic
+S-D-U028-ML-4,D-U028-ML,ML-T04,4,Gradient Boosting,Build an ensemble sequentially to correct prior prediction errors.,Section 4,synthetic
+S-D-U028-ML-5,D-U028-ML,ML-T05,5,Feature Engineering,Transform raw columns into useful predictors without target leakage.,Section 5,synthetic
+S-D-U028-ML-6,D-U028-ML,ML-T06,6,Model Metrics,Choose appropriate metrics such as F1 and ROC-AUC for classification.,Section 6,synthetic
+S-D-U028-DM-1,D-U028-DM,DM-T01,1,Exploratory Data Analysis,"Explore and visualize data distributions, missing values, and patterns.",Section 1,synthetic
+S-D-U028-DM-2,D-U028-DM,DM-T02,2,K-Means Clustering,Partition numerical observations into K groups by minimizing within-cluster squared distances.,Section 2,synthetic
+S-D-U028-DM-3,D-U028-DM,DM-T03,3,DBSCAN,Identify dense clusters and noise using neighborhood density without fixing the number of clusters.,Section 3,synthetic
+S-D-U028-DM-4,D-U028-DM,DM-T04,4,Apriori Association Rules,"Discover frequent itemsets with minimum support, then form rules measured by confidence and lift.",Section 4,synthetic
+S-D-U028-DM-5,D-U028-DM,DM-T05,5,Principal Component Analysis,Project centered numerical data onto orthogonal directions capturing high variance.,Section 5,synthetic
+S-D-U028-DM-6,D-U028-DM,DM-T06,6,Anomaly Detection,Identify unusual observations using methods such as Isolation Forest.,Section 6,synthetic
+S-D-U029-DM-1,D-U029-DM,DM-T01,1,Exploratory Data Analysis,"Explore and visualize data distributions, missing values, and patterns.",Section 1,synthetic
+S-D-U029-DM-2,D-U029-DM,DM-T02,2,K-Means Clustering,Partition numerical observations into K groups by minimizing within-cluster squared distances.,Section 2,synthetic
+S-D-U029-DM-3,D-U029-DM,DM-T03,3,DBSCAN,Identify dense clusters and noise using neighborhood density without fixing the number of clusters.,Section 3,synthetic
+S-D-U029-DM-4,D-U029-DM,DM-T04,4,Apriori Association Rules,"Discover frequent itemsets with minimum support, then form rules measured by confidence and lift.",Section 4,synthetic
+S-D-U029-DM-5,D-U029-DM,DM-T05,5,Principal Component Analysis,Project centered numerical data onto orthogonal directions capturing high variance.,Section 5,synthetic
+S-D-U029-DM-6,D-U029-DM,DM-T06,6,Anomaly Detection,Identify unusual observations using methods such as Isolation Forest.,Section 6,synthetic
+S-D-U029-DB-1,D-U029-DB,DB-T01,1,Relational Modeling,"Organize entities, attributes and keys into relational tables.",Section 1,synthetic
+S-D-U029-DB-2,D-U029-DB,DB-T02,2,SQL Joins,Combine related records using explicit joining conditions.,Section 2,synthetic
+S-D-U029-DB-3,D-U029-DB,DB-T03,3,Normalization,Reduce update anomalies by selecting suitable relational dependencies.,Section 3,synthetic
+S-D-U029-DB-4,D-U029-DB,DB-T04,4,Transactions,Preserve database consistency with atomic and isolated changes.,Section 4,synthetic
+S-D-U029-DB-5,D-U029-DB,DB-T05,5,Query Optimization,Reduce database query cost with indexes and appropriate execution plans.,Section 5,synthetic
+S-D-U029-DB-6,D-U029-DB,DB-T06,6,Data Warehousing,Organize analytical facts and dimensions for reporting.,Section 6,synthetic
+S-D-U030-DB-1,D-U030-DB,DB-T01,1,Relational Modeling,"Organize entities, attributes and keys into relational tables.",Section 1,synthetic
+S-D-U030-DB-2,D-U030-DB,DB-T02,2,SQL Joins,Combine related records using explicit joining conditions.,Section 2,synthetic
+S-D-U030-DB-3,D-U030-DB,DB-T03,3,Normalization,Reduce update anomalies by selecting suitable relational dependencies.,Section 3,synthetic
+S-D-U030-DB-4,D-U030-DB,DB-T04,4,Transactions,Preserve database consistency with atomic and isolated changes.,Section 4,synthetic
+S-D-U030-DB-5,D-U030-DB,DB-T05,5,Query Optimization,Reduce database query cost with indexes and appropriate execution plans.,Section 5,synthetic
+S-D-U030-DB-6,D-U030-DB,DB-T06,6,Data Warehousing,Organize analytical facts and dimensions for reporting.,Section 6,synthetic
+S-D-U030-AI-1,D-U030-AI,AI-T01,1,Retrieval-Augmented Generation,Retrieve relevant documents and condition model responses on source evidence.,Section 1,synthetic
+S-D-U030-AI-2,D-U030-AI,AI-T02,2,Prompt Design,"Write clear instructions, delimit source text, and constrain output formats.",Section 2,synthetic
+S-D-U030-AI-3,D-U030-AI,AI-T03,3,Embeddings,Map text into numerical vectors so similarity can be compared.,Section 3,synthetic
+S-D-U030-AI-4,D-U030-AI,AI-T04,4,Agent Tools,Route bounded tasks through explicit tools with permissions and validation.,Section 4,synthetic
+S-D-U030-AI-5,D-U030-AI,AI-T05,5,Model Evaluation,"Use representative test cases to assess accuracy, groundedness and failures.",Section 5,synthetic
+S-D-U030-AI-6,D-U030-AI,AI-T06,6,AI Safety,"Manage unsafe input, sensitive information and untrusted retrieved content.",Section 6,synthetic
+S-D-U031-DM-1,D-U031-DM,DM-T01,1,Exploratory Data Analysis,"Explore and visualize data distributions, missing values, and patterns.",Section 1,synthetic
+S-D-U031-DM-2,D-U031-DM,DM-T02,2,K-Means Clustering,Partition numerical observations into K groups by minimizing within-cluster squared distances.,Section 2,synthetic
+S-D-U031-DM-3,D-U031-DM,DM-T03,3,DBSCAN,Identify dense clusters and noise using neighborhood density without fixing the number of clusters.,Section 3,synthetic
+S-D-U031-DM-4,D-U031-DM,DM-T04,4,Apriori Association Rules,"Discover frequent itemsets with minimum support, then form rules measured by confidence and lift.",Section 4,synthetic
+S-D-U031-DM-5,D-U031-DM,DM-T05,5,Principal Component Analysis,Project centered numerical data onto orthogonal directions capturing high variance.,Section 5,synthetic
+S-D-U031-DM-6,D-U031-DM,DM-T06,6,Anomaly Detection,Identify unusual observations using methods such as Isolation Forest.,Section 6,synthetic
+S-D-U031-AI-1,D-U031-AI,AI-T01,1,Retrieval-Augmented Generation,Retrieve relevant documents and condition model responses on source evidence.,Section 1,synthetic
+S-D-U031-AI-2,D-U031-AI,AI-T02,2,Prompt Design,"Write clear instructions, delimit source text, and constrain output formats.",Section 2,synthetic
+S-D-U031-AI-3,D-U031-AI,AI-T03,3,Embeddings,Map text into numerical vectors so similarity can be compared.,Section 3,synthetic
+S-D-U031-AI-4,D-U031-AI,AI-T04,4,Agent Tools,Route bounded tasks through explicit tools with permissions and validation.,Section 4,synthetic
+S-D-U031-AI-5,D-U031-AI,AI-T05,5,Model Evaluation,"Use representative test cases to assess accuracy, groundedness and failures.",Section 5,synthetic
+S-D-U031-AI-6,D-U031-AI,AI-T06,6,AI Safety,"Manage unsafe input, sensitive information and untrusted retrieved content.",Section 6,synthetic
+S-D-U032-DM-1,D-U032-DM,DM-T01,1,Exploratory Data Analysis,"Explore and visualize data distributions, missing values, and patterns.",Section 1,synthetic
+S-D-U032-DM-2,D-U032-DM,DM-T02,2,K-Means Clustering,Partition numerical observations into K groups by minimizing within-cluster squared distances.,Section 2,synthetic
+S-D-U032-DM-3,D-U032-DM,DM-T03,3,DBSCAN,Identify dense clusters and noise using neighborhood density without fixing the number of clusters.,Section 3,synthetic
+S-D-U032-DM-4,D-U032-DM,DM-T04,4,Apriori Association Rules,"Discover frequent itemsets with minimum support, then form rules measured by confidence and lift.",Section 4,synthetic
+S-D-U032-DM-5,D-U032-DM,DM-T05,5,Principal Component Analysis,Project centered numerical data onto orthogonal directions capturing high variance.,Section 5,synthetic
+S-D-U032-DM-6,D-U032-DM,DM-T06,6,Anomaly Detection,Identify unusual observations using methods such as Isolation Forest.,Section 6,synthetic
+S-D-U032-ML-1,D-U032-ML,ML-T01,1,Train-Test Split,Hold out unseen examples to estimate model performance.,Section 1,synthetic
+S-D-U032-ML-2,D-U032-ML,ML-T02,2,Logistic Regression,Estimate class probabilities using a linear model and logistic link.,Section 2,synthetic
+S-D-U032-ML-3,D-U032-ML,ML-T03,3,Random Forest,Aggregate decision trees trained on bootstrapped data with randomized features.,Section 3,synthetic
+S-D-U032-ML-4,D-U032-ML,ML-T04,4,Gradient Boosting,Build an ensemble sequentially to correct prior prediction errors.,Section 4,synthetic
+S-D-U032-ML-5,D-U032-ML,ML-T05,5,Feature Engineering,Transform raw columns into useful predictors without target leakage.,Section 5,synthetic
+S-D-U032-ML-6,D-U032-ML,ML-T06,6,Model Metrics,Choose appropriate metrics such as F1 and ROC-AUC for classification.,Section 6,synthetic
+S-D-U033-DB-1,D-U033-DB,DB-T01,1,Relational Modeling,"Organize entities, attributes and keys into relational tables.",Section 1,synthetic
+S-D-U033-DB-2,D-U033-DB,DB-T02,2,SQL Joins,Combine related records using explicit joining conditions.,Section 2,synthetic
+S-D-U033-DB-3,D-U033-DB,DB-T03,3,Normalization,Reduce update anomalies by selecting suitable relational dependencies.,Section 3,synthetic
+S-D-U033-DB-4,D-U033-DB,DB-T04,4,Transactions,Preserve database consistency with atomic and isolated changes.,Section 4,synthetic
+S-D-U033-DB-5,D-U033-DB,DB-T05,5,Query Optimization,Reduce database query cost with indexes and appropriate execution plans.,Section 5,synthetic
+S-D-U033-DB-6,D-U033-DB,DB-T06,6,Data Warehousing,Organize analytical facts and dimensions for reporting.,Section 6,synthetic
+S-D-U033-RS-1,D-U033-RS,RS-T01,1,Content-Based Filtering,Recommend resources whose content attributes match a learner profile.,Section 1,synthetic
+S-D-U033-RS-2,D-U033-RS,RS-T02,2,TF-IDF and Cosine Similarity,Represent text by term-weighted vectors and rank items using vector similarity.,Section 2,synthetic
+S-D-U033-RS-3,D-U033-RS,RS-T03,3,Collaborative Filtering,Learn user-item preferences from shared interaction patterns.,Section 3,synthetic
+S-D-U033-RS-4,D-U033-RS,RS-T04,4,Hybrid Recommendation,"Combine content, interactions, constraints and popularity signals.",Section 4,synthetic
+S-D-U033-RS-5,D-U033-RS,RS-T05,5,Recommendation Evaluation,"Evaluate ranking quality with Precision at K, Recall at K and NDCG at K.",Section 5,synthetic
+S-D-U033-RS-6,D-U033-RS,RS-T06,6,Cold Start,Provide relevant recommendations when a new user or item has little interaction history.,Section 6,synthetic
+S-D-U034-RS-1,D-U034-RS,RS-T01,1,Content-Based Filtering,Recommend resources whose content attributes match a learner profile.,Section 1,synthetic
+S-D-U034-RS-2,D-U034-RS,RS-T02,2,TF-IDF and Cosine Similarity,Represent text by term-weighted vectors and rank items using vector similarity.,Section 2,synthetic
+S-D-U034-RS-3,D-U034-RS,RS-T03,3,Collaborative Filtering,Learn user-item preferences from shared interaction patterns.,Section 3,synthetic
+S-D-U034-RS-4,D-U034-RS,RS-T04,4,Hybrid Recommendation,"Combine content, interactions, constraints and popularity signals.",Section 4,synthetic
+S-D-U034-RS-5,D-U034-RS,RS-T05,5,Recommendation Evaluation,"Evaluate ranking quality with Precision at K, Recall at K and NDCG at K.",Section 5,synthetic
+S-D-U034-RS-6,D-U034-RS,RS-T06,6,Cold Start,Provide relevant recommendations when a new user or item has little interaction history.,Section 6,synthetic
+S-D-U034-ML-1,D-U034-ML,ML-T01,1,Train-Test Split,Hold out unseen examples to estimate model performance.,Section 1,synthetic
+S-D-U034-ML-2,D-U034-ML,ML-T02,2,Logistic Regression,Estimate class probabilities using a linear model and logistic link.,Section 2,synthetic
+S-D-U034-ML-3,D-U034-ML,ML-T03,3,Random Forest,Aggregate decision trees trained on bootstrapped data with randomized features.,Section 3,synthetic
+S-D-U034-ML-4,D-U034-ML,ML-T04,4,Gradient Boosting,Build an ensemble sequentially to correct prior prediction errors.,Section 4,synthetic
+S-D-U034-ML-5,D-U034-ML,ML-T05,5,Feature Engineering,Transform raw columns into useful predictors without target leakage.,Section 5,synthetic
+S-D-U034-ML-6,D-U034-ML,ML-T06,6,Model Metrics,Choose appropriate metrics such as F1 and ROC-AUC for classification.,Section 6,synthetic
+S-D-U034-DB-1,D-U034-DB,DB-T01,1,Relational Modeling,"Organize entities, attributes and keys into relational tables.",Section 1,synthetic
+S-D-U034-DB-2,D-U034-DB,DB-T02,2,SQL Joins,Combine related records using explicit joining conditions.,Section 2,synthetic
+S-D-U034-DB-3,D-U034-DB,DB-T03,3,Normalization,Reduce update anomalies by selecting suitable relational dependencies.,Section 3,synthetic
+S-D-U034-DB-4,D-U034-DB,DB-T04,4,Transactions,Preserve database consistency with atomic and isolated changes.,Section 4,synthetic
+S-D-U034-DB-5,D-U034-DB,DB-T05,5,Query Optimization,Reduce database query cost with indexes and appropriate execution plans.,Section 5,synthetic
+S-D-U034-DB-6,D-U034-DB,DB-T06,6,Data Warehousing,Organize analytical facts and dimensions for reporting.,Section 6,synthetic
+S-D-U035-DM-1,D-U035-DM,DM-T01,1,Exploratory Data Analysis,"Explore and visualize data distributions, missing values, and patterns.",Section 1,synthetic
+S-D-U035-DM-2,D-U035-DM,DM-T02,2,K-Means Clustering,Partition numerical observations into K groups by minimizing within-cluster squared distances.,Section 2,synthetic
+S-D-U035-DM-3,D-U035-DM,DM-T03,3,DBSCAN,Identify dense clusters and noise using neighborhood density without fixing the number of clusters.,Section 3,synthetic
+S-D-U035-DM-4,D-U035-DM,DM-T04,4,Apriori Association Rules,"Discover frequent itemsets with minimum support, then form rules measured by confidence and lift.",Section 4,synthetic
+S-D-U035-DM-5,D-U035-DM,DM-T05,5,Principal Component Analysis,Project centered numerical data onto orthogonal directions capturing high variance.,Section 5,synthetic
+S-D-U035-DM-6,D-U035-DM,DM-T06,6,Anomaly Detection,Identify unusual observations using methods such as Isolation Forest.,Section 6,synthetic
+S-D-U035-AI-1,D-U035-AI,AI-T01,1,Retrieval-Augmented Generation,Retrieve relevant documents and condition model responses on source evidence.,Section 1,synthetic
+S-D-U035-AI-2,D-U035-AI,AI-T02,2,Prompt Design,"Write clear instructions, delimit source text, and constrain output formats.",Section 2,synthetic
+S-D-U035-AI-3,D-U035-AI,AI-T03,3,Embeddings,Map text into numerical vectors so similarity can be compared.,Section 3,synthetic
+S-D-U035-AI-4,D-U035-AI,AI-T04,4,Agent Tools,Route bounded tasks through explicit tools with permissions and validation.,Section 4,synthetic
+S-D-U035-AI-5,D-U035-AI,AI-T05,5,Model Evaluation,"Use representative test cases to assess accuracy, groundedness and failures.",Section 5,synthetic
+S-D-U035-AI-6,D-U035-AI,AI-T06,6,AI Safety,"Manage unsafe input, sensitive information and untrusted retrieved content.",Section 6,synthetic
+S-D-U036-DB-1,D-U036-DB,DB-T01,1,Relational Modeling,"Organize entities, attributes and keys into relational tables.",Section 1,synthetic
+S-D-U036-DB-2,D-U036-DB,DB-T02,2,SQL Joins,Combine related records using explicit joining conditions.,Section 2,synthetic
+S-D-U036-DB-3,D-U036-DB,DB-T03,3,Normalization,Reduce update anomalies by selecting suitable relational dependencies.,Section 3,synthetic
+S-D-U036-DB-4,D-U036-DB,DB-T04,4,Transactions,Preserve database consistency with atomic and isolated changes.,Section 4,synthetic
+S-D-U036-DB-5,D-U036-DB,DB-T05,5,Query Optimization,Reduce database query cost with indexes and appropriate execution plans.,Section 5,synthetic
+S-D-U036-DB-6,D-U036-DB,DB-T06,6,Data Warehousing,Organize analytical facts and dimensions for reporting.,Section 6,synthetic
+S-D-U036-AI-1,D-U036-AI,AI-T01,1,Retrieval-Augmented Generation,Retrieve relevant documents and condition model responses on source evidence.,Section 1,synthetic
+S-D-U036-AI-2,D-U036-AI,AI-T02,2,Prompt Design,"Write clear instructions, delimit source text, and constrain output formats.",Section 2,synthetic
+S-D-U036-AI-3,D-U036-AI,AI-T03,3,Embeddings,Map text into numerical vectors so similarity can be compared.,Section 3,synthetic
+S-D-U036-AI-4,D-U036-AI,AI-T04,4,Agent Tools,Route bounded tasks through explicit tools with permissions and validation.,Section 4,synthetic
+S-D-U036-AI-5,D-U036-AI,AI-T05,5,Model Evaluation,"Use representative test cases to assess accuracy, groundedness and failures.",Section 5,synthetic
+S-D-U036-AI-6,D-U036-AI,AI-T06,6,AI Safety,"Manage unsafe input, sensitive information and untrusted retrieved content.",Section 6,synthetic
+S-D-U037-RS-1,D-U037-RS,RS-T01,1,Content-Based Filtering,Recommend resources whose content attributes match a learner profile.,Section 1,synthetic
+S-D-U037-RS-2,D-U037-RS,RS-T02,2,TF-IDF and Cosine Similarity,Represent text by term-weighted vectors and rank items using vector similarity.,Section 2,synthetic
+S-D-U037-RS-3,D-U037-RS,RS-T03,3,Collaborative Filtering,Learn user-item preferences from shared interaction patterns.,Section 3,synthetic
+S-D-U037-RS-4,D-U037-RS,RS-T04,4,Hybrid Recommendation,"Combine content, interactions, constraints and popularity signals.",Section 4,synthetic
+S-D-U037-RS-5,D-U037-RS,RS-T05,5,Recommendation Evaluation,"Evaluate ranking quality with Precision at K, Recall at K and NDCG at K.",Section 5,synthetic
+S-D-U037-RS-6,D-U037-RS,RS-T06,6,Cold Start,Provide relevant recommendations when a new user or item has little interaction history.,Section 6,synthetic
+S-D-U037-DB-1,D-U037-DB,DB-T01,1,Relational Modeling,"Organize entities, attributes and keys into relational tables.",Section 1,synthetic
+S-D-U037-DB-2,D-U037-DB,DB-T02,2,SQL Joins,Combine related records using explicit joining conditions.,Section 2,synthetic
+S-D-U037-DB-3,D-U037-DB,DB-T03,3,Normalization,Reduce update anomalies by selecting suitable relational dependencies.,Section 3,synthetic
+S-D-U037-DB-4,D-U037-DB,DB-T04,4,Transactions,Preserve database consistency with atomic and isolated changes.,Section 4,synthetic
+S-D-U037-DB-5,D-U037-DB,DB-T05,5,Query Optimization,Reduce database query cost with indexes and appropriate execution plans.,Section 5,synthetic
+S-D-U037-DB-6,D-U037-DB,DB-T06,6,Data Warehousing,Organize analytical facts and dimensions for reporting.,Section 6,synthetic
+S-D-U038-AI-1,D-U038-AI,AI-T01,1,Retrieval-Augmented Generation,Retrieve relevant documents and condition model responses on source evidence.,Section 1,synthetic
+S-D-U038-AI-2,D-U038-AI,AI-T02,2,Prompt Design,"Write clear instructions, delimit source text, and constrain output formats.",Section 2,synthetic
+S-D-U038-AI-3,D-U038-AI,AI-T03,3,Embeddings,Map text into numerical vectors so similarity can be compared.,Section 3,synthetic
+S-D-U038-AI-4,D-U038-AI,AI-T04,4,Agent Tools,Route bounded tasks through explicit tools with permissions and validation.,Section 4,synthetic
+S-D-U038-AI-5,D-U038-AI,AI-T05,5,Model Evaluation,"Use representative test cases to assess accuracy, groundedness and failures.",Section 5,synthetic
+S-D-U038-AI-6,D-U038-AI,AI-T06,6,AI Safety,"Manage unsafe input, sensitive information and untrusted retrieved content.",Section 6,synthetic
+S-D-U038-DB-1,D-U038-DB,DB-T01,1,Relational Modeling,"Organize entities, attributes and keys into relational tables.",Section 1,synthetic
+S-D-U038-DB-2,D-U038-DB,DB-T02,2,SQL Joins,Combine related records using explicit joining conditions.,Section 2,synthetic
+S-D-U038-DB-3,D-U038-DB,DB-T03,3,Normalization,Reduce update anomalies by selecting suitable relational dependencies.,Section 3,synthetic
+S-D-U038-DB-4,D-U038-DB,DB-T04,4,Transactions,Preserve database consistency with atomic and isolated changes.,Section 4,synthetic
+S-D-U038-DB-5,D-U038-DB,DB-T05,5,Query Optimization,Reduce database query cost with indexes and appropriate execution plans.,Section 5,synthetic
+S-D-U038-DB-6,D-U038-DB,DB-T06,6,Data Warehousing,Organize analytical facts and dimensions for reporting.,Section 6,synthetic
+S-D-U039-DB-1,D-U039-DB,DB-T01,1,Relational Modeling,"Organize entities, attributes and keys into relational tables.",Section 1,synthetic
+S-D-U039-DB-2,D-U039-DB,DB-T02,2,SQL Joins,Combine related records using explicit joining conditions.,Section 2,synthetic
+S-D-U039-DB-3,D-U039-DB,DB-T03,3,Normalization,Reduce update anomalies by selecting suitable relational dependencies.,Section 3,synthetic
+S-D-U039-DB-4,D-U039-DB,DB-T04,4,Transactions,Preserve database consistency with atomic and isolated changes.,Section 4,synthetic
+S-D-U039-DB-5,D-U039-DB,DB-T05,5,Query Optimization,Reduce database query cost with indexes and appropriate execution plans.,Section 5,synthetic
+S-D-U039-DB-6,D-U039-DB,DB-T06,6,Data Warehousing,Organize analytical facts and dimensions for reporting.,Section 6,synthetic
+S-D-U039-RS-1,D-U039-RS,RS-T01,1,Content-Based Filtering,Recommend resources whose content attributes match a learner profile.,Section 1,synthetic
+S-D-U039-RS-2,D-U039-RS,RS-T02,2,TF-IDF and Cosine Similarity,Represent text by term-weighted vectors and rank items using vector similarity.,Section 2,synthetic
+S-D-U039-RS-3,D-U039-RS,RS-T03,3,Collaborative Filtering,Learn user-item preferences from shared interaction patterns.,Section 3,synthetic
+S-D-U039-RS-4,D-U039-RS,RS-T04,4,Hybrid Recommendation,"Combine content, interactions, constraints and popularity signals.",Section 4,synthetic
+S-D-U039-RS-5,D-U039-RS,RS-T05,5,Recommendation Evaluation,"Evaluate ranking quality with Precision at K, Recall at K and NDCG at K.",Section 5,synthetic
+S-D-U039-RS-6,D-U039-RS,RS-T06,6,Cold Start,Provide relevant recommendations when a new user or item has little interaction history.,Section 6,synthetic
+S-D-U040-RS-1,D-U040-RS,RS-T01,1,Content-Based Filtering,Recommend resources whose content attributes match a learner profile.,Section 1,synthetic
+S-D-U040-RS-2,D-U040-RS,RS-T02,2,TF-IDF and Cosine Similarity,Represent text by term-weighted vectors and rank items using vector similarity.,Section 2,synthetic
+S-D-U040-RS-3,D-U040-RS,RS-T03,3,Collaborative Filtering,Learn user-item preferences from shared interaction patterns.,Section 3,synthetic
+S-D-U040-RS-4,D-U040-RS,RS-T04,4,Hybrid Recommendation,"Combine content, interactions, constraints and popularity signals.",Section 4,synthetic
+S-D-U040-RS-5,D-U040-RS,RS-T05,5,Recommendation Evaluation,"Evaluate ranking quality with Precision at K, Recall at K and NDCG at K.",Section 5,synthetic
+S-D-U040-RS-6,D-U040-RS,RS-T06,6,Cold Start,Provide relevant recommendations when a new user or item has little interaction history.,Section 6,synthetic
+S-D-U040-AI-1,D-U040-AI,AI-T01,1,Retrieval-Augmented Generation,Retrieve relevant documents and condition model responses on source evidence.,Section 1,synthetic
+S-D-U040-AI-2,D-U040-AI,AI-T02,2,Prompt Design,"Write clear instructions, delimit source text, and constrain output formats.",Section 2,synthetic
+S-D-U040-AI-3,D-U040-AI,AI-T03,3,Embeddings,Map text into numerical vectors so similarity can be compared.,Section 3,synthetic
+S-D-U040-AI-4,D-U040-AI,AI-T04,4,Agent Tools,Route bounded tasks through explicit tools with permissions and validation.,Section 4,synthetic
+S-D-U040-AI-5,D-U040-AI,AI-T05,5,Model Evaluation,"Use representative test cases to assess accuracy, groundedness and failures.",Section 5,synthetic
+S-D-U040-AI-6,D-U040-AI,AI-T06,6,AI Safety,"Manage unsafe input, sensitive information and untrusted retrieved content.",Section 6,synthetic
+S-D-U041-RS-1,D-U041-RS,RS-T01,1,Content-Based Filtering,Recommend resources whose content attributes match a learner profile.,Section 1,synthetic
+S-D-U041-RS-2,D-U041-RS,RS-T02,2,TF-IDF and Cosine Similarity,Represent text by term-weighted vectors and rank items using vector similarity.,Section 2,synthetic
+S-D-U041-RS-3,D-U041-RS,RS-T03,3,Collaborative Filtering,Learn user-item preferences from shared interaction patterns.,Section 3,synthetic
+S-D-U041-RS-4,D-U041-RS,RS-T04,4,Hybrid Recommendation,"Combine content, interactions, constraints and popularity signals.",Section 4,synthetic
+S-D-U041-RS-5,D-U041-RS,RS-T05,5,Recommendation Evaluation,"Evaluate ranking quality with Precision at K, Recall at K and NDCG at K.",Section 5,synthetic
+S-D-U041-RS-6,D-U041-RS,RS-T06,6,Cold Start,Provide relevant recommendations when a new user or item has little interaction history.,Section 6,synthetic
+S-D-U041-ML-1,D-U041-ML,ML-T01,1,Train-Test Split,Hold out unseen examples to estimate model performance.,Section 1,synthetic
+S-D-U041-ML-2,D-U041-ML,ML-T02,2,Logistic Regression,Estimate class probabilities using a linear model and logistic link.,Section 2,synthetic
+S-D-U041-ML-3,D-U041-ML,ML-T03,3,Random Forest,Aggregate decision trees trained on bootstrapped data with randomized features.,Section 3,synthetic
+S-D-U041-ML-4,D-U041-ML,ML-T04,4,Gradient Boosting,Build an ensemble sequentially to correct prior prediction errors.,Section 4,synthetic
+S-D-U041-ML-5,D-U041-ML,ML-T05,5,Feature Engineering,Transform raw columns into useful predictors without target leakage.,Section 5,synthetic
+S-D-U041-ML-6,D-U041-ML,ML-T06,6,Model Metrics,Choose appropriate metrics such as F1 and ROC-AUC for classification.,Section 6,synthetic
+S-D-U042-ML-1,D-U042-ML,ML-T01,1,Train-Test Split,Hold out unseen examples to estimate model performance.,Section 1,synthetic
+S-D-U042-ML-2,D-U042-ML,ML-T02,2,Logistic Regression,Estimate class probabilities using a linear model and logistic link.,Section 2,synthetic
+S-D-U042-ML-3,D-U042-ML,ML-T03,3,Random Forest,Aggregate decision trees trained on bootstrapped data with randomized features.,Section 3,synthetic
+S-D-U042-ML-4,D-U042-ML,ML-T04,4,Gradient Boosting,Build an ensemble sequentially to correct prior prediction errors.,Section 4,synthetic
+S-D-U042-ML-5,D-U042-ML,ML-T05,5,Feature Engineering,Transform raw columns into useful predictors without target leakage.,Section 5,synthetic
+S-D-U042-ML-6,D-U042-ML,ML-T06,6,Model Metrics,Choose appropriate metrics such as F1 and ROC-AUC for classification.,Section 6,synthetic
+S-D-U042-DB-1,D-U042-DB,DB-T01,1,Relational Modeling,"Organize entities, attributes and keys into relational tables.",Section 1,synthetic
+S-D-U042-DB-2,D-U042-DB,DB-T02,2,SQL Joins,Combine related records using explicit joining conditions.,Section 2,synthetic
+S-D-U042-DB-3,D-U042-DB,DB-T03,3,Normalization,Reduce update anomalies by selecting suitable relational dependencies.,Section 3,synthetic
+S-D-U042-DB-4,D-U042-DB,DB-T04,4,Transactions,Preserve database consistency with atomic and isolated changes.,Section 4,synthetic
+S-D-U042-DB-5,D-U042-DB,DB-T05,5,Query Optimization,Reduce database query cost with indexes and appropriate execution plans.,Section 5,synthetic
+S-D-U042-DB-6,D-U042-DB,DB-T06,6,Data Warehousing,Organize analytical facts and dimensions for reporting.,Section 6,synthetic
+S-D-U043-AI-1,D-U043-AI,AI-T01,1,Retrieval-Augmented Generation,Retrieve relevant documents and condition model responses on source evidence.,Section 1,synthetic
+S-D-U043-AI-2,D-U043-AI,AI-T02,2,Prompt Design,"Write clear instructions, delimit source text, and constrain output formats.",Section 2,synthetic
+S-D-U043-AI-3,D-U043-AI,AI-T03,3,Embeddings,Map text into numerical vectors so similarity can be compared.,Section 3,synthetic
+S-D-U043-AI-4,D-U043-AI,AI-T04,4,Agent Tools,Route bounded tasks through explicit tools with permissions and validation.,Section 4,synthetic
+S-D-U043-AI-5,D-U043-AI,AI-T05,5,Model Evaluation,"Use representative test cases to assess accuracy, groundedness and failures.",Section 5,synthetic
+S-D-U043-AI-6,D-U043-AI,AI-T06,6,AI Safety,"Manage unsafe input, sensitive information and untrusted retrieved content.",Section 6,synthetic
+S-D-U043-DB-1,D-U043-DB,DB-T01,1,Relational Modeling,"Organize entities, attributes and keys into relational tables.",Section 1,synthetic
+S-D-U043-DB-2,D-U043-DB,DB-T02,2,SQL Joins,Combine related records using explicit joining conditions.,Section 2,synthetic
+S-D-U043-DB-3,D-U043-DB,DB-T03,3,Normalization,Reduce update anomalies by selecting suitable relational dependencies.,Section 3,synthetic
+S-D-U043-DB-4,D-U043-DB,DB-T04,4,Transactions,Preserve database consistency with atomic and isolated changes.,Section 4,synthetic
+S-D-U043-DB-5,D-U043-DB,DB-T05,5,Query Optimization,Reduce database query cost with indexes and appropriate execution plans.,Section 5,synthetic
+S-D-U043-DB-6,D-U043-DB,DB-T06,6,Data Warehousing,Organize analytical facts and dimensions for reporting.,Section 6,synthetic
+S-D-U043-RS-1,D-U043-RS,RS-T01,1,Content-Based Filtering,Recommend resources whose content attributes match a learner profile.,Section 1,synthetic
+S-D-U043-RS-2,D-U043-RS,RS-T02,2,TF-IDF and Cosine Similarity,Represent text by term-weighted vectors and rank items using vector similarity.,Section 2,synthetic
+S-D-U043-RS-3,D-U043-RS,RS-T03,3,Collaborative Filtering,Learn user-item preferences from shared interaction patterns.,Section 3,synthetic
+S-D-U043-RS-4,D-U043-RS,RS-T04,4,Hybrid Recommendation,"Combine content, interactions, constraints and popularity signals.",Section 4,synthetic
+S-D-U043-RS-5,D-U043-RS,RS-T05,5,Recommendation Evaluation,"Evaluate ranking quality with Precision at K, Recall at K and NDCG at K.",Section 5,synthetic
+S-D-U043-RS-6,D-U043-RS,RS-T06,6,Cold Start,Provide relevant recommendations when a new user or item has little interaction history.,Section 6,synthetic
+S-D-U044-ML-1,D-U044-ML,ML-T01,1,Train-Test Split,Hold out unseen examples to estimate model performance.,Section 1,synthetic
+S-D-U044-ML-2,D-U044-ML,ML-T02,2,Logistic Regression,Estimate class probabilities using a linear model and logistic link.,Section 2,synthetic
+S-D-U044-ML-3,D-U044-ML,ML-T03,3,Random Forest,Aggregate decision trees trained on bootstrapped data with randomized features.,Section 3,synthetic
+S-D-U044-ML-4,D-U044-ML,ML-T04,4,Gradient Boosting,Build an ensemble sequentially to correct prior prediction errors.,Section 4,synthetic
+S-D-U044-ML-5,D-U044-ML,ML-T05,5,Feature Engineering,Transform raw columns into useful predictors without target leakage.,Section 5,synthetic
+S-D-U044-ML-6,D-U044-ML,ML-T06,6,Model Metrics,Choose appropriate metrics such as F1 and ROC-AUC for classification.,Section 6,synthetic
+S-D-U044-AI-1,D-U044-AI,AI-T01,1,Retrieval-Augmented Generation,Retrieve relevant documents and condition model responses on source evidence.,Section 1,synthetic
+S-D-U044-AI-2,D-U044-AI,AI-T02,2,Prompt Design,"Write clear instructions, delimit source text, and constrain output formats.",Section 2,synthetic
+S-D-U044-AI-3,D-U044-AI,AI-T03,3,Embeddings,Map text into numerical vectors so similarity can be compared.,Section 3,synthetic
+S-D-U044-AI-4,D-U044-AI,AI-T04,4,Agent Tools,Route bounded tasks through explicit tools with permissions and validation.,Section 4,synthetic
+S-D-U044-AI-5,D-U044-AI,AI-T05,5,Model Evaluation,"Use representative test cases to assess accuracy, groundedness and failures.",Section 5,synthetic
+S-D-U044-AI-6,D-U044-AI,AI-T06,6,AI Safety,"Manage unsafe input, sensitive information and untrusted retrieved content.",Section 6,synthetic
+S-D-U044-DM-1,D-U044-DM,DM-T01,1,Exploratory Data Analysis,"Explore and visualize data distributions, missing values, and patterns.",Section 1,synthetic
+S-D-U044-DM-2,D-U044-DM,DM-T02,2,K-Means Clustering,Partition numerical observations into K groups by minimizing within-cluster squared distances.,Section 2,synthetic
+S-D-U044-DM-3,D-U044-DM,DM-T03,3,DBSCAN,Identify dense clusters and noise using neighborhood density without fixing the number of clusters.,Section 3,synthetic
+S-D-U044-DM-4,D-U044-DM,DM-T04,4,Apriori Association Rules,"Discover frequent itemsets with minimum support, then form rules measured by confidence and lift.",Section 4,synthetic
+S-D-U044-DM-5,D-U044-DM,DM-T05,5,Principal Component Analysis,Project centered numerical data onto orthogonal directions capturing high variance.,Section 5,synthetic
+S-D-U044-DM-6,D-U044-DM,DM-T06,6,Anomaly Detection,Identify unusual observations using methods such as Isolation Forest.,Section 6,synthetic
+S-D-U045-DB-1,D-U045-DB,DB-T01,1,Relational Modeling,"Organize entities, attributes and keys into relational tables.",Section 1,synthetic
+S-D-U045-DB-2,D-U045-DB,DB-T02,2,SQL Joins,Combine related records using explicit joining conditions.,Section 2,synthetic
+S-D-U045-DB-3,D-U045-DB,DB-T03,3,Normalization,Reduce update anomalies by selecting suitable relational dependencies.,Section 3,synthetic
+S-D-U045-DB-4,D-U045-DB,DB-T04,4,Transactions,Preserve database consistency with atomic and isolated changes.,Section 4,synthetic
+S-D-U045-DB-5,D-U045-DB,DB-T05,5,Query Optimization,Reduce database query cost with indexes and appropriate execution plans.,Section 5,synthetic
+S-D-U045-DB-6,D-U045-DB,DB-T06,6,Data Warehousing,Organize analytical facts and dimensions for reporting.,Section 6,synthetic
+S-D-U045-RS-1,D-U045-RS,RS-T01,1,Content-Based Filtering,Recommend resources whose content attributes match a learner profile.,Section 1,synthetic
+S-D-U045-RS-2,D-U045-RS,RS-T02,2,TF-IDF and Cosine Similarity,Represent text by term-weighted vectors and rank items using vector similarity.,Section 2,synthetic
+S-D-U045-RS-3,D-U045-RS,RS-T03,3,Collaborative Filtering,Learn user-item preferences from shared interaction patterns.,Section 3,synthetic
+S-D-U045-RS-4,D-U045-RS,RS-T04,4,Hybrid Recommendation,"Combine content, interactions, constraints and popularity signals.",Section 4,synthetic
+S-D-U045-RS-5,D-U045-RS,RS-T05,5,Recommendation Evaluation,"Evaluate ranking quality with Precision at K, Recall at K and NDCG at K.",Section 5,synthetic
+S-D-U045-RS-6,D-U045-RS,RS-T06,6,Cold Start,Provide relevant recommendations when a new user or item has little interaction history.,Section 6,synthetic
+S-D-U045-AI-1,D-U045-AI,AI-T01,1,Retrieval-Augmented Generation,Retrieve relevant documents and condition model responses on source evidence.,Section 1,synthetic
+S-D-U045-AI-2,D-U045-AI,AI-T02,2,Prompt Design,"Write clear instructions, delimit source text, and constrain output formats.",Section 2,synthetic
+S-D-U045-AI-3,D-U045-AI,AI-T03,3,Embeddings,Map text into numerical vectors so similarity can be compared.,Section 3,synthetic
+S-D-U045-AI-4,D-U045-AI,AI-T04,4,Agent Tools,Route bounded tasks through explicit tools with permissions and validation.,Section 4,synthetic
+S-D-U045-AI-5,D-U045-AI,AI-T05,5,Model Evaluation,"Use representative test cases to assess accuracy, groundedness and failures.",Section 5,synthetic
+S-D-U045-AI-6,D-U045-AI,AI-T06,6,AI Safety,"Manage unsafe input, sensitive information and untrusted retrieved content.",Section 6,synthetic
+S-D-U046-AI-1,D-U046-AI,AI-T01,1,Retrieval-Augmented Generation,Retrieve relevant documents and condition model responses on source evidence.,Section 1,synthetic
+S-D-U046-AI-2,D-U046-AI,AI-T02,2,Prompt Design,"Write clear instructions, delimit source text, and constrain output formats.",Section 2,synthetic
+S-D-U046-AI-3,D-U046-AI,AI-T03,3,Embeddings,Map text into numerical vectors so similarity can be compared.,Section 3,synthetic
+S-D-U046-AI-4,D-U046-AI,AI-T04,4,Agent Tools,Route bounded tasks through explicit tools with permissions and validation.,Section 4,synthetic
+S-D-U046-AI-5,D-U046-AI,AI-T05,5,Model Evaluation,"Use representative test cases to assess accuracy, groundedness and failures.",Section 5,synthetic
+S-D-U046-AI-6,D-U046-AI,AI-T06,6,AI Safety,"Manage unsafe input, sensitive information and untrusted retrieved content.",Section 6,synthetic
+S-D-U046-ML-1,D-U046-ML,ML-T01,1,Train-Test Split,Hold out unseen examples to estimate model performance.,Section 1,synthetic
+S-D-U046-ML-2,D-U046-ML,ML-T02,2,Logistic Regression,Estimate class probabilities using a linear model and logistic link.,Section 2,synthetic
+S-D-U046-ML-3,D-U046-ML,ML-T03,3,Random Forest,Aggregate decision trees trained on bootstrapped data with randomized features.,Section 3,synthetic
+S-D-U046-ML-4,D-U046-ML,ML-T04,4,Gradient Boosting,Build an ensemble sequentially to correct prior prediction errors.,Section 4,synthetic
+S-D-U046-ML-5,D-U046-ML,ML-T05,5,Feature Engineering,Transform raw columns into useful predictors without target leakage.,Section 5,synthetic
+S-D-U046-ML-6,D-U046-ML,ML-T06,6,Model Metrics,Choose appropriate metrics such as F1 and ROC-AUC for classification.,Section 6,synthetic
+S-D-U047-RS-1,D-U047-RS,RS-T01,1,Content-Based Filtering,Recommend resources whose content attributes match a learner profile.,Section 1,synthetic
+S-D-U047-RS-2,D-U047-RS,RS-T02,2,TF-IDF and Cosine Similarity,Represent text by term-weighted vectors and rank items using vector similarity.,Section 2,synthetic
+S-D-U047-RS-3,D-U047-RS,RS-T03,3,Collaborative Filtering,Learn user-item preferences from shared interaction patterns.,Section 3,synthetic
+S-D-U047-RS-4,D-U047-RS,RS-T04,4,Hybrid Recommendation,"Combine content, interactions, constraints and popularity signals.",Section 4,synthetic
+S-D-U047-RS-5,D-U047-RS,RS-T05,5,Recommendation Evaluation,"Evaluate ranking quality with Precision at K, Recall at K and NDCG at K.",Section 5,synthetic
+S-D-U047-RS-6,D-U047-RS,RS-T06,6,Cold Start,Provide relevant recommendations when a new user or item has little interaction history.,Section 6,synthetic
+S-D-U047-ML-1,D-U047-ML,ML-T01,1,Train-Test Split,Hold out unseen examples to estimate model performance.,Section 1,synthetic
+S-D-U047-ML-2,D-U047-ML,ML-T02,2,Logistic Regression,Estimate class probabilities using a linear model and logistic link.,Section 2,synthetic
+S-D-U047-ML-3,D-U047-ML,ML-T03,3,Random Forest,Aggregate decision trees trained on bootstrapped data with randomized features.,Section 3,synthetic
+S-D-U047-ML-4,D-U047-ML,ML-T04,4,Gradient Boosting,Build an ensemble sequentially to correct prior prediction errors.,Section 4,synthetic
+S-D-U047-ML-5,D-U047-ML,ML-T05,5,Feature Engineering,Transform raw columns into useful predictors without target leakage.,Section 5,synthetic
+S-D-U047-ML-6,D-U047-ML,ML-T06,6,Model Metrics,Choose appropriate metrics such as F1 and ROC-AUC for classification.,Section 6,synthetic
+S-D-U048-ML-1,D-U048-ML,ML-T01,1,Train-Test Split,Hold out unseen examples to estimate model performance.,Section 1,synthetic
+S-D-U048-ML-2,D-U048-ML,ML-T02,2,Logistic Regression,Estimate class probabilities using a linear model and logistic link.,Section 2,synthetic
+S-D-U048-ML-3,D-U048-ML,ML-T03,3,Random Forest,Aggregate decision trees trained on bootstrapped data with randomized features.,Section 3,synthetic
+S-D-U048-ML-4,D-U048-ML,ML-T04,4,Gradient Boosting,Build an ensemble sequentially to correct prior prediction errors.,Section 4,synthetic
+S-D-U048-ML-5,D-U048-ML,ML-T05,5,Feature Engineering,Transform raw columns into useful predictors without target leakage.,Section 5,synthetic
+S-D-U048-ML-6,D-U048-ML,ML-T06,6,Model Metrics,Choose appropriate metrics such as F1 and ROC-AUC for classification.,Section 6,synthetic
+S-D-U048-AI-1,D-U048-AI,AI-T01,1,Retrieval-Augmented Generation,Retrieve relevant documents and condition model responses on source evidence.,Section 1,synthetic
+S-D-U048-AI-2,D-U048-AI,AI-T02,2,Prompt Design,"Write clear instructions, delimit source text, and constrain output formats.",Section 2,synthetic
+S-D-U048-AI-3,D-U048-AI,AI-T03,3,Embeddings,Map text into numerical vectors so similarity can be compared.,Section 3,synthetic
+S-D-U048-AI-4,D-U048-AI,AI-T04,4,Agent Tools,Route bounded tasks through explicit tools with permissions and validation.,Section 4,synthetic
+S-D-U048-AI-5,D-U048-AI,AI-T05,5,Model Evaluation,"Use representative test cases to assess accuracy, groundedness and failures.",Section 5,synthetic
+S-D-U048-AI-6,D-U048-AI,AI-T06,6,AI Safety,"Manage unsafe input, sensitive information and untrusted retrieved content.",Section 6,synthetic

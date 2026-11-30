@@ -1,0 +1,6 @@
+subject_id,subject_name,code,provenance
+DM,Data Mining,DM,synthetic
+RS,Recommender Systems,RS,synthetic
+ML,Machine Learning,ML,synthetic
+AI,Applied AI,AI,synthetic
+DB,Database Systems,DB,synthetic

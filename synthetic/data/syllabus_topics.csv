@@ -1,0 +1,31 @@
+topic_id,subject_id,topic_name,sort_order,syllabus_week,topic_description,provenance
+DM-T01,DM,Exploratory Data Analysis,1,2,"Explore and visualize data distributions, missing values, and patterns.",synthetic
+DM-T02,DM,K-Means Clustering,2,3,Partition numerical observations into K groups by minimizing within-cluster squared distances.,synthetic
+DM-T03,DM,DBSCAN,3,4,Identify dense clusters and noise using neighborhood density without fixing the number of clusters.,synthetic
+DM-T04,DM,Apriori Association Rules,4,5,"Discover frequent itemsets with minimum support, then form rules measured by confidence and lift.",synthetic
+DM-T05,DM,Principal Component Analysis,5,6,Project centered numerical data onto orthogonal directions capturing high variance.,synthetic
+DM-T06,DM,Anomaly Detection,6,7,Identify unusual observations using methods such as Isolation Forest.,synthetic
+RS-T01,RS,Content-Based Filtering,1,2,Recommend resources whose content attributes match a learner profile.,synthetic
+RS-T02,RS,TF-IDF and Cosine Similarity,2,3,Represent text by term-weighted vectors and rank items using vector similarity.,synthetic
+RS-T03,RS,Collaborative Filtering,3,4,Learn user-item preferences from shared interaction patterns.,synthetic
+RS-T04,RS,Hybrid Recommendation,4,5,"Combine content, interactions, constraints and popularity signals.",synthetic
+RS-T05,RS,Recommendation Evaluation,5,6,"Evaluate ranking quality with Precision at K, Recall at K and NDCG at K.",synthetic
+RS-T06,RS,Cold Start,6,7,Provide relevant recommendations when a new user or item has little interaction history.,synthetic
+ML-T01,ML,Train-Test Split,1,2,Hold out unseen examples to estimate model performance.,synthetic
+ML-T02,ML,Logistic Regression,2,3,Estimate class probabilities using a linear model and logistic link.,synthetic
+ML-T03,ML,Random Forest,3,4,Aggregate decision trees trained on bootstrapped data with randomized features.,synthetic
+ML-T04,ML,Gradient Boosting,4,5,Build an ensemble sequentially to correct prior prediction errors.,synthetic
+ML-T05,ML,Feature Engineering,5,6,Transform raw columns into useful predictors without target leakage.,synthetic
+ML-T06,ML,Model Metrics,6,7,Choose appropriate metrics such as F1 and ROC-AUC for classification.,synthetic
+AI-T01,AI,Retrieval-Augmented Generation,1,2,Retrieve relevant documents and condition model responses on source evidence.,synthetic
+AI-T02,AI,Prompt Design,2,3,"Write clear instructions, delimit source text, and constrain output formats.",synthetic
+AI-T03,AI,Embeddings,3,4,Map text into numerical vectors so similarity can be compared.,synthetic
+AI-T04,AI,Agent Tools,4,5,Route bounded tasks through explicit tools with permissions and validation.,synthetic
+AI-T05,AI,Model Evaluation,5,6,"Use representative test cases to assess accuracy, groundedness and failures.",synthetic
+AI-T06,AI,AI Safety,6,7,"Manage unsafe input, sensitive information and untrusted retrieved content.",synthetic
+DB-T01,DB,Relational Modeling,1,2,"Organize entities, attributes and keys into relational tables.",synthetic
+DB-T02,DB,SQL Joins,2,3,Combine related records using explicit joining conditions.,synthetic
+DB-T03,DB,Normalization,3,4,Reduce update anomalies by selecting suitable relational dependencies.,synthetic
+DB-T04,DB,Transactions,4,5,Preserve database consistency with atomic and isolated changes.,synthetic
+DB-T05,DB,Query Optimization,5,6,Reduce database query cost with indexes and appropriate execution plans.,synthetic
+DB-T06,DB,Data Warehousing,6,7,Organize analytical facts and dimensions for reporting.,synthetic

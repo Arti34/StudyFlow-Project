@@ -1,0 +1,61 @@
+resource_id,subject_id,topic_id,title,resource_type,difficulty,description,local_path,provenance
+R-DM-T01-EX,DM,DM-T01,Exploratory Data Analysis - Explainer,explainer,beginner,"Explore and visualize data distributions, missing values, and patterns.",resources/R-DM-T01-EX.md,synthetic
+R-DM-T01-PR,DM,DM-T01,Exploratory Data Analysis - Practice Guide,practice_guide,beginner,"Explore and visualize data distributions, missing values, and patterns.",resources/R-DM-T01-PR.md,synthetic
+R-DM-T02-EX,DM,DM-T02,K-Means Clustering - Explainer,explainer,beginner,Partition numerical observations into K groups by minimizing within-cluster squared distances.,resources/R-DM-T02-EX.md,synthetic
+R-DM-T02-PR,DM,DM-T02,K-Means Clustering - Practice Guide,practice_guide,intermediate,Partition numerical observations into K groups by minimizing within-cluster squared distances.,resources/R-DM-T02-PR.md,synthetic
+R-DM-T03-EX,DM,DM-T03,DBSCAN - Explainer,explainer,beginner,Identify dense clusters and noise using neighborhood density without fixing the number of clusters.,resources/R-DM-T03-EX.md,synthetic
+R-DM-T03-PR,DM,DM-T03,DBSCAN - Practice Guide,practice_guide,intermediate,Identify dense clusters and noise using neighborhood density without fixing the number of clusters.,resources/R-DM-T03-PR.md,synthetic
+R-DM-T04-EX,DM,DM-T04,Apriori Association Rules - Explainer,explainer,intermediate,"Discover frequent itemsets with minimum support, then form rules measured by confidence and lift.",resources/R-DM-T04-EX.md,synthetic
+R-DM-T04-PR,DM,DM-T04,Apriori Association Rules - Practice Guide,practice_guide,intermediate,"Discover frequent itemsets with minimum support, then form rules measured by confidence and lift.",resources/R-DM-T04-PR.md,synthetic
+R-DM-T05-EX,DM,DM-T05,Principal Component Analysis - Explainer,explainer,beginner,Project centered numerical data onto orthogonal directions capturing high variance.,resources/R-DM-T05-EX.md,synthetic
+R-DM-T05-PR,DM,DM-T05,Principal Component Analysis - Practice Guide,practice_guide,intermediate,Project centered numerical data onto orthogonal directions capturing high variance.,resources/R-DM-T05-PR.md,synthetic
+R-DM-T06-EX,DM,DM-T06,Anomaly Detection - Explainer,explainer,intermediate,Identify unusual observations using methods such as Isolation Forest.,resources/R-DM-T06-EX.md,synthetic
+R-DM-T06-PR,DM,DM-T06,Anomaly Detection - Practice Guide,practice_guide,intermediate,Identify unusual observations using methods such as Isolation Forest.,resources/R-DM-T06-PR.md,synthetic
+R-RS-T01-EX,RS,RS-T01,Content-Based Filtering - Explainer,explainer,intermediate,Recommend resources whose content attributes match a learner profile.,resources/R-RS-T01-EX.md,synthetic
+R-RS-T01-PR,RS,RS-T01,Content-Based Filtering - Practice Guide,practice_guide,intermediate,Recommend resources whose content attributes match a learner profile.,resources/R-RS-T01-PR.md,synthetic
+R-RS-T02-EX,RS,RS-T02,TF-IDF and Cosine Similarity - Explainer,explainer,beginner,Represent text by term-weighted vectors and rank items using vector similarity.,resources/R-RS-T02-EX.md,synthetic
+R-RS-T02-PR,RS,RS-T02,TF-IDF and Cosine Similarity - Practice Guide,practice_guide,beginner,Represent text by term-weighted vectors and rank items using vector similarity.,resources/R-RS-T02-PR.md,synthetic
+R-RS-T03-EX,RS,RS-T03,Collaborative Filtering - Explainer,explainer,intermediate,Learn user-item preferences from shared interaction patterns.,resources/R-RS-T03-EX.md,synthetic
+R-RS-T03-PR,RS,RS-T03,Collaborative Filtering - Practice Guide,practice_guide,beginner,Learn user-item preferences from shared interaction patterns.,resources/R-RS-T03-PR.md,synthetic
+R-RS-T04-EX,RS,RS-T04,Hybrid Recommendation - Explainer,explainer,intermediate,"Combine content, interactions, constraints and popularity signals.",resources/R-RS-T04-EX.md,synthetic
+R-RS-T04-PR,RS,RS-T04,Hybrid Recommendation - Practice Guide,practice_guide,intermediate,"Combine content, interactions, constraints and popularity signals.",resources/R-RS-T04-PR.md,synthetic
+R-RS-T05-EX,RS,RS-T05,Recommendation Evaluation - Explainer,explainer,beginner,"Evaluate ranking quality with Precision at K, Recall at K and NDCG at K.",resources/R-RS-T05-EX.md,synthetic
+R-RS-T05-PR,RS,RS-T05,Recommendation Evaluation - Practice Guide,practice_guide,intermediate,"Evaluate ranking quality with Precision at K, Recall at K and NDCG at K.",resources/R-RS-T05-PR.md,synthetic
+R-RS-T06-EX,RS,RS-T06,Cold Start - Explainer,explainer,beginner,Provide relevant recommendations when a new user or item has little interaction history.,resources/R-RS-T06-EX.md,synthetic
+R-RS-T06-PR,RS,RS-T06,Cold Start - Practice Guide,practice_guide,beginner,Provide relevant recommendations when a new user or item has little interaction history.,resources/R-RS-T06-PR.md,synthetic
+R-ML-T01-EX,ML,ML-T01,Train-Test Split - Explainer,explainer,intermediate,Hold out unseen examples to estimate model performance.,resources/R-ML-T01-EX.md,synthetic
+R-ML-T01-PR,ML,ML-T01,Train-Test Split - Practice Guide,practice_guide,beginner,Hold out unseen examples to estimate model performance.,resources/R-ML-T01-PR.md,synthetic
+R-ML-T02-EX,ML,ML-T02,Logistic Regression - Explainer,explainer,intermediate,Estimate class probabilities using a linear model and logistic link.,resources/R-ML-T02-EX.md,synthetic
+R-ML-T02-PR,ML,ML-T02,Logistic Regression - Practice Guide,practice_guide,beginner,Estimate class probabilities using a linear model and logistic link.,resources/R-ML-T02-PR.md,synthetic
+R-ML-T03-EX,ML,ML-T03,Random Forest - Explainer,explainer,beginner,Aggregate decision trees trained on bootstrapped data with randomized features.,resources/R-ML-T03-EX.md,synthetic
+R-ML-T03-PR,ML,ML-T03,Random Forest - Practice Guide,practice_guide,intermediate,Aggregate decision trees trained on bootstrapped data with randomized features.,resources/R-ML-T03-PR.md,synthetic
+R-ML-T04-EX,ML,ML-T04,Gradient Boosting - Explainer,explainer,beginner,Build an ensemble sequentially to correct prior prediction errors.,resources/R-ML-T04-EX.md,synthetic
+R-ML-T04-PR,ML,ML-T04,Gradient Boosting - Practice Guide,practice_guide,intermediate,Build an ensemble sequentially to correct prior prediction errors.,resources/R-ML-T04-PR.md,synthetic
+R-ML-T05-EX,ML,ML-T05,Feature Engineering - Explainer,explainer,intermediate,Transform raw columns into useful predictors without target leakage.,resources/R-ML-T05-EX.md,synthetic
+R-ML-T05-PR,ML,ML-T05,Feature Engineering - Practice Guide,practice_guide,beginner,Transform raw columns into useful predictors without target leakage.,resources/R-ML-T05-PR.md,synthetic
+R-ML-T06-EX,ML,ML-T06,Model Metrics - Explainer,explainer,beginner,Choose appropriate metrics such as F1 and ROC-AUC for classification.,resources/R-ML-T06-EX.md,synthetic
+R-ML-T06-PR,ML,ML-T06,Model Metrics - Practice Guide,practice_guide,beginner,Choose appropriate metrics such as F1 and ROC-AUC for classification.,resources/R-ML-T06-PR.md,synthetic
+R-AI-T01-EX,AI,AI-T01,Retrieval-Augmented Generation - Explainer,explainer,intermediate,Retrieve relevant documents and condition model responses on source evidence.,resources/R-AI-T01-EX.md,synthetic
+R-AI-T01-PR,AI,AI-T01,Retrieval-Augmented Generation - Practice Guide,practice_guide,beginner,Retrieve relevant documents and condition model responses on source evidence.,resources/R-AI-T01-PR.md,synthetic
+R-AI-T02-EX,AI,AI-T02,Prompt Design - Explainer,explainer,beginner,"Write clear instructions, delimit source text, and constrain output formats.",resources/R-AI-T02-EX.md,synthetic
+R-AI-T02-PR,AI,AI-T02,Prompt Design - Practice Guide,practice_guide,beginner,"Write clear instructions, delimit source text, and constrain output formats.",resources/R-AI-T02-PR.md,synthetic
+R-AI-T03-EX,AI,AI-T03,Embeddings - Explainer,explainer,intermediate,Map text into numerical vectors so similarity can be compared.,resources/R-AI-T03-EX.md,synthetic
+R-AI-T03-PR,AI,AI-T03,Embeddings - Practice Guide,practice_guide,intermediate,Map text into numerical vectors so similarity can be compared.,resources/R-AI-T03-PR.md,synthetic
+R-AI-T04-EX,AI,AI-T04,Agent Tools - Explainer,explainer,beginner,Route bounded tasks through explicit tools with permissions and validation.,resources/R-AI-T04-EX.md,synthetic
+R-AI-T04-PR,AI,AI-T04,Agent Tools - Practice Guide,practice_guide,intermediate,Route bounded tasks through explicit tools with permissions and validation.,resources/R-AI-T04-PR.md,synthetic
+R-AI-T05-EX,AI,AI-T05,Model Evaluation - Explainer,explainer,intermediate,"Use representative test cases to assess accuracy, groundedness and failures.",resources/R-AI-T05-EX.md,synthetic
+R-AI-T05-PR,AI,AI-T05,Model Evaluation - Practice Guide,practice_guide,beginner,"Use representative test cases to assess accuracy, groundedness and failures.",resources/R-AI-T05-PR.md,synthetic
+R-AI-T06-EX,AI,AI-T06,AI Safety - Explainer,explainer,intermediate,"Manage unsafe input, sensitive information and untrusted retrieved content.",resources/R-AI-T06-EX.md,synthetic
+R-AI-T06-PR,AI,AI-T06,AI Safety - Practice Guide,practice_guide,intermediate,"Manage unsafe input, sensitive information and untrusted retrieved content.",resources/R-AI-T06-PR.md,synthetic
+R-DB-T01-EX,DB,DB-T01,Relational Modeling - Explainer,explainer,intermediate,"Organize entities, attributes and keys into relational tables.",resources/R-DB-T01-EX.md,synthetic
+R-DB-T01-PR,DB,DB-T01,Relational Modeling - Practice Guide,practice_guide,beginner,"Organize entities, attributes and keys into relational tables.",resources/R-DB-T01-PR.md,synthetic
+R-DB-T02-EX,DB,DB-T02,SQL Joins - Explainer,explainer,beginner,Combine related records using explicit joining conditions.,resources/R-DB-T02-EX.md,synthetic
+R-DB-T02-PR,DB,DB-T02,SQL Joins - Practice Guide,practice_guide,intermediate,Combine related records using explicit joining conditions.,resources/R-DB-T02-PR.md,synthetic
+R-DB-T03-EX,DB,DB-T03,Normalization - Explainer,explainer,beginner,Reduce update anomalies by selecting suitable relational dependencies.,resources/R-DB-T03-EX.md,synthetic
+R-DB-T03-PR,DB,DB-T03,Normalization - Practice Guide,practice_guide,intermediate,Reduce update anomalies by selecting suitable relational dependencies.,resources/R-DB-T03-PR.md,synthetic
+R-DB-T04-EX,DB,DB-T04,Transactions - Explainer,explainer,beginner,Preserve database consistency with atomic and isolated changes.,resources/R-DB-T04-EX.md,synthetic
+R-DB-T04-PR,DB,DB-T04,Transactions - Practice Guide,practice_guide,intermediate,Preserve database consistency with atomic and isolated changes.,resources/R-DB-T04-PR.md,synthetic
+R-DB-T05-EX,DB,DB-T05,Query Optimization - Explainer,explainer,beginner,Reduce database query cost with indexes and appropriate execution plans.,resources/R-DB-T05-EX.md,synthetic
+R-DB-T05-PR,DB,DB-T05,Query Optimization - Practice Guide,practice_guide,beginner,Reduce database query cost with indexes and appropriate execution plans.,resources/R-DB-T05-PR.md,synthetic
+R-DB-T06-EX,DB,DB-T06,Data Warehousing - Explainer,explainer,beginner,Organize analytical facts and dimensions for reporting.,resources/R-DB-T06-EX.md,synthetic
+R-DB-T06-PR,DB,DB-T06,Data Warehousing - Practice Guide,practice_guide,beginner,Organize analytical facts and dimensions for reporting.,resources/R-DB-T06-PR.md,synthetic
