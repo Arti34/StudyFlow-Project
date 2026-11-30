@@ -1,0 +1,18 @@
+STUDYFLOW AI - WINDOWS STARTUP FIX
+================================
+This is a launcher fix ONLY. No databases, user files or application pages are changed.
+
+1. Close any existing StudyFlow Backend and Frontend terminal windows.
+2. Open the folder where you extracted StudyFlow AI.
+   It must contain backend, frontend, requirements.txt and run_windows.bat.
+3. Back up that folder if it contains personal data.
+4. Copy run_windows.bat and START_STUDYFLOW_DEBUG.cmd into that folder.
+   Choose Replace for run_windows.bat only.
+5. Double-click START_STUDYFLOW_DEBUG.cmd.
+6. Keep the two server windows open, then open http://127.0.0.1:5173.
+
+If startup fails, the command window should stay open. Copy its error message.
+A log file, studyflow_startup.log, is also created inside your project folder.
+
+No paid accounts are needed, but the first run may need internet to install free packages.
+This update does NOT touch your data/studyflow.sqlite3 or data/private folder.
