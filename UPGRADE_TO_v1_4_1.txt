@@ -1,0 +1,56 @@
+StudyFlow AI v1.4.1 - Smart Quiz Count & Navigation Fix
+=====================================================
+
+CAUSE OF THE BUG
+----------------
+v1.4.0 created at most one quiz template per topic and silently returned
+fewer questions than requested. The frontend showed Submit immediately because
+there was no multi-question paging workflow.
+
+FIX
+---
+1. The demo Data Mining and Recommender Systems accounts now receive an extra
+   36 original, explicitly SYNTHETIC curated questions, with three additional
+   questions per demo topic. This is applied safely on startup, once only.
+2. Selecting 3, 5, 10, 15, or 20 questions across all demo topics now
+   returns exactly the requested count (for single-choice MCQ).
+3. A selected demo topic supports at least 3 MCQs; selecting 20 questions
+   while restricting to a single demo topic correctly reports insufficient
+   distinct source-supported questions instead of starting an incomplete quiz.
+4. Private student accounts do not receive fabricated questions. If there are
+   fewer questions than requested, the start API explains the count and how
+   to supply more learning material or choose more topics. No partial attempt
+   is created in this case.
+5. Smart Quiz shows Question 1 of N with Previous and Next Question buttons.
+   The Submit Quiz / Submit Mock Exam button is available only on the final
+   question. Quiz answers and history remain saved and secured as before.
+
+SAFE INSTALLATION OVER v1.4.0
+------------------------------
+1. Stop frontend and backend, and back up the entire existing
+   StudyFlow_AI_Zero_Cost folder before upgrading.
+2. Extract this ZIP and merge the contents of StudyFlow_AI_Zero_Cost into
+   your current StudyFlow_AI_Zero_Cost directory. Replace application code.
+3. KEEP your existing data/ folder, Python .venv/, frontend/node_modules/
+   and customized .env files. The ZIP deliberately omits the private data/.
+4. Restart START_STUDYFLOW_DEBUG.cmd, then Ctrl+Shift+R in the browser.
+5. If your current quiz has only one question and is IN PROGRESS, that old
+   attempt remains unchanged. Leave it and start a NEW quiz to try v1.4.1.
+6. Test Smart Quiz > Data Mining > all topics > MCQ > 3 questions: Next/Previous
+   and Submit only on question 3. Repeat with 20 and Submit only on question 20.
+7. Try selecting just one demo topic and 20 questions: a clear availability
+   message should appear; it must not create a one-question quiz.
+
+VERIFICATION
+------------
+- 49 Python backend/research tests passed in isolated temporary test databases.
+- The JSX parsed and transpiled successfully.
+- Offline React-compatible render checks passed for 3- and 20-question paging.
+- Full Windows Chrome / Vite production build could not be run here.
+
+SCOPE
+-----
+This changes quiz count, demo question-bank capacity and navigation only.
+It does not alter historical quiz attempts, ML algorithms, student profiles,
+assignment workflows or recommendations. Valid graded quiz answers continue
+to affect learning profiles and recommendations.

@@ -28,3 +28,9 @@
 
 /* Screen 1 interaction repair: make linked workflows visible after async navigation. */
 .workflow-highlight{outline:3px solid #7659dd;outline-offset:4px;box-shadow:0 0 0 8px #7659dd13,0 8px 24px #7659dd1f;transition:box-shadow .18s,outline-color .18s}
+
+/* Smart Quiz: one question at a time, true selected-count progress. */
+.quiz-progress-track{height:9px;background:#e5e5f0;border-radius:99px;overflow:hidden;margin:17px 0 10px;}
+.quiz-progress-fill{height:100%;background:#6544dc;border-radius:99px;transition:width .18s ease;}
+.quiz-step-navigation{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin:18px 0;}
+.quiz-step-navigation strong{font-size:13px;color:#172842;}

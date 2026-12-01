@@ -1,0 +1,110 @@
+{
+  "source": "SIMULATED DEMO",
+  "notes": "Synthetic outcomes and interactions. Do NOT claim real accuracy.",
+  "data_mining": {
+    "n_student_enrolments": 240,
+    "feature_columns": [
+      "total_clicks",
+      "active_days",
+      "activity_events",
+      "early_assessment_score",
+      "activity_diversity",
+      "weekly_click_std",
+      "weekly_click_trend",
+      "clicks_per_active_day"
+    ],
+    "kmeans_silhouette": 0.1667,
+    "kmeans_davies_bouldin": 1.7368,
+    "pca_first_two_explained_variance_ratio": [
+      0.3517,
+      0.1951
+    ],
+    "dbscan_noise_count": 51,
+    "isolation_forest_anomalies": 12,
+    "apriori_rule_count": 264,
+    "risk_random_forest": {
+      "precision": 0.3,
+      "recall": 0.15,
+      "f1": 0.2,
+      "support": 20.0,
+      "roc_auc": 0.607,
+      "confusion_matrix": [
+        [
+          33,
+          7
+        ],
+        [
+          17,
+          3
+        ]
+      ],
+      "test_rows": 60,
+      "split_type": "stratified-enrolment"
+    },
+    "chosen_validation_model": "Logistic Regression",
+    "chosen_model_test_f1": 0.258
+  },
+  "recommendation": {
+    "evaluation_type": "per-user leave-one-out; latest activity when last_day exists",
+    "relevance": "held-out positive student-resource interaction, not learning gain",
+    "k": 5,
+    "methods": [
+      {
+        "algorithm": "popularity",
+        "users_evaluated": 25,
+        "Precision@5": 0.088,
+        "HitRate@5": 0.44,
+        "Recall@5": 0.44,
+        "NDCG@5": 0.269
+      },
+      {
+        "algorithm": "content",
+        "users_evaluated": 25,
+        "Precision@5": 0.056,
+        "HitRate@5": 0.28,
+        "Recall@5": 0.28,
+        "NDCG@5": 0.177
+      },
+      {
+        "algorithm": "collaborative",
+        "users_evaluated": 25,
+        "Precision@5": 0.064,
+        "HitRate@5": 0.32,
+        "Recall@5": 0.32,
+        "NDCG@5": 0.216
+      },
+      {
+        "algorithm": "hybrid",
+        "users_evaluated": 25,
+        "Precision@5": 0.08,
+        "HitRate@5": 0.4,
+        "Recall@5": 0.4,
+        "NDCG@5": 0.229
+      },
+      {
+        "algorithm": "hybrid_no_content",
+        "users_evaluated": 25,
+        "Precision@5": 0.08,
+        "HitRate@5": 0.4,
+        "Recall@5": 0.4,
+        "NDCG@5": 0.251
+      },
+      {
+        "algorithm": "hybrid_no_collaborative",
+        "users_evaluated": 25,
+        "Precision@5": 0.072,
+        "HitRate@5": 0.36,
+        "Recall@5": 0.36,
+        "NDCG@5": 0.216
+      }
+    ]
+  },
+  "limitations": [
+    "Models trained on this experiment dataset are not used to assign probabilities to live StudyFlow users.",
+    "Synthetic outcomes reflect the generator assumptions; all scores are demonstration-only."
+  ],
+  "coursera_content_only": {
+    "courses_after_deduplication": 3416,
+    "warning": "Coursera metadata is NOT joined with OULAD students and has no collaborative labels."
+  }
+}

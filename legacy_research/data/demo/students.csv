@@ -1,0 +1,241 @@
+student_id,course_id,total_clicks,active_days,activity_events,early_assessment_score,final_result
+S0001,Data Mining,46,6,12,50.0,Pass
+S0002,Python,75,12,24,41.5,Pass
+S0003,Machine Learning,114,16,12,84.7,Distinction
+S0004,Recommender Systems,172,16,16,76.6,Pass
+S0005,Data Mining,45,15,24,55.9,Pass
+S0006,Python,87,8,16,77.6,Pass
+S0007,Machine Learning,115,12,16,33.5,Pass
+S0008,Recommender Systems,215,16,24,77.7,Fail
+S0009,Data Mining,52,12,24,62.7,Pass
+S0010,Python,78,16,12,37.2,Pass
+S0011,Machine Learning,102,12,16,89.1,Fail
+S0012,Recommender Systems,214,16,20,82.8,Pass
+S0013,Data Mining,50,16,24,51.1,Pass
+S0014,Python,65,8,12,59.0,Pass
+S0015,Machine Learning,124,8,24,56.7,Pass
+S0016,Recommender Systems,197,16,24,85.7,Distinction
+S0017,Data Mining,47,12,16,62.2,Pass
+S0018,Python,65,20,16,60.7,Pass
+S0019,Machine Learning,106,8,16,34.2,Pass
+S0020,Recommender Systems,180,20,16,98.4,Distinction
+S0021,Data Mining,48,12,16,30.0,Pass
+S0022,Python,85,12,24,53.6,Pass
+S0023,Machine Learning,137,20,24,72.8,Pass
+S0024,Recommender Systems,188,16,20,88.1,Distinction
+S0025,Data Mining,56,8,24,47.5,Fail
+S0026,Python,70,8,16,65.1,Fail
+S0027,Machine Learning,89,8,16,64.4,Fail
+S0028,Recommender Systems,192,16,20,72.5,Pass
+S0029,Data Mining,53,16,24,56.1,Pass
+S0030,Python,77,8,20,69.8,Fail
+S0031,Machine Learning,116,12,24,51.0,Pass
+S0032,Recommender Systems,200,20,20,92.5,Distinction
+S0033,Data Mining,28,4,12,26.7,Fail
+S0034,Python,75,8,16,57.9,Fail
+S0035,Machine Learning,130,20,24,63.4,Pass
+S0036,Recommender Systems,220,16,24,72.8,Pass
+S0037,Data Mining,43,6,24,58.2,Pass
+S0038,Python,87,12,16,57.9,Fail
+S0039,Machine Learning,120,12,12,79.2,Pass
+S0040,Recommender Systems,173,16,16,72.1,Pass
+S0041,Data Mining,42,12,24,34.3,Pass
+S0042,Python,80,16,16,41.2,Fail
+S0043,Machine Learning,83,16,16,61.3,Pass
+S0044,Recommender Systems,163,12,12,67.7,Pass
+S0045,Data Mining,54,8,20,64.4,Pass
+S0046,Python,62,8,24,67.5,Fail
+S0047,Machine Learning,132,16,16,53.7,Pass
+S0048,Recommender Systems,176,16,12,97.4,Distinction
+S0049,Data Mining,44,12,20,81.6,Pass
+S0050,Python,70,12,20,62.4,Fail
+S0051,Machine Learning,93,16,20,74.0,Pass
+S0052,Recommender Systems,231,12,24,72.6,Pass
+S0053,Data Mining,49,6,12,40.6,Fail
+S0054,Python,80,12,12,39.5,Fail
+S0055,Machine Learning,133,12,12,60.5,Fail
+S0056,Recommender Systems,146,12,16,81.1,Pass
+S0057,Data Mining,62,20,20,58.8,Pass
+S0058,Python,75,12,20,32.5,Pass
+S0059,Machine Learning,127,20,20,90.0,Distinction
+S0060,Recommender Systems,197,16,16,72.3,Pass
+S0061,Data Mining,35,15,12,42.2,Fail
+S0062,Python,70,8,12,35.5,Fail
+S0063,Machine Learning,131,8,20,67.3,Fail
+S0064,Recommender Systems,184,20,20,58.7,Pass
+S0065,Data Mining,41,8,24,45.4,Fail
+S0066,Python,96,16,12,73.1,Pass
+S0067,Machine Learning,127,8,24,65.0,Pass
+S0068,Recommender Systems,164,20,20,63.9,Pass
+S0069,Data Mining,49,8,24,46.0,Pass
+S0070,Python,94,16,16,44.0,Pass
+S0071,Machine Learning,121,16,12,51.8,Pass
+S0072,Recommender Systems,162,8,16,99.9,Distinction
+S0073,Data Mining,54,12,24,69.2,Pass
+S0074,Python,63,16,16,73.9,Fail
+S0075,Machine Learning,124,20,20,54.4,Pass
+S0076,Recommender Systems,199,20,20,93.6,Distinction
+S0077,Data Mining,49,15,20,46.9,Pass
+S0078,Python,82,16,20,42.7,Pass
+S0079,Machine Learning,132,16,12,65.6,Fail
+S0080,Recommender Systems,198,8,20,97.7,Distinction
+S0081,Data Mining,45,12,20,30.6,Pass
+S0082,Python,67,8,20,50.5,Fail
+S0083,Machine Learning,116,8,20,60.2,Fail
+S0084,Recommender Systems,146,12,24,61.3,Pass
+S0085,Data Mining,37,12,12,61.0,Pass
+S0086,Python,74,20,16,42.8,Pass
+S0087,Machine Learning,141,20,20,57.0,Fail
+S0088,Recommender Systems,185,20,24,93.9,Distinction
+S0089,Data Mining,39,8,12,28.4,Pass
+S0090,Python,93,12,16,65.3,Pass
+S0091,Machine Learning,127,20,20,41.6,Pass
+S0092,Recommender Systems,204,16,24,91.0,Distinction
+S0093,Data Mining,38,12,24,36.1,Fail
+S0094,Python,74,20,24,41.9,Pass
+S0095,Machine Learning,152,8,20,61.9,Fail
+S0096,Recommender Systems,142,8,12,79.4,Pass
+S0097,Data Mining,44,12,20,63.9,Fail
+S0098,Python,77,16,12,73.9,Pass
+S0099,Machine Learning,105,12,16,81.0,Pass
+S0100,Recommender Systems,184,20,20,71.3,Pass
+S0101,Data Mining,49,16,24,47.0,Fail
+S0102,Python,81,20,24,40.6,Pass
+S0103,Machine Learning,138,16,20,83.0,Distinction
+S0104,Recommender Systems,207,16,24,85.8,Distinction
+S0105,Data Mining,54,8,24,45.0,Fail
+S0106,Python,76,20,12,71.3,Fail
+S0107,Machine Learning,135,8,24,58.4,Pass
+S0108,Recommender Systems,198,8,24,80.6,Pass
+S0109,Data Mining,61,12,24,51.0,Fail
+S0110,Python,75,12,16,37.1,Pass
+S0111,Machine Learning,90,12,20,74.7,Pass
+S0112,Recommender Systems,209,20,20,56.6,Pass
+S0113,Data Mining,51,16,12,40.3,Fail
+S0114,Python,91,20,12,34.8,Pass
+S0115,Machine Learning,145,8,20,54.7,Pass
+S0116,Recommender Systems,194,16,12,50.7,Pass
+S0117,Data Mining,56,20,24,22.5,Fail
+S0118,Python,89,8,24,47.9,Pass
+S0119,Machine Learning,121,16,16,81.1,Pass
+S0120,Recommender Systems,185,20,20,100.0,Distinction
+S0121,Data Mining,38,15,12,44.6,Fail
+S0122,Python,89,12,16,68.2,Pass
+S0123,Machine Learning,109,8,24,73.1,Fail
+S0124,Recommender Systems,124,16,12,61.9,Pass
+S0125,Data Mining,53,8,20,51.1,Pass
+S0126,Python,96,8,24,70.4,Pass
+S0127,Machine Learning,86,12,12,78.6,Pass
+S0128,Recommender Systems,226,16,24,76.8,Pass
+S0129,Data Mining,44,20,16,67.4,Fail
+S0130,Python,85,16,20,36.8,Fail
+S0131,Machine Learning,90,16,16,66.9,Pass
+S0132,Recommender Systems,208,12,16,97.8,Distinction
+S0133,Data Mining,40,12,16,41.9,Fail
+S0134,Python,86,20,20,64.1,Pass
+S0135,Machine Learning,144,20,20,44.1,Pass
+S0136,Recommender Systems,198,8,12,65.2,Pass
+S0137,Data Mining,38,9,16,29.6,Fail
+S0138,Python,57,16,12,50.7,Pass
+S0139,Machine Learning,125,12,24,43.1,Pass
+S0140,Recommender Systems,201,8,24,81.6,Pass
+S0141,Data Mining,41,8,12,50.8,Fail
+S0142,Python,63,12,16,43.6,Pass
+S0143,Machine Learning,126,20,24,57.2,Pass
+S0144,Recommender Systems,188,12,24,73.5,Pass
+S0145,Data Mining,34,20,16,47.3,Fail
+S0146,Python,99,8,24,63.7,Pass
+S0147,Machine Learning,115,20,12,46.2,Pass
+S0148,Recommender Systems,214,12,20,55.3,Pass
+S0149,Data Mining,39,9,20,31.2,Pass
+S0150,Python,78,16,20,71.6,Fail
+S0151,Machine Learning,83,20,16,49.6,Fail
+S0152,Recommender Systems,166,12,20,71.4,Pass
+S0153,Data Mining,37,12,20,51.9,Fail
+S0154,Python,97,8,20,58.5,Pass
+S0155,Machine Learning,108,16,12,80.1,Fail
+S0156,Recommender Systems,239,12,24,87.2,Distinction
+S0157,Data Mining,43,12,20,33.3,Fail
+S0158,Python,103,16,24,34.7,Fail
+S0159,Machine Learning,107,8,24,54.9,Pass
+S0160,Recommender Systems,167,20,20,62.1,Pass
+S0161,Data Mining,47,8,20,78.6,Pass
+S0162,Python,101,16,24,64.5,Fail
+S0163,Machine Learning,79,16,16,45.9,Fail
+S0164,Recommender Systems,149,12,12,90.3,Distinction
+S0165,Data Mining,41,6,20,46.8,Fail
+S0166,Python,85,20,12,59.6,Pass
+S0167,Machine Learning,136,20,20,48.6,Fail
+S0168,Recommender Systems,219,20,24,100.0,Fail
+S0169,Data Mining,71,20,24,50.5,Pass
+S0170,Python,74,8,12,70.6,Pass
+S0171,Machine Learning,129,16,16,71.8,Pass
+S0172,Recommender Systems,146,16,16,82.5,Fail
+S0173,Data Mining,46,12,20,51.7,Pass
+S0174,Python,73,16,12,82.7,Pass
+S0175,Machine Learning,135,8,16,76.8,Fail
+S0176,Recommender Systems,164,20,24,96.3,Distinction
+S0177,Data Mining,42,12,16,58.4,Fail
+S0178,Python,61,16,12,45.7,Pass
+S0179,Machine Learning,122,16,20,38.9,Pass
+S0180,Recommender Systems,155,20,24,71.8,Pass
+S0181,Data Mining,49,20,24,46.3,Fail
+S0182,Python,93,8,24,62.3,Fail
+S0183,Machine Learning,111,8,12,36.3,Pass
+S0184,Recommender Systems,190,8,12,99.9,Distinction
+S0185,Data Mining,49,20,12,59.3,Pass
+S0186,Python,72,20,20,47.5,Fail
+S0187,Machine Learning,124,16,24,70.1,Fail
+S0188,Recommender Systems,175,8,24,64.9,Pass
+S0189,Data Mining,37,6,16,61.5,Pass
+S0190,Python,59,12,20,59.9,Fail
+S0191,Machine Learning,97,16,12,74.7,Pass
+S0192,Recommender Systems,184,8,20,80.2,Pass
+S0193,Data Mining,48,8,20,53.9,Pass
+S0194,Python,48,8,12,66.7,Fail
+S0195,Machine Learning,144,12,20,80.0,Pass
+S0196,Recommender Systems,119,8,16,63.9,Fail
+S0197,Data Mining,41,15,12,46.4,Pass
+S0198,Python,93,20,24,55.0,Fail
+S0199,Machine Learning,133,12,12,39.5,Pass
+S0200,Recommender Systems,196,20,24,69.4,Pass
+S0201,Data Mining,51,16,20,41.0,Pass
+S0202,Python,72,8,16,64.0,Pass
+S0203,Machine Learning,126,16,24,39.1,Fail
+S0204,Recommender Systems,157,20,12,100.0,Distinction
+S0205,Data Mining,41,10,16,31.1,Pass
+S0206,Python,102,8,12,50.9,Fail
+S0207,Machine Learning,88,12,16,60.2,Fail
+S0208,Recommender Systems,198,20,16,78.3,Pass
+S0209,Data Mining,46,12,16,46.9,Fail
+S0210,Python,100,16,16,60.4,Fail
+S0211,Machine Learning,117,16,24,72.0,Pass
+S0212,Recommender Systems,158,12,12,68.4,Fail
+S0213,Data Mining,58,12,24,46.3,Pass
+S0214,Python,95,16,20,60.7,Fail
+S0215,Machine Learning,125,20,12,65.5,Pass
+S0216,Recommender Systems,189,8,24,74.2,Pass
+S0217,Data Mining,51,12,24,47.6,Pass
+S0218,Python,78,12,16,44.6,Pass
+S0219,Machine Learning,163,12,16,72.3,Fail
+S0220,Recommender Systems,200,16,20,64.4,Pass
+S0221,Data Mining,46,15,12,39.0,Pass
+S0222,Python,81,20,24,48.1,Pass
+S0223,Machine Learning,124,20,20,88.5,Distinction
+S0224,Recommender Systems,261,20,24,100.0,Distinction
+S0225,Data Mining,65,16,24,68.6,Fail
+S0226,Python,72,20,20,39.2,Fail
+S0227,Machine Learning,98,8,12,71.3,Fail
+S0228,Recommender Systems,172,12,16,72.9,Pass
+S0229,Data Mining,51,15,20,43.7,Fail
+S0230,Python,102,20,24,35.0,Fail
+S0231,Machine Learning,128,20,16,75.7,Pass
+S0232,Recommender Systems,190,20,16,83.2,Distinction
+S0233,Data Mining,52,6,24,47.8,Fail
+S0234,Python,49,8,12,39.1,Fail
+S0235,Machine Learning,89,16,12,60.6,Pass
+S0236,Recommender Systems,171,8,12,78.4,Pass
+S0237,Data Mining,47,15,24,22.3,Pass
+S0238,Python,98,20,20,61.1,Pass
+S0239,Machine Learning,127,16,24,66.4,Fail
+S0240,Recommender Systems,211,8,16,100.0,Distinction

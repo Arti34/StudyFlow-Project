@@ -1,0 +1,25 @@
+resource_id,title,description,topics,level,duration_minutes,popularity,url
+R01,Python Basics,Variables loops functions and hands-on Python practice,"python,programming,foundations",Beginner,45,0.94,https://docs.python.org/3/tutorial/
+R02,Python Data Structures,Lists dictionaries sets and tuples in Python,"python,programming,foundations",Beginner,40,0.89,https://docs.python.org/3/tutorial/datastructures.html
+R03,Pandas Introduction,Read CSV datasets and manipulate tables and data frames,"python,pandas,data processing",Beginner,55,0.92,https://pandas.pydata.org/docs/getting_started/index.html
+R04,Pandas Missing Data,Handle missing values and data cleaning with pandas,"pandas,data cleaning,imputation",Intermediate,55,0.88,https://pandas.pydata.org/docs/user_guide/missing_data.html
+R05,NumPy Fundamentals,Arrays vectorized operations and numerical Python,"python,numpy,mathematics",Beginner,50,0.9,https://numpy.org/doc/stable/user/quickstart.html
+R06,Data Visualization with Matplotlib,Histograms plots scatter charts visualization fundamentals,"visualization,eda,python",Beginner,45,0.85,https://matplotlib.org/stable/tutorials/index.html
+R07,Exploratory Data Analysis,Analyze distributions correlations and missing data,"eda,data analysis,statistics",Beginner,60,0.92,https://pandas.pydata.org/docs/user_guide/visualization.html
+R08,Feature Engineering,Scale numeric features encode categoricals and create pipelines,"features,preprocessing,sklearn",Intermediate,60,0.89,https://scikit-learn.org/stable/modules/preprocessing.html
+R09,K-Means Clustering,K means unsupervised grouping and cluster evaluation,"clustering,kmeans,data mining",Intermediate,55,0.91,https://scikit-learn.org/stable/modules/clustering.html#k-means
+R10,DBSCAN Clustering,Density-based clustering and detecting noise points,"clustering,dbscan,anomaly",Intermediate,45,0.86,https://scikit-learn.org/stable/modules/clustering.html#dbscan
+R11,PCA Dimensionality Reduction,Principal component analysis variance and projections,"pca,dimensionality reduction,algebra",Intermediate,60,0.87,https://scikit-learn.org/stable/modules/decomposition.html#pca
+R12,Apriori and Association Rules,Association rule mining support confidence lift and frequent sets,"apriori,association rules,data mining",Intermediate,55,0.93,https://rasbt.github.io/mlxtend/user_guide/frequent_patterns/apriori/
+R13,Introduction to Machine Learning,Train/test split and basic supervised learning classification,"machine learning,classification,sklearn",Beginner,55,0.94,https://scikit-learn.org/stable/supervised_learning.html
+R14,Random Forest Models,Random forest training prediction and feature importance,"random forest,classification,machine learning",Intermediate,60,0.87,https://scikit-learn.org/stable/modules/ensemble.html#forest
+R15,Model Evaluation and Validation,Cross validation confusion matrix precision recall and model quality,"evaluation,metrics,validation",Intermediate,45,0.92,https://scikit-learn.org/stable/modules/model_evaluation.html
+R16,Text Similarity with TF-IDF,Text vectorization cosine similarity and retrieval,"nlp,tfidf,recommender systems",Intermediate,50,0.9,https://scikit-learn.org/stable/modules/feature_extraction.html#text-feature-extraction
+R17,Nearest Neighbors,Similarity metrics nearest neighbor search and information retrieval,"similarity,recommender systems,retrieval",Intermediate,50,0.83,https://scikit-learn.org/stable/modules/neighbors.html
+R18,SVD and Matrix Factorization,Matrix decomposition sparse user item signals and latent factors,"svd,collaborative filtering,recommender systems",Advanced,65,0.87,https://scikit-learn.org/stable/modules/decomposition.html#truncated-singular-value-decomposition-and-latent-semantic-analysis
+R19,Recommendation Evaluation,Evaluate top k ranking quality using recall and ndcg,"recommender systems,ranking,evaluation",Advanced,50,0.91,https://scikit-learn.org/stable/modules/model_evaluation.html
+R20,RAG Fundamentals,Retrieval augmented generation grounded text search and citations,"rag,nlp,retrieval",Intermediate,55,0.88,https://python.langchain.com/docs/tutorials/rag/
+R21,FastAPI Tutorial,Build REST endpoints in Python and validate requests,"python,fastapi,backend",Intermediate,55,0.86,https://fastapi.tiangolo.com/tutorial/
+R22,Streamlit Documentation,Build interactive data applications with Streamlit,"python,streamlit,frontend",Beginner,45,0.89,https://docs.streamlit.io/develop/tutorials
+R23,SQL for Analytics,SQL queries relational tables and grouping datasets,"sql,data engineering,analytics",Beginner,55,0.91,https://www.sqlite.org/lang_select.html
+R24,Time Series Features,Rolling windows aggregations and sequential behavior,"time series,feature engineering,windows",Intermediate,50,0.84,https://pandas.pydata.org/docs/user_guide/window.html

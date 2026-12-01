@@ -1,6 +1,6 @@
 {
   "name": "studyflow-ai-desktop",
-  "version": "1.2.3",
+  "version": "1.4.1",
   "private": true,
   "type": "module",
   "scripts": {

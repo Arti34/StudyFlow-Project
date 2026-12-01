@@ -61,7 +61,7 @@ class Recommender:
 
     def recommend(self,goal:str,student_id:str|None=None,method:str='hybrid',top_k:int=5,
                   hide_seen:bool=True,feedback:dict|None=None):
-        if method not in ('hybrid','content','collaborative','association','popularity'):
+        if method not in ('hybrid','content','collaborative','association','popularity','hybrid_no_content','hybrid_no_collaborative'):
             raise ValueError('Unknown ranking method')
         query=(goal or '').strip()
         try:
@@ -81,10 +81,12 @@ class Recommender:
         pop=self.popularity.copy()
         # Weights reallocate gracefully for anonymous or new students.
         available={'content':content,'collaborative':collab,'association':association,'popularity':pop}
-        if method=='hybrid':
+        if method in ('hybrid','hybrid_no_content','hybrid_no_collaborative'):
             weights={'content':.50,'collaborative':.28,'association':.12,'popularity':.10}
+            if method=='hybrid_no_content':weights={'content':0,'collaborative':.68,'association':.20,'popularity':.12}
+            if method=='hybrid_no_collaborative':weights={'content':.75,'collaborative':0,'association':.13,'popularity':.12}
             if student_id not in self.user_map or self.collab is None:
-                weights={'content':.82,'collaborative':0,'association':0,'popularity':.18}
+                weights={'content':.82,'collaborative':0,'association':0,'popularity':.18} if method!='hybrid_no_content' else {'content':0,'collaborative':0,'association':.20,'popularity':.80}
             scores=sum(weights[k]*available[k] for k in weights)
         else: scores=(pop.copy() if method in ('collaborative','association') and not np.any(available[method]) else available[method].copy())
         df=self.resources.copy()
@@ -133,7 +135,7 @@ def evaluate_ranking(resources:pd.DataFrame,interactions:pd.DataFrame,goal_by_st
         train=train.drop(index=drop_index)
     model=Recommender(resources,train,seed=seed)
     rows=[]
-    for algo in ['popularity','content','collaborative','hybrid']:
+    for algo in ['popularity','content','collaborative','hybrid','hybrid_no_content','hybrid_no_collaborative']:
         hits=[];ndcgs=[]
         for uid,wanted in held.items():
             goal=(goal_by_student or {}).get(uid,'')
@@ -142,6 +144,6 @@ def evaluate_ranking(resources:pd.DataFrame,interactions:pd.DataFrame,goal_by_st
             hit=int(wanted in ids)
             hits.append(hit)
             ndcgs.append(float(1/np.log2(ids.index(wanted)+2)) if hit else 0.)
-        rows.append({'algorithm':algo,'users_evaluated':len(held),f'HitRate@{top_k}':round(float(np.mean(hits)),3),
+        rows.append({'algorithm':algo,'users_evaluated':len(held),f'Precision@{top_k}':round(float(np.mean(hits)/top_k),3),f'HitRate@{top_k}':round(float(np.mean(hits)),3),
                     f'Recall@{top_k}':round(float(np.mean(hits)),3),f'NDCG@{top_k}':round(float(np.mean(ndcgs)),3)})
     return pd.DataFrame(rows)

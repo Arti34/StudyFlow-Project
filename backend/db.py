@@ -71,6 +71,29 @@ def init():
         c.execute('CREATE UNIQUE INDEX IF NOT EXISTS idx_time_revision ON time_entries(source_revision_id) WHERE source_revision_id IS NOT NULL')
         cols=[x[1] for x in c.execute('PRAGMA table_info(short_links)').fetchall()]
         if 'auth_token_hash' not in cols:c.execute('ALTER TABLE short_links ADD COLUMN auth_token_hash TEXT')
+        # v1.3 additive migrations: existing student data, attempts and paths remain intact.
+        for table, additions in {
+            'topics':[('archived_at','TEXT'),('chapter',"TEXT NOT NULL DEFAULT ''")],
+            'documents':[('document_group_id','TEXT'),('upload_kind',"TEXT NOT NULL DEFAULT 'lecture'")],
+        }.items():
+            existing={x[1] for x in c.execute(f'PRAGMA table_info({table})')}
+            for name, typ in additions:
+                if name not in existing:c.execute(f'ALTER TABLE {table} ADD COLUMN {name} {typ}')
+        families={}
+        for d in c.execute('SELECT id,owner_id,subject_id,title,document_group_id FROM documents ORDER BY created_at,version,id').fetchall():
+            key=(d['owner_id'],d['subject_id'],d['title'].casefold())
+            family=families.setdefault(key,d['document_group_id'] or d['id'])
+            if not d['document_group_id']:
+                c.execute('UPDATE documents SET document_group_id=? WHERE id=?',(family,d['id']))
+        c.execute('CREATE INDEX IF NOT EXISTS idx_docs_group ON documents(owner_id,document_group_id,version)')
+        c.execute('CREATE TABLE IF NOT EXISTS assignment_document_tasks(document_group_id TEXT PRIMARY KEY,owner_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,subject_id TEXT NOT NULL REFERENCES subjects(id) ON DELETE CASCADE,task_id TEXT NOT NULL UNIQUE REFERENCES tasks(id) ON DELETE CASCADE,created_at TEXT NOT NULL)')
+        c.execute('CREATE INDEX IF NOT EXISTS idx_assignment_task_owner ON assignment_document_tasks(owner_id,subject_id)')
+        c.execute("""CREATE TABLE IF NOT EXISTS recommendation_exposures(
+          id TEXT PRIMARY KEY, owner_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+          resource_id TEXT NOT NULL REFERENCES resources(id),surface TEXT NOT NULL,
+          request_id TEXT NOT NULL,shown_at TEXT NOT NULL,
+          UNIQUE(owner_id,request_id,resource_id))""")
+        c.execute('CREATE INDEX IF NOT EXISTS idx_exposures_owner ON recommendation_exposures(owner_id,shown_at)')
         # In-place index backfill for databases created before FTS5 was enabled.
         c.execute('INSERT INTO sections_fts(content,section_id,owner_id) SELECT s.content,s.id,s.owner_id FROM sections s WHERE NOT EXISTS (SELECT 1 FROM sections_fts f WHERE f.section_id=s.id)')
 

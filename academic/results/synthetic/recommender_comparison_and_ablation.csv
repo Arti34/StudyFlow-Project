@@ -1,0 +1,7 @@
+algorithm,users_evaluated,Precision@5,HitRate@5,Recall@5,NDCG@5
+popularity,25,0.088,0.44,0.44,0.269
+content,25,0.056,0.28,0.28,0.177
+collaborative,25,0.064,0.32,0.32,0.216
+hybrid,25,0.08,0.4,0.4,0.229
+hybrid_no_content,25,0.08,0.4,0.4,0.251
+hybrid_no_collaborative,25,0.072,0.36,0.36,0.216

@@ -35,7 +35,7 @@ def populate_account(owner,source_id='U001'):
         for x in table('syllabus_topics'):
             if x['subject_id'] not in subjects:continue
             new_id=uid(); topics[x['topic_id']]=new_id
-            c.execute('INSERT INTO topics VALUES(?,?,?,?,?,?)',(new_id,owner,subjects[x['subject_id']],x['topic_name'],x['topic_description'],int(x['sort_order'])))
+            c.execute('INSERT INTO topics(id,owner_id,subject_id,name,description,sort_order) VALUES(?,?,?,?,?,?)',(new_id,owner,subjects[x['subject_id']],x['topic_name'],x['topic_description'],int(x['sort_order'])))
         documents={}
         private=ROOT/'data'/'private'/owner
         private.mkdir(parents=True,exist_ok=True)
@@ -43,8 +43,8 @@ def populate_account(owner,source_id='U001'):
             if x['owner_student_id']!=source_id or x['subject_id'] not in subjects:continue
             new_id=uid(); documents[x['document_id']]=new_id
             safe=private/(new_id+'.md'); shutil.copyfile(ROOT/'synthetic'/x['local_path'],safe)
-            c.execute('INSERT INTO documents(id,owner_id,subject_id,title,document_type,version,stored_path,render_path,processing_status,created_at,provenance) VALUES(?,?,?,?,?,?,?,?,?,?,?)',(
-                new_id,owner,subjects[x['subject_id']],x['document_title'],'md',1,str(safe.relative_to(ROOT)),None,'processed',stamp(),'synthetic'))
+            c.execute('INSERT INTO documents(id,owner_id,subject_id,title,document_type,version,stored_path,render_path,processing_status,created_at,provenance,document_group_id,upload_kind) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)',(
+                new_id,owner,subjects[x['subject_id']],x['document_title'],'md',1,str(safe.relative_to(ROOT)),None,'processed',stamp(),'synthetic',new_id,'lecture'))
         sections={}
         for x in table('document_sections'):
             if x['document_id'] not in documents:continue
@@ -84,3 +84,54 @@ def populate_account(owner,source_id='U001'):
             if x['student_id']==source_id:
                 c.execute('INSERT OR IGNORE INTO interactions VALUES(?,?,?,?,?)',(uid(),owner,x['resource_id'],x['event_type'],x['event_at']))
     return True
+
+
+def install_demo_quiz_bank(owner):
+    """Install extra curated questions for the fictional demo, idempotently.
+
+    Never add this question bank to actual student accounts: their questions
+    must be supported by their own material, not the synthetic demonstration.
+    """
+    bank_path = DATA / 'extended_quiz_bank.json'
+    if not bank_path.is_file():
+        return 0
+    entries = json.loads(bank_path.read_text(encoding='utf-8'))
+    names = {x['topic_id']: x['topic_name'] for x in table('syllabus_topics')}
+    added = 0
+    with connection() as c:
+        subjects = {s['code']: s['id'] for s in c.execute(
+            'SELECT id,code FROM subjects WHERE owner_id=?', (owner,))}
+        for entry in entries:
+            code = entry['topic_id'].split('-')[0]
+            sid = subjects.get(code)
+            if not sid:
+                continue
+            match = c.execute(
+                '''SELECT id FROM topics WHERE owner_id=? AND subject_id=?
+                   AND name=? AND archived_at IS NULL''',
+                (owner, sid, names[entry['topic_id']])).fetchone()
+            if not match:
+                continue
+            if c.execute(
+                '''SELECT 1 FROM questions WHERE owner_id=? AND question=?
+                   AND provenance=? LIMIT 1''',
+                (owner, entry['question'], entry['provenance'])).fetchone():
+                continue
+            section = c.execute(
+                '''SELECT se.id FROM sections se JOIN documents d ON d.id=se.document_id
+                   WHERE se.owner_id=? AND se.topic_id=? AND d.owner_id=?
+                   AND NOT EXISTS(SELECT 1 FROM documents newer
+                     WHERE newer.document_group_id=d.document_group_id AND newer.version>d.version)
+                   ORDER BY se.section_no LIMIT 1''',
+                (owner, match['id'], owner)).fetchone()
+            c.execute(
+                '''INSERT INTO questions
+                   (id,owner_id,subject_id,topic_id,kind,question,options_json,
+                    correct_json,explanation,difficulty,section_id,provenance)
+                   VALUES(?,?,?,?,?,?,?,?,?,?,?,?)''',
+                (uid(), owner, sid, match['id'], entry['kind'], entry['question'],
+                 json.dumps(entry['options']), json.dumps(entry['correct']),
+                 entry['explanation'], 'introductory',
+                 section['id'] if section else None, entry['provenance']))
+            added += 1
+    return added

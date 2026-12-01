@@ -1,0 +1,27 @@
+StudyFlow AI v1.4.0 - Integrated Academic Intelligence
+
+Use this cumulative project ZIP instead of v1.3.0 Package 1.
+
+SAFE INSTALL
+1. Stop old backend and Vite terminal windows.
+2. Make a complete backup of your existing StudyFlow_AI_Zero_Cost folder.
+3. Extract this ZIP; open the contained StudyFlow_AI_Zero_Cost folder.
+4. Merge its files into the existing StudyFlow_AI_Zero_Cost folder. Choose Replace for matching application code files.
+5. Preserve your existing root data/ folder (SQLite database, private uploads), .venv/, frontend/node_modules/, and existing .env files. Do NOT delete the whole old folder.
+6. Start START_STUDYFLOW_DEBUG.cmd and hard-refresh http://127.0.0.1:5173/ (Ctrl + Shift + R).
+7. Open the demo student or a private account. Dashboard > Learning Journey shows the continuous intelligence narrative.
+
+NEW
+- Shared learning intelligence summary API and Learning Journey explanation panel.
+- Content/cold-start recommendations and conditional same-catalog collaborative SVD hybrid ranking.
+- Logged recommendation exposures plus explicit feedback-based adaptive rescoring.
+- Live detection of graded weak topics, rule-based attention signals, study history, and 2+2 quiz trend.
+- Real student activity -> personalized resource -> available-time-based action -> feedback/observed progress.
+- CMPE 255 and CMPE 256 notebooks, synthetic experiment results, Coursera metadata sample and optional OULAD loader.
+- Restored bundled synthetic/data seed CSV files absent from the earlier v1.3.0 ZIP.
+
+VERIFIED: 41 Python tests, JSX parse/transpile, Learning Journey render harness, synthetic evaluation runner, notebook validation.
+NOT VERIFIED: full Windows/Vite production browser test and authentic OULAD metrics (original OULAD CSVs unavailable in this runtime).
+
+IMPORTANT SCIENTIFIC BOUNDARY
+Academic risk on a real StudyFlow account remains explainable deterministic rules, not an OULAD model probability. Bundled numbers from fictional data should not be presented as real-world student-learning results.

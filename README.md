@@ -1,3 +1,25 @@
+# StudyFlow AI v1.4.1 - Integrated Academic Intelligence + Smart Quiz Fix
+
+**Primary story:** Register -> add subjects and materials -> quiz -> understand weak topics and attention signals -> get content/hybrid resources -> plan study time -> log activity -> observe progress. Both CMPE 255 Data Mining and CMPE 256 Recommender Systems contribute to the same user journey.
+
+**Smart Quiz fix in v1.4.1:** Quiz generation now requires exactly the number of distinct questions chosen, rather than silently starting a smaller quiz. The demo DM and RS subjects have a larger, clearly labeled synthetic curated question bank. Smart Quiz displays one question at a time with Previous/Next controls and Submit only on the final question. If a private student's materials support fewer questions, the API explains the actual available count and how to proceed rather than inventing questions. See `UPGRADE_TO_v1_4_1.txt`.
+
+**New in v1.4.0 (relative to v1.3.0):** Live `GET /api/intelligence/summary` combines the shared Learning Profile, graded weaknesses, study behavior, explainable risk flags, personalized resources, next best actions, capacity and recent progress. `GET /api/recommendations` now adds conditional SVD collaborative ranking on actual same-catalog interaction histories and cold-start TF-IDF fallback. Recommendation impressions are stored via `POST /api/recommendations/exposures`. Learning Journey shows the joined intelligence story. New academic notebooks execute reproducible CMPE 255/256 experiments with honestly reported synthetic results and a real OULAD loader for later evaluation. Missing v1.3 synthetic CSVs were restored in this cumulative ZIP.
+
+**Run locally:** `START_STUDYFLOW_DEBUG.cmd` (Windows), then open `http://127.0.0.1:5173/`. No paid providers are required. Use the original demo login or register a fresh local test user.
+
+**Safe upgrade:** Stop both terminals, back up your existing project, MERGE this ZIP's `StudyFlow_AI_Zero_Cost` contents over existing code. **Preserve existing `data/`, `.venv/`, `frontend/node_modules/` and `.env`**. Do not delete the old folder or overwrite the SQLite file. The included `synthetic/data/*.csv` files are static fictional seed datasets, not your private SQLite data.
+
+**Documentation:** `docs/ACADEMIC_INTELLIGENCE_ARCHITECTURE_v1_4.md`, `docs/END_TO_END_DEMO_SCRIPT_v1_4.md`, `academic/README.md`, and the two runnable Jupyter notebooks.
+
+**What is not claimed:** The app does NOT apply an OULAD-trained risk probability to the live student. Actual OULAD CSVs were not present in the build runtime, so OULAD metrics were not executed; all bundled evaluation results are labeled synthetic. The observed progress display is descriptive, not causal. The v1.4 frontend JSX is parsed and smoke-tested, but a full Windows browser / Vite production build still requires local verification.
+
+---
+
+# StudyFlow AI v1.3.0 - Package 1
+
+This cumulative release preserves the v1.2.3 Dashboard/navigation code and adds the approved My Subjects document/topic/assignment workflows and a shared rule-based Learning Profile. See `UPGRADE_TO_v1_3_0.txt` and `docs/PACKAGE_1_v1_3_0_IMPLEMENTATION.md`. Existing student data must be preserved.
+
 **Update v1.2.3:** Browser Back/Forward navigation, stale-overlay cleanup and subject-URL synchronization fixes. See `docs/DASHBOARD_BROWSER_NAVIGATION_FIX_v1_2_3.md`.
 
 # StudyFlow AI - Dashboard Screen 1 Update (v1.2)

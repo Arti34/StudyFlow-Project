@@ -1,0 +1,4 @@
+model,validation_f1,validation_accuracy
+Logistic Regression,0.37,0.622
+Hist Gradient Boosting,0.37,0.622
+Random Forest,0.19,0.622

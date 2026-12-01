@@ -1,0 +1,26 @@
+STUDYFLOW AI v1.3.0 - PACKAGE 1 UPGRADE
+=======================================
+This ZIP contains the FULL cumulative application based on v1.2.3.
+
+IMPORTANT: DO NOT DELETE YOUR EXISTING PROJECT FOLDER.
+
+1. Close both StudyFlow terminal windows.
+2. Make a complete backup of your current StudyFlow_AI_Zero_Cost folder.
+3. Extract this ZIP. Open the new StudyFlow_AI_Zero_Cost folder.
+4. Copy its contents into your current StudyFlow_AI_Zero_Cost folder.
+5. Choose Replace for matching application source files.
+6. KEEP the existing data/ folder (SQLite database and private uploads).
+7. KEEP existing .venv/ and frontend/node_modules/ if present.
+8. KEEP your .env file if present.
+9. Run START_STUDYFLOW_DEBUG.cmd.
+10. Visit http://127.0.0.1:5173/ and press Ctrl + Shift + R.
+
+Your existing database is upgraded using additive migrations when FastAPI starts.
+The upgrade ZIP intentionally does not contain SQLite files, private uploads,
+node_modules or a Python virtual environment.
+
+TESTING: 29 backend tests passed. My Subjects JSX parser and lightweight render
+harness passed. Full Vite/Windows browser testing was NOT possible here due
+unavailable npm network access; confirm on your Windows computer.
+
+See docs/PACKAGE_1_v1_3_0_IMPLEMENTATION.md for API contracts and tests.

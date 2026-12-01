@@ -9,8 +9,8 @@ from sklearn.cluster import KMeans, DBSCAN
 from sklearn.decomposition import PCA
 from sklearn.ensemble import RandomForestClassifier, HistGradientBoostingClassifier, IsolationForest
 from sklearn.linear_model import LogisticRegression
-from sklearn.metrics import silhouette_score, classification_report, confusion_matrix, f1_score
-from sklearn.model_selection import train_test_split
+from sklearn.metrics import silhouette_score, davies_bouldin_score, classification_report, confusion_matrix, f1_score, roc_auc_score
+from sklearn.model_selection import train_test_split, GroupShuffleSplit
 from sklearn.preprocessing import StandardScaler
 from sklearn.pipeline import make_pipeline
 from sklearn.impute import SimpleImputer
@@ -92,6 +92,7 @@ def run_mining(students:pd.DataFrame,events:pd.DataFrame,seed:int=42)->dict:
     km=KMeans(n_clusters=k,random_state=seed,n_init=10).fit(scaled)
     df['cluster']=km.labels_
     silhouette=float(silhouette_score(scaled,km.labels_)) if len(set(km.labels_))>1 else float('nan')
+    davies=float(davies_bouldin_score(scaled,km.labels_)) if len(set(km.labels_))>1 else float('nan')
     pca=PCA(n_components=2,random_state=seed).fit(scaled)
     coords=pca.transform(scaled)
     df['pca_x']=coords[:,0];df['pca_y']=coords[:,1]
@@ -101,11 +102,21 @@ def run_mining(students:pd.DataFrame,events:pd.DataFrame,seed:int=42)->dict:
     classification=None
     leaderboard=[]
     if df.at_risk.nunique()==2 and df.at_risk.value_counts().min()>=4:
-        idx_train,idx_test=train_test_split(np.arange(n),test_size=.25,random_state=seed,stratify=df.at_risk)
-        # IMPORTANT: fit imputation and scaling on TRAIN ONLY; keep held-out data untouched.
+        # OULAD enrolment keys are module|presentation|student. Multiple
+        # enrolments by the SAME real student cannot cross the holdout boundary.
+        groups=df.student_id.astype(str).str.rsplit('|',n=1).str[-1]
+        group_aware=bool(groups.duplicated().any())
+        if group_aware:
+            tr,te=next(GroupShuffleSplit(n_splits=1,test_size=.25,random_state=seed).split(df,df.at_risk,groups))
+            idx_train,idx_test=np.asarray(tr),np.asarray(te)
+            local_fit,local_val=next(GroupShuffleSplit(n_splits=1,test_size=.25,random_state=seed+1).split(df.iloc[idx_train],df.at_risk.iloc[idx_train],groups.iloc[idx_train]))
+            idx_fit,idx_val=idx_train[local_fit],idx_train[local_val]
+        else:
+            idx_train,idx_test=train_test_split(np.arange(n),test_size=.25,random_state=seed,stratify=df.at_risk)
+            idx_fit,idx_val=train_test_split(idx_train,test_size=.25,random_state=seed,stratify=df.at_risk.iloc[idx_train])
+        # IMPORTANT: fit imputation/scaling on TRAIN ONLY, and select on validation.
         x_train,x_test=df.iloc[idx_train][FEATURES],df.iloc[idx_test][FEATURES]
         y_train,y_test=df.at_risk.iloc[idx_train],df.at_risk.iloc[idx_test]
-        idx_fit,idx_val=train_test_split(idx_train,test_size=.25,random_state=seed,stratify=df.at_risk.iloc[idx_train])
         x_fit,x_val=df.iloc[idx_fit][FEATURES],df.iloc[idx_val][FEATURES]
         y_fit,y_val=df.at_risk.iloc[idx_fit],df.at_risk.iloc[idx_val]
         models={
@@ -128,10 +139,13 @@ def run_mining(students:pd.DataFrame,events:pd.DataFrame,seed:int=42)->dict:
         df.loc[df.index[idx_test],'estimated_risk']=rf.predict_proba(x_test)[:,1]
         classification={'report':classification_report(y_test,preds,zero_division=0,output_dict=True),
                         'confusion':confusion_matrix(y_test,preds,labels=[0,1]).tolist(),
+                        'test_roc_auc_random_forest':round(float(roc_auc_score(y_test,rf.predict_proba(x_test)[:,1])),3) if y_test.nunique()==2 else None,
+                        'test_rows':len(y_test),
+                        'split_type':'student-group-disjoint' if group_aware else 'stratified-enrolment',
                         'importance':pd.DataFrame({'feature':FEATURES,'importance':rf.named_steps['randomforestclassifier'].feature_importances_}).sort_values('importance',ascending=False),
                         'best_model':best,'best_model_test_f1':round(float(f1_score(y_test,best_pred,zero_division=0)),3),
                         'note':'Model selected on validation; evaluated on untouched test. Association, not causal proof. Synthetic data when using demo.'}
-    return {'features':df,'silhouette':silhouette,'pca_variance':pca.explained_variance_ratio_.tolist(),
+    return {'features':df,'silhouette':silhouette,'davies_bouldin':davies,'pca_variance':pca.explained_variance_ratio_.tolist(),
             'dbscan_noise_count':int((density==-1).sum()),'anomaly_count':int(df['anomaly'].sum()),
             'rules':activity_rules(events),'classification':classification,
             'automl_leaderboard':pd.DataFrame(leaderboard).sort_values('validation_f1',ascending=False) if leaderboard else pd.DataFrame(),

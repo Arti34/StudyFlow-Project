@@ -72,16 +72,11 @@ def time_totals(c,user,subject=None):
 
 
 def topic_weakness(c,user_id,subject=None):
-    query='''SELECT q.topic_id,q.subject_id, COUNT(*) as answered,
-       SUM(CASE WHEN a.correct=0 THEN 1 ELSE 0 END) as wrong
-       FROM quiz_answers a JOIN questions q ON q.id=a.question_id
-       JOIN quiz_attempts qa ON qa.id=a.attempt_id AND qa.owner_id=a.owner_id
-       WHERE a.owner_id=? AND qa.status IN ('submitted','review_needed')
-         AND q.topic_id IS NOT NULL AND a.correct IS NOT NULL'''
-    args=[user_id]
-    if subject:query+=' AND q.subject_id=?';args.append(subject)
-    query+=' GROUP BY q.topic_id,q.subject_id'
-    return {(r['subject_id'],r['topic_id']):r for r in rows(c,query,args)}
+    # Shared graded-answer evidence with the Learning Profile, not a separate formula.
+    from .learning_profile import topic_assessment_stats
+    return {(r['subject_id'],r['topic_id']):{'subject_id':r['subject_id'],
+        'topic_id':r['topic_id'],'answered':r['assessed_answers'],'wrong':r['incorrect']}
+        for r in topic_assessment_stats(c,user_id,subject)}
 
 
 def task_estimate(task,historical):
@@ -108,7 +103,7 @@ def plan_for(c,user,subject=None, today=None, all_time=None, limit=3):
           COALESCE((SELECT SUM(e.minutes) FROM time_entries e WHERE e.task_id=t.id AND e.owner_id=t.owner_id),0) actual_minutes
           FROM tasks t JOIN subjects s ON s.id=t.subject_id AND s.owner_id=t.owner_id
           LEFT JOIN topics tp ON tp.id=t.topic_id AND tp.owner_id=t.owner_id
-          WHERE t.owner_id=? AND t.status!='completed' '''+(' AND t.subject_id=?' if subject else ''),
+          WHERE t.owner_id=? AND t.status!='completed' AND NOT (t.task_type='assignment' AND t.planned_minutes=0) '''+(' AND t.subject_id=?' if subject else ''),
           [user['id']]+([subject] if subject else []))
     historical=rows(c,'''SELECT t.task_type,SUM(e.minutes) actual FROM tasks t JOIN time_entries e ON e.task_id=t.id
         WHERE t.owner_id=? AND t.status='completed' GROUP BY t.id''',(user['id'],))
@@ -134,7 +129,7 @@ def plan_for(c,user,subject=None, today=None, all_time=None, limit=3):
           'estimation_source':source,'why':why,
           'destination':destination('ask-studyflow',t['subject_id'],t['topic_id']) if kind=='revision' and t['topic_id'] else destination('study-planner',t['subject_id'],t['id'],'tasks')}))
     # Weak-topic quiz suggestions are candidate activities, not evidence of mastery.
-    topic_map={(x['subject_id'],x['id']):x for x in rows(c,'SELECT * FROM topics WHERE owner_id=?'+(' AND subject_id=?' if subject else ''),[user['id']]+([subject] if subject else []))}
+    topic_map={(x['subject_id'],x['id']):x for x in rows(c,'SELECT * FROM topics WHERE owner_id=? AND archived_at IS NULL'+(' AND subject_id=?' if subject else ''),[user['id']]+([subject] if subject else []))}
     task_topics={(x['subject_id'],x['topic_id']) for x in tasks if x['topic_id']}
     for (sid,tid),w in weak.items():
         if (sid,tid) in task_topics or (sid,tid) not in topic_map or (w['wrong'] or 0)<2:continue
@@ -164,7 +159,7 @@ def dashboard_for(c,user,subject=None):
     today,start,next_week=local_dates(user)
     all_time,filtered_time=time_totals(c,user,subject)
     subjects=rows(c,'''SELECT s.id,s.name,s.code,
-       (SELECT COUNT(*) FROM topics t WHERE t.subject_id=s.id AND t.owner_id=s.owner_id) topic_count,
+       (SELECT COUNT(*) FROM topics t WHERE t.subject_id=s.id AND t.owner_id=s.owner_id AND t.archived_at IS NULL) topic_count,
        (SELECT COUNT(*) FROM documents d WHERE d.subject_id=s.id AND d.owner_id=s.owner_id) material_count
        FROM subjects s WHERE s.owner_id=? ORDER BY CASE WHEN s.code='DM' THEN 0 ELSE 1 END,s.name''',(user['id'],))
     args=[user['id']]+([subject] if subject else [])
@@ -181,13 +176,13 @@ def dashboard_for(c,user,subject=None):
     quiz_events=rows(c,'''SELECT a.subject_id,q.topic_id,a.submitted_at
        FROM quiz_attempts a JOIN quiz_answers ans ON ans.attempt_id=a.id AND ans.owner_id=a.owner_id
        JOIN questions q ON q.id=ans.question_id AND q.owner_id=a.owner_id
-       JOIN topics tp ON tp.id=q.topic_id AND tp.owner_id=a.owner_id AND tp.subject_id=a.subject_id
+       JOIN topics tp ON tp.id=q.topic_id AND tp.owner_id=a.owner_id AND tp.subject_id=a.subject_id AND tp.archived_at IS NULL
        WHERE a.owner_id=? AND a.status IN ('submitted','review_needed') AND a.submitted_at IS NOT NULL'''+(' AND a.subject_id=?' if subject else ''),args)
     for x in quiz_events:
         timestamp=utc_time(x['submitted_at'])
         if timestamp and start<=timestamp.astimezone(tz).date()<next_week:practiced.add((x['subject_id'],x['topic_id']))
     completed_tasks=rows(c,'''SELECT t.subject_id,t.topic_id,t.completed_at FROM tasks t
-       JOIN topics tp ON tp.id=t.topic_id AND tp.owner_id=t.owner_id AND tp.subject_id=t.subject_id
+       JOIN topics tp ON tp.id=t.topic_id AND tp.owner_id=t.owner_id AND tp.subject_id=t.subject_id AND tp.archived_at IS NULL
        WHERE t.owner_id=? AND t.task_type='revision' AND t.status='completed' AND t.completed_at IS NOT NULL'''+(' AND t.subject_id=?' if subject else ''),args)
     for x in completed_tasks:
         timestamp=utc_time(x['completed_at'])
@@ -204,7 +199,7 @@ def dashboard_for(c,user,subject=None):
     weekly=round(sum(r['minutes'] for r in daily))
     attention=[];deadline=[];actions=[]
     tasks=rows(c,'''SELECT t.*,s.name subject_name FROM tasks t JOIN subjects s ON s.id=t.subject_id
-       WHERE t.owner_id=? AND t.status!='completed' '''+(' AND t.subject_id=?' if subject else ''),args)
+       WHERE t.owner_id=? AND t.status!='completed' AND NOT (t.task_type='assignment' AND t.planned_minutes=0) '''+(' AND t.subject_id=?' if subject else ''),args)
     for task in tasks:
         try:due=date.fromisoformat(task['due_date']) if task['due_date'] else None
         except ValueError:due=None
@@ -228,7 +223,7 @@ def dashboard_for(c,user,subject=None):
         total=sub['topic_count']
         mapped=row(c,'''SELECT COUNT(DISTINCT t.id) n FROM topics t JOIN sections se ON se.topic_id=t.id AND se.owner_id=t.owner_id
              JOIN documents d ON d.id=se.document_id AND d.owner_id=t.owner_id AND d.subject_id=t.subject_id
-             WHERE t.owner_id=? AND t.subject_id=? AND d.processing_status IN ('ready','processed') ''',(user['id'],sub['id']))
+             WHERE t.owner_id=? AND t.subject_id=? AND t.archived_at IS NULL AND d.processing_status IN ('ready','processed','text_only_slides') AND NOT EXISTS(SELECT 1 FROM documents newer WHERE newer.document_group_id=d.document_group_id AND newer.version>d.version) ''',(user['id'],sub['id']))
         covered=(mapped or {}).get('n') or 0
         subject_cards.append({**sub,'syllabus_coverage_pct':round(100*covered/total) if total else None,
             'destination':destination('my-subjects',sub['id'],sub['id'])})
@@ -282,13 +277,13 @@ def search_for(c,user,subject,q,limit=10):
             found.append({'type':'subject','id':s['id'],'title':s['name'],'subject_id':s['id'],'subject_name':s['name'],
              'destination':destination('my-subjects',s['id'],s['id'])})
     topics=rows(c,'''SELECT t.id,t.name,t.description,t.subject_id,s.name subject_name FROM topics t JOIN subjects s ON s.id=t.subject_id
-         WHERE t.owner_id=?'''+(' AND t.subject_id=?' if subject else ''),p)
+         WHERE t.owner_id=? AND t.archived_at IS NULL'''+(' AND t.subject_id=?' if subject else ''),p)
     for t in topics:
         if needle.casefold() in (t['name']+' '+t['description']).casefold():
             found.append({'type':'topic','id':t['id'],'title':t['name'],'subject_id':t['subject_id'],'subject_name':t['subject_name'],
               'destination':destination('my-subjects',t['subject_id'],t['id'],'roadmap')})
     docs=rows(c,'''SELECT d.id,d.title,d.subject_id,s.name subject_name FROM documents d JOIN subjects s ON s.id=d.subject_id
-         WHERE d.owner_id=?'''+(' AND d.subject_id=?' if subject else ''),p)
+         WHERE d.owner_id=? AND NOT EXISTS(SELECT 1 FROM documents newer WHERE newer.document_group_id=d.document_group_id AND newer.version>d.version)'''+(' AND d.subject_id=?' if subject else ''),p)
     doc_ids=set()
     for d in docs:
         if needle.casefold() in d['title'].casefold():
@@ -307,7 +302,7 @@ def search_for(c,user,subject,q,limit=10):
               AND se.owner_id=sections_fts.owner_id
           JOIN documents d ON d.id=se.document_id AND d.owner_id=se.owner_id
           JOIN subjects s ON s.id=d.subject_id AND s.owner_id=d.owner_id
-          WHERE sections_fts.owner_id=? AND sections_fts MATCH ?'''+(' AND d.subject_id=?' if subject else '')+' LIMIT 80',
+          WHERE sections_fts.owner_id=? AND sections_fts MATCH ? AND NOT EXISTS(SELECT 1 FROM documents newer WHERE newer.document_group_id=d.document_group_id AND newer.version>d.version)'''+(' AND d.subject_id=?' if subject else '')+' LIMIT 80',
           [user['id'],expression]+([subject] if subject else []))
     for section in sections:
         if section['document_id'] in doc_ids:continue

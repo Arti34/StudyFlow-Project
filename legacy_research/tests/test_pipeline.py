@@ -47,7 +47,8 @@ def test_recommender_methods_and_holdout(demo):
         assert not (set(recommended.resource_id)&model.user_resources[sid])
         assert recommended.score.notna().all()
     ev=evaluate_ranking(demo.resources,demo.interactions,dict(zip(demo.students.student_id,demo.students.course_id)),top_k=5,n_users=8)
-    assert set(ev.algorithm)=={'content','collaborative','popularity','hybrid'}
+    assert set(ev.algorithm)=={'content','collaborative','popularity','hybrid','hybrid_no_content','hybrid_no_collaborative'}
+    assert ev['Precision@5'].between(0,1).all() and ev['NDCG@5'].between(0,1).all()
     assert ev['HitRate@5'].between(0,1).all()
 
 def test_new_user_and_feedback(tmp_path,demo):
@@ -97,12 +98,12 @@ def test_oulad_adapter_join_and_early_window(tmp_path):
         info.append(['AAA','2013J',i,'Fail' if i%3==0 else 'Pass'])
         clicks.extend([['AAA','2013J',i,10,7,1+i],['AAA','2013J',i,11,20,3+i],
                        ['AAA','2013J',i,11,90,100]])
-        sa.append([i,100,70+i])
+        sa.append([i,100,70+i,12])
     pd.DataFrame(info,columns=['code_module','code_presentation','id_student','final_result']).to_csv(p/'studentInfo.csv',index=False)
     pd.DataFrame(clicks,columns=['code_module','code_presentation','id_student','id_site','date','sum_click']).to_csv(p/'studentVle.csv',index=False)
     pd.DataFrame([['AAA','2013J',10,'quiz'],['AAA','2013J',11,'forumng']],columns=['code_module','code_presentation','id_site','activity_type']).to_csv(p/'vle.csv',index=False)
     pd.DataFrame([['AAA','2013J',100,15]],columns=['code_module','code_presentation','id_assessment','date']).to_csv(p/'assessments.csv',index=False)
-    pd.DataFrame(sa,columns=['id_student','id_assessment','score']).to_csv(p/'studentAssessment.csv',index=False)
+    pd.DataFrame(sa,columns=['id_student','id_assessment','score','date_submitted']).to_csv(p/'studentAssessment.csv',index=False)
     b=load_oulad(p,max_students=12,days=56)
     assert len(b.students)==12 and b.source=='REAL OULAD'
     assert b.students.total_clicks.max()<100

@@ -1,0 +1,4351 @@
+student_id,course_id,week,activity_type,clicks
+S0001,Data Mining,1,subpage,1
+S0001,Data Mining,1,url,3
+S0001,Data Mining,1,homepage,5
+S0001,Data Mining,2,page,6
+S0001,Data Mining,2,forumng,1
+S0001,Data Mining,2,url,3
+S0001,Data Mining,2,quiz,2
+S0001,Data Mining,3,oucontent,5
+S0001,Data Mining,3,forumng,2
+S0001,Data Mining,3,homepage,1
+S0001,Data Mining,3,url,5
+S0001,Data Mining,3,subpage,1
+S0001,Data Mining,3,resource,5
+S0001,Data Mining,4,oucontent,2
+S0001,Data Mining,4,url,2
+S0001,Data Mining,4,assign,2
+S0002,Python,1,forumng,6
+S0002,Python,1,page,5
+S0002,Python,1,resource,7
+S0002,Python,1,oucontent,2
+S0002,Python,2,homepage,5
+S0002,Python,2,resource,2
+S0002,Python,2,quiz,5
+S0002,Python,3,homepage,3
+S0002,Python,3,resource,3
+S0002,Python,3,page,5
+S0002,Python,3,oucontent,2
+S0002,Python,3,assign,6
+S0002,Python,4,resource,8
+S0002,Python,4,quiz,4
+S0002,Python,4,url,4
+S0002,Python,4,assign,5
+S0002,Python,4,forumng,1
+S0002,Python,4,subpage,2
+S0003,Machine Learning,1,assign,7
+S0003,Machine Learning,1,homepage,8
+S0003,Machine Learning,1,quiz,9
+S0003,Machine Learning,2,assign,4
+S0003,Machine Learning,2,forumng,1
+S0003,Machine Learning,2,url,5
+S0003,Machine Learning,2,glossary,5
+S0003,Machine Learning,2,resource,4
+S0003,Machine Learning,2,quiz,5
+S0003,Machine Learning,3,url,8
+S0003,Machine Learning,3,oucontent,5
+S0003,Machine Learning,3,homepage,10
+S0003,Machine Learning,3,quiz,8
+S0003,Machine Learning,3,subpage,5
+S0003,Machine Learning,3,page,10
+S0003,Machine Learning,4,homepage,7
+S0003,Machine Learning,4,url,8
+S0003,Machine Learning,4,forumng,5
+S0004,Recommender Systems,1,url,10
+S0004,Recommender Systems,1,forumng,13
+S0004,Recommender Systems,1,assign,8
+S0004,Recommender Systems,2,homepage,12
+S0004,Recommender Systems,2,glossary,11
+S0004,Recommender Systems,2,assign,6
+S0004,Recommender Systems,2,forumng,13
+S0004,Recommender Systems,3,homepage,11
+S0004,Recommender Systems,3,oucontent,11
+S0004,Recommender Systems,3,page,7
+S0004,Recommender Systems,3,forumng,10
+S0004,Recommender Systems,3,quiz,11
+S0004,Recommender Systems,4,quiz,12
+S0004,Recommender Systems,4,glossary,17
+S0004,Recommender Systems,4,oucontent,10
+S0004,Recommender Systems,4,resource,10
+S0005,Data Mining,1,homepage,3
+S0005,Data Mining,1,subpage,6
+S0005,Data Mining,1,url,3
+S0005,Data Mining,1,oucontent,1
+S0005,Data Mining,1,page,1
+S0005,Data Mining,2,oucontent,2
+S0005,Data Mining,2,resource,3
+S0005,Data Mining,2,homepage,1
+S0005,Data Mining,3,glossary,4
+S0005,Data Mining,3,resource,2
+S0005,Data Mining,3,oucontent,3
+S0005,Data Mining,3,forumng,3
+S0005,Data Mining,3,assign,1
+S0005,Data Mining,4,subpage,1
+S0005,Data Mining,4,url,1
+S0005,Data Mining,4,assign,3
+S0005,Data Mining,4,glossary,4
+S0005,Data Mining,4,forumng,1
+S0005,Data Mining,4,oucontent,2
+S0006,Python,1,quiz,8
+S0006,Python,1,assign,9
+S0006,Python,1,homepage,1
+S0006,Python,1,subpage,7
+S0006,Python,2,glossary,2
+S0006,Python,2,page,1
+S0006,Python,2,url,6
+S0006,Python,3,assign,1
+S0006,Python,3,forumng,6
+S0006,Python,3,glossary,4
+S0006,Python,3,url,5
+S0006,Python,3,page,6
+S0006,Python,3,quiz,4
+S0006,Python,4,quiz,7
+S0006,Python,4,oucontent,7
+S0006,Python,4,forumng,3
+S0006,Python,4,url,10
+S0007,Machine Learning,1,assign,1
+S0007,Machine Learning,1,subpage,8
+S0007,Machine Learning,1,oucontent,5
+S0007,Machine Learning,1,glossary,4
+S0007,Machine Learning,1,resource,3
+S0007,Machine Learning,1,quiz,6
+S0007,Machine Learning,2,glossary,11
+S0007,Machine Learning,2,url,3
+S0007,Machine Learning,2,page,2
+S0007,Machine Learning,2,homepage,7
+S0007,Machine Learning,3,forumng,3
+S0007,Machine Learning,3,quiz,7
+S0007,Machine Learning,3,homepage,5
+S0007,Machine Learning,3,assign,11
+S0007,Machine Learning,3,url,7
+S0007,Machine Learning,4,glossary,11
+S0007,Machine Learning,4,resource,6
+S0007,Machine Learning,4,quiz,11
+S0007,Machine Learning,4,subpage,4
+S0008,Recommender Systems,1,quiz,6
+S0008,Recommender Systems,1,glossary,11
+S0008,Recommender Systems,1,subpage,14
+S0008,Recommender Systems,1,homepage,11
+S0008,Recommender Systems,1,forumng,8
+S0008,Recommender Systems,1,assign,14
+S0008,Recommender Systems,2,assign,9
+S0008,Recommender Systems,2,subpage,13
+S0008,Recommender Systems,2,url,17
+S0008,Recommender Systems,3,glossary,7
+S0008,Recommender Systems,3,subpage,10
+S0008,Recommender Systems,3,quiz,14
+S0008,Recommender Systems,3,assign,10
+S0008,Recommender Systems,4,homepage,10
+S0008,Recommender Systems,4,assign,10
+S0008,Recommender Systems,4,resource,6
+S0008,Recommender Systems,4,glossary,17
+S0008,Recommender Systems,4,forumng,17
+S0008,Recommender Systems,4,quiz,11
+S0009,Data Mining,1,assign,3
+S0009,Data Mining,1,subpage,1
+S0009,Data Mining,1,forumng,2
+S0009,Data Mining,1,resource,1
+S0009,Data Mining,1,page,2
+S0009,Data Mining,2,assign,5
+S0009,Data Mining,2,oucontent,3
+S0009,Data Mining,2,homepage,6
+S0009,Data Mining,3,assign,5
+S0009,Data Mining,3,subpage,2
+S0009,Data Mining,3,homepage,1
+S0009,Data Mining,3,oucontent,3
+S0009,Data Mining,4,page,1
+S0009,Data Mining,4,url,1
+S0009,Data Mining,4,subpage,3
+S0009,Data Mining,4,quiz,4
+S0009,Data Mining,4,assign,4
+S0009,Data Mining,4,glossary,5
+S0010,Python,1,page,4
+S0010,Python,1,oucontent,5
+S0010,Python,1,url,3
+S0010,Python,1,glossary,5
+S0010,Python,1,resource,5
+S0010,Python,2,url,7
+S0010,Python,2,homepage,2
+S0010,Python,2,quiz,7
+S0010,Python,2,oucontent,5
+S0010,Python,2,subpage,2
+S0010,Python,3,quiz,4
+S0010,Python,3,assign,5
+S0010,Python,3,forumng,5
+S0010,Python,3,page,3
+S0010,Python,3,url,2
+S0010,Python,4,subpage,6
+S0010,Python,4,forumng,3
+S0010,Python,4,oucontent,5
+S0011,Machine Learning,1,glossary,6
+S0011,Machine Learning,1,forumng,5
+S0011,Machine Learning,1,resource,5
+S0011,Machine Learning,2,oucontent,4
+S0011,Machine Learning,2,quiz,7
+S0011,Machine Learning,2,url,10
+S0011,Machine Learning,2,forumng,5
+S0011,Machine Learning,2,resource,10
+S0011,Machine Learning,2,subpage,7
+S0011,Machine Learning,3,resource,8
+S0011,Machine Learning,3,quiz,4
+S0011,Machine Learning,3,homepage,3
+S0011,Machine Learning,4,quiz,3
+S0011,Machine Learning,4,page,10
+S0011,Machine Learning,4,homepage,9
+S0011,Machine Learning,4,resource,6
+S0012,Recommender Systems,1,glossary,18
+S0012,Recommender Systems,1,assign,12
+S0012,Recommender Systems,1,oucontent,15
+S0012,Recommender Systems,1,quiz,16
+S0012,Recommender Systems,1,url,6
+S0012,Recommender Systems,1,resource,14
+S0012,Recommender Systems,2,oucontent,19
+S0012,Recommender Systems,2,forumng,7
+S0012,Recommender Systems,2,glossary,19
+S0012,Recommender Systems,2,assign,14
+S0012,Recommender Systems,2,homepage,6
+S0012,Recommender Systems,2,page,11
+S0012,Recommender Systems,3,page,10
+S0012,Recommender Systems,3,assign,9
+S0012,Recommender Systems,3,resource,9
+S0012,Recommender Systems,4,page,2
+S0012,Recommender Systems,4,forumng,7
+S0012,Recommender Systems,4,glossary,7
+S0012,Recommender Systems,4,url,6
+S0012,Recommender Systems,4,assign,7
+S0013,Data Mining,1,quiz,2
+S0013,Data Mining,1,page,3
+S0013,Data Mining,1,assign,4
+S0013,Data Mining,1,oucontent,3
+S0013,Data Mining,1,url,4
+S0013,Data Mining,2,subpage,4
+S0013,Data Mining,2,glossary,4
+S0013,Data Mining,2,assign,4
+S0013,Data Mining,3,url,1
+S0013,Data Mining,3,oucontent,2
+S0013,Data Mining,3,glossary,4
+S0013,Data Mining,3,resource,1
+S0013,Data Mining,3,quiz,1
+S0013,Data Mining,3,subpage,2
+S0013,Data Mining,4,assign,3
+S0013,Data Mining,4,homepage,1
+S0013,Data Mining,4,quiz,2
+S0013,Data Mining,4,oucontent,2
+S0013,Data Mining,4,forumng,1
+S0013,Data Mining,4,subpage,2
+S0014,Python,1,forumng,8
+S0014,Python,1,subpage,3
+S0014,Python,1,resource,4
+S0014,Python,1,page,3
+S0014,Python,1,homepage,5
+S0014,Python,2,forumng,5
+S0014,Python,2,subpage,1
+S0014,Python,2,resource,3
+S0014,Python,2,url,4
+S0014,Python,3,page,7
+S0014,Python,3,quiz,4
+S0014,Python,3,resource,3
+S0014,Python,4,assign,4
+S0014,Python,4,quiz,5
+S0014,Python,4,resource,6
+S0015,Machine Learning,1,quiz,11
+S0015,Machine Learning,1,glossary,9
+S0015,Machine Learning,1,page,10
+S0015,Machine Learning,1,forumng,5
+S0015,Machine Learning,1,resource,4
+S0015,Machine Learning,2,resource,6
+S0015,Machine Learning,2,url,11
+S0015,Machine Learning,2,homepage,7
+S0015,Machine Learning,2,glossary,2
+S0015,Machine Learning,3,forumng,11
+S0015,Machine Learning,3,glossary,7
+S0015,Machine Learning,3,assign,6
+S0015,Machine Learning,4,glossary,6
+S0015,Machine Learning,4,quiz,5
+S0015,Machine Learning,4,resource,10
+S0015,Machine Learning,4,url,8
+S0015,Machine Learning,4,subpage,1
+S0015,Machine Learning,4,assign,5
+S0016,Recommender Systems,1,oucontent,13
+S0016,Recommender Systems,1,url,8
+S0016,Recommender Systems,1,quiz,11
+S0016,Recommender Systems,1,subpage,11
+S0016,Recommender Systems,2,glossary,14
+S0016,Recommender Systems,2,oucontent,7
+S0016,Recommender Systems,2,homepage,11
+S0016,Recommender Systems,2,url,8
+S0016,Recommender Systems,2,resource,12
+S0016,Recommender Systems,3,assign,6
+S0016,Recommender Systems,3,subpage,10
+S0016,Recommender Systems,3,page,15
+S0016,Recommender Systems,3,forumng,7
+S0016,Recommender Systems,3,homepage,11
+S0016,Recommender Systems,4,url,8
+S0016,Recommender Systems,4,quiz,9
+S0016,Recommender Systems,4,subpage,3
+S0016,Recommender Systems,4,glossary,12
+S0016,Recommender Systems,4,page,10
+S0016,Recommender Systems,4,assign,11
+S0017,Data Mining,1,url,2
+S0017,Data Mining,1,subpage,1
+S0017,Data Mining,1,homepage,4
+S0017,Data Mining,1,forumng,3
+S0017,Data Mining,1,assign,3
+S0017,Data Mining,1,quiz,2
+S0017,Data Mining,2,glossary,3
+S0017,Data Mining,2,quiz,2
+S0017,Data Mining,2,subpage,3
+S0017,Data Mining,2,homepage,6
+S0017,Data Mining,2,resource,2
+S0017,Data Mining,3,page,1
+S0017,Data Mining,3,assign,2
+S0017,Data Mining,3,subpage,1
+S0017,Data Mining,3,quiz,3
+S0017,Data Mining,4,url,4
+S0017,Data Mining,4,resource,2
+S0017,Data Mining,4,glossary,2
+S0017,Data Mining,4,forumng,1
+S0018,Python,1,glossary,6
+S0018,Python,1,quiz,4
+S0018,Python,1,forumng,1
+S0018,Python,1,url,4
+S0018,Python,1,homepage,5
+S0018,Python,1,assign,4
+S0018,Python,2,glossary,7
+S0018,Python,2,oucontent,4
+S0018,Python,2,quiz,2
+S0018,Python,2,url,2
+S0018,Python,2,subpage,1
+S0018,Python,3,glossary,2
+S0018,Python,3,resource,1
+S0018,Python,3,quiz,10
+S0018,Python,4,subpage,3
+S0018,Python,4,page,4
+S0018,Python,4,forumng,3
+S0018,Python,4,glossary,2
+S0019,Machine Learning,1,resource,7
+S0019,Machine Learning,1,assign,6
+S0019,Machine Learning,1,homepage,4
+S0019,Machine Learning,1,subpage,8
+S0019,Machine Learning,2,homepage,5
+S0019,Machine Learning,2,resource,6
+S0019,Machine Learning,2,oucontent,4
+S0019,Machine Learning,2,page,8
+S0019,Machine Learning,2,subpage,5
+S0019,Machine Learning,3,resource,10
+S0019,Machine Learning,3,quiz,7
+S0019,Machine Learning,3,subpage,7
+S0019,Machine Learning,3,oucontent,6
+S0019,Machine Learning,4,homepage,6
+S0019,Machine Learning,4,page,1
+S0019,Machine Learning,4,forumng,12
+S0019,Machine Learning,4,subpage,4
+S0020,Recommender Systems,1,subpage,8
+S0020,Recommender Systems,1,quiz,14
+S0020,Recommender Systems,1,resource,14
+S0020,Recommender Systems,2,subpage,14
+S0020,Recommender Systems,2,resource,10
+S0020,Recommender Systems,2,oucontent,12
+S0020,Recommender Systems,2,glossary,8
+S0020,Recommender Systems,2,page,9
+S0020,Recommender Systems,3,assign,11
+S0020,Recommender Systems,3,subpage,7
+S0020,Recommender Systems,3,quiz,13
+S0020,Recommender Systems,3,resource,7
+S0020,Recommender Systems,3,oucontent,11
+S0020,Recommender Systems,4,assign,8
+S0020,Recommender Systems,4,quiz,8
+S0020,Recommender Systems,4,page,16
+S0020,Recommender Systems,4,subpage,10
+S0021,Data Mining,1,subpage,3
+S0021,Data Mining,1,homepage,4
+S0021,Data Mining,1,resource,5
+S0021,Data Mining,1,oucontent,4
+S0021,Data Mining,1,glossary,4
+S0021,Data Mining,2,assign,4
+S0021,Data Mining,2,resource,1
+S0021,Data Mining,2,homepage,3
+S0021,Data Mining,3,oucontent,2
+S0021,Data Mining,3,forumng,3
+S0021,Data Mining,3,resource,4
+S0021,Data Mining,3,subpage,2
+S0021,Data Mining,4,url,1
+S0021,Data Mining,4,glossary,5
+S0021,Data Mining,4,subpage,1
+S0021,Data Mining,4,homepage,2
+S0022,Python,1,glossary,4
+S0022,Python,1,assign,5
+S0022,Python,1,resource,2
+S0022,Python,1,oucontent,6
+S0022,Python,2,forumng,7
+S0022,Python,2,subpage,3
+S0022,Python,2,url,1
+S0022,Python,2,homepage,3
+S0022,Python,3,forumng,4
+S0022,Python,3,oucontent,7
+S0022,Python,3,page,4
+S0022,Python,4,glossary,9
+S0022,Python,4,subpage,4
+S0022,Python,4,url,6
+S0022,Python,4,quiz,6
+S0022,Python,4,assign,11
+S0022,Python,4,homepage,3
+S0023,Machine Learning,1,subpage,9
+S0023,Machine Learning,1,homepage,6
+S0023,Machine Learning,1,forumng,9
+S0023,Machine Learning,2,url,4
+S0023,Machine Learning,2,assign,7
+S0023,Machine Learning,2,page,5
+S0023,Machine Learning,2,glossary,7
+S0023,Machine Learning,2,forumng,4
+S0023,Machine Learning,3,quiz,8
+S0023,Machine Learning,3,page,8
+S0023,Machine Learning,3,homepage,6
+S0023,Machine Learning,3,forumng,6
+S0023,Machine Learning,3,glossary,10
+S0023,Machine Learning,3,url,6
+S0023,Machine Learning,4,quiz,2
+S0023,Machine Learning,4,url,7
+S0023,Machine Learning,4,homepage,11
+S0023,Machine Learning,4,assign,6
+S0023,Machine Learning,4,oucontent,5
+S0023,Machine Learning,4,glossary,11
+S0024,Recommender Systems,1,oucontent,5
+S0024,Recommender Systems,1,homepage,8
+S0024,Recommender Systems,1,quiz,7
+S0024,Recommender Systems,1,resource,17
+S0024,Recommender Systems,2,glossary,11
+S0024,Recommender Systems,2,quiz,21
+S0024,Recommender Systems,2,homepage,11
+S0024,Recommender Systems,3,forumng,19
+S0024,Recommender Systems,3,quiz,16
+S0024,Recommender Systems,3,assign,12
+S0024,Recommender Systems,3,resource,10
+S0024,Recommender Systems,3,page,10
+S0024,Recommender Systems,3,oucontent,4
+S0024,Recommender Systems,4,quiz,7
+S0024,Recommender Systems,4,homepage,10
+S0024,Recommender Systems,4,oucontent,5
+S0024,Recommender Systems,4,glossary,6
+S0024,Recommender Systems,4,url,9
+S0025,Data Mining,1,page,2
+S0025,Data Mining,1,quiz,6
+S0025,Data Mining,1,glossary,1
+S0025,Data Mining,1,url,1
+S0025,Data Mining,2,quiz,4
+S0025,Data Mining,2,glossary,2
+S0025,Data Mining,2,url,3
+S0025,Data Mining,2,forumng,2
+S0025,Data Mining,2,oucontent,2
+S0025,Data Mining,3,page,4
+S0025,Data Mining,3,quiz,1
+S0025,Data Mining,3,subpage,4
+S0025,Data Mining,3,resource,1
+S0025,Data Mining,3,forumng,4
+S0025,Data Mining,4,glossary,2
+S0025,Data Mining,4,page,6
+S0025,Data Mining,4,homepage,3
+S0025,Data Mining,4,resource,5
+S0025,Data Mining,4,assign,1
+S0025,Data Mining,4,quiz,2
+S0026,Python,1,subpage,5
+S0026,Python,1,url,8
+S0026,Python,1,resource,2
+S0026,Python,1,forumng,6
+S0026,Python,1,page,4
+S0026,Python,2,subpage,3
+S0026,Python,2,homepage,3
+S0026,Python,2,page,3
+S0026,Python,2,resource,5
+S0026,Python,2,quiz,5
+S0026,Python,3,resource,6
+S0026,Python,3,quiz,1
+S0026,Python,3,homepage,3
+S0026,Python,4,glossary,6
+S0026,Python,4,forumng,2
+S0026,Python,4,page,6
+S0026,Python,4,resource,2
+S0027,Machine Learning,1,glossary,4
+S0027,Machine Learning,1,oucontent,2
+S0027,Machine Learning,1,forumng,7
+S0027,Machine Learning,1,homepage,7
+S0027,Machine Learning,1,quiz,6
+S0027,Machine Learning,2,glossary,7
+S0027,Machine Learning,2,quiz,9
+S0027,Machine Learning,2,url,4
+S0027,Machine Learning,2,forumng,4
+S0027,Machine Learning,3,quiz,11
+S0027,Machine Learning,3,url,3
+S0027,Machine Learning,3,glossary,5
+S0027,Machine Learning,4,assign,7
+S0027,Machine Learning,4,resource,4
+S0027,Machine Learning,4,url,2
+S0027,Machine Learning,4,subpage,7
+S0028,Recommender Systems,1,quiz,15
+S0028,Recommender Systems,1,oucontent,10
+S0028,Recommender Systems,1,page,14
+S0028,Recommender Systems,2,forumng,13
+S0028,Recommender Systems,2,quiz,10
+S0028,Recommender Systems,2,homepage,11
+S0028,Recommender Systems,2,glossary,12
+S0028,Recommender Systems,2,url,8
+S0028,Recommender Systems,3,homepage,12
+S0028,Recommender Systems,3,glossary,10
+S0028,Recommender Systems,3,quiz,6
+S0028,Recommender Systems,3,subpage,9
+S0028,Recommender Systems,3,url,15
+S0028,Recommender Systems,4,quiz,7
+S0028,Recommender Systems,4,resource,10
+S0028,Recommender Systems,4,forumng,6
+S0028,Recommender Systems,4,subpage,20
+S0028,Recommender Systems,4,glossary,4
+S0029,Data Mining,1,url,1
+S0029,Data Mining,1,forumng,5
+S0029,Data Mining,1,quiz,1
+S0029,Data Mining,1,homepage,2
+S0029,Data Mining,2,oucontent,3
+S0029,Data Mining,2,url,5
+S0029,Data Mining,2,resource,1
+S0029,Data Mining,2,homepage,4
+S0029,Data Mining,2,forumng,3
+S0029,Data Mining,3,resource,2
+S0029,Data Mining,3,oucontent,4
+S0029,Data Mining,3,assign,6
+S0029,Data Mining,4,url,2
+S0029,Data Mining,4,page,1
+S0029,Data Mining,4,forumng,2
+S0029,Data Mining,4,quiz,5
+S0029,Data Mining,4,homepage,1
+S0029,Data Mining,4,subpage,5
+S0030,Python,1,assign,1
+S0030,Python,1,quiz,4
+S0030,Python,1,oucontent,5
+S0030,Python,2,glossary,6
+S0030,Python,2,oucontent,7
+S0030,Python,2,quiz,8
+S0030,Python,2,page,3
+S0030,Python,3,quiz,5
+S0030,Python,3,page,6
+S0030,Python,3,url,2
+S0030,Python,3,oucontent,6
+S0030,Python,4,assign,2
+S0030,Python,4,oucontent,7
+S0030,Python,4,forumng,7
+S0030,Python,4,quiz,4
+S0030,Python,4,url,4
+S0031,Machine Learning,1,oucontent,4
+S0031,Machine Learning,1,quiz,7
+S0031,Machine Learning,1,subpage,8
+S0031,Machine Learning,1,page,4
+S0031,Machine Learning,2,page,6
+S0031,Machine Learning,2,oucontent,5
+S0031,Machine Learning,2,url,6
+S0031,Machine Learning,2,subpage,17
+S0031,Machine Learning,3,homepage,10
+S0031,Machine Learning,3,assign,6
+S0031,Machine Learning,3,glossary,5
+S0031,Machine Learning,4,quiz,5
+S0031,Machine Learning,4,oucontent,5
+S0031,Machine Learning,4,glossary,11
+S0031,Machine Learning,4,homepage,9
+S0031,Machine Learning,4,subpage,2
+S0031,Machine Learning,4,assign,6
+S0032,Recommender Systems,1,url,11
+S0032,Recommender Systems,1,forumng,11
+S0032,Recommender Systems,1,homepage,10
+S0032,Recommender Systems,1,oucontent,10
+S0032,Recommender Systems,1,page,8
+S0032,Recommender Systems,2,url,10
+S0032,Recommender Systems,2,glossary,12
+S0032,Recommender Systems,2,homepage,8
+S0032,Recommender Systems,2,subpage,8
+S0032,Recommender Systems,3,assign,5
+S0032,Recommender Systems,3,glossary,9
+S0032,Recommender Systems,3,resource,8
+S0032,Recommender Systems,3,url,8
+S0032,Recommender Systems,3,page,10
+S0032,Recommender Systems,3,oucontent,7
+S0032,Recommender Systems,4,forumng,12
+S0032,Recommender Systems,4,subpage,21
+S0032,Recommender Systems,4,page,16
+S0032,Recommender Systems,4,url,6
+S0032,Recommender Systems,4,assign,10
+S0033,Data Mining,1,resource,2
+S0033,Data Mining,1,oucontent,3
+S0033,Data Mining,1,homepage,3
+S0033,Data Mining,2,assign,1
+S0033,Data Mining,2,homepage,2
+S0033,Data Mining,2,glossary,2
+S0033,Data Mining,3,quiz,2
+S0033,Data Mining,3,assign,2
+S0033,Data Mining,3,page,4
+S0033,Data Mining,3,forumng,3
+S0033,Data Mining,4,glossary,2
+S0033,Data Mining,4,oucontent,1
+S0033,Data Mining,4,page,1
+S0034,Python,1,oucontent,4
+S0034,Python,1,resource,1
+S0034,Python,1,forumng,3
+S0034,Python,1,quiz,5
+S0034,Python,2,homepage,3
+S0034,Python,2,oucontent,2
+S0034,Python,2,forumng,3
+S0034,Python,2,glossary,10
+S0034,Python,2,quiz,4
+S0034,Python,2,resource,6
+S0034,Python,3,resource,9
+S0034,Python,3,oucontent,5
+S0034,Python,3,homepage,5
+S0034,Python,4,homepage,4
+S0034,Python,4,page,4
+S0034,Python,4,resource,4
+S0034,Python,4,url,3
+S0035,Machine Learning,1,assign,10
+S0035,Machine Learning,1,url,9
+S0035,Machine Learning,1,subpage,7
+S0035,Machine Learning,1,page,4
+S0035,Machine Learning,2,forumng,2
+S0035,Machine Learning,2,url,7
+S0035,Machine Learning,2,quiz,5
+S0035,Machine Learning,2,homepage,12
+S0035,Machine Learning,2,subpage,3
+S0035,Machine Learning,2,resource,7
+S0035,Machine Learning,3,subpage,5
+S0035,Machine Learning,3,quiz,5
+S0035,Machine Learning,3,page,6
+S0035,Machine Learning,3,homepage,2
+S0035,Machine Learning,3,forumng,7
+S0035,Machine Learning,4,page,9
+S0035,Machine Learning,4,subpage,5
+S0035,Machine Learning,4,forumng,3
+S0035,Machine Learning,4,url,15
+S0035,Machine Learning,4,resource,4
+S0035,Machine Learning,4,assign,3
+S0036,Recommender Systems,1,subpage,8
+S0036,Recommender Systems,1,forumng,16
+S0036,Recommender Systems,1,assign,14
+S0036,Recommender Systems,1,homepage,14
+S0036,Recommender Systems,2,assign,4
+S0036,Recommender Systems,2,page,14
+S0036,Recommender Systems,2,forumng,10
+S0036,Recommender Systems,2,oucontent,6
+S0036,Recommender Systems,2,url,11
+S0036,Recommender Systems,2,resource,10
+S0036,Recommender Systems,3,quiz,8
+S0036,Recommender Systems,3,subpage,13
+S0036,Recommender Systems,3,oucontent,11
+S0036,Recommender Systems,3,assign,6
+S0036,Recommender Systems,3,forumng,11
+S0036,Recommender Systems,4,page,7
+S0036,Recommender Systems,4,resource,8
+S0036,Recommender Systems,4,assign,10
+S0036,Recommender Systems,4,oucontent,15
+S0036,Recommender Systems,4,quiz,11
+S0036,Recommender Systems,4,forumng,13
+S0037,Data Mining,1,resource,2
+S0037,Data Mining,1,subpage,1
+S0037,Data Mining,1,homepage,2
+S0037,Data Mining,2,resource,1
+S0037,Data Mining,2,oucontent,1
+S0037,Data Mining,2,glossary,4
+S0037,Data Mining,2,url,3
+S0037,Data Mining,3,forumng,2
+S0037,Data Mining,3,url,3
+S0037,Data Mining,3,resource,5
+S0037,Data Mining,3,assign,2
+S0037,Data Mining,4,assign,1
+S0037,Data Mining,4,page,4
+S0037,Data Mining,4,glossary,1
+S0037,Data Mining,4,oucontent,3
+S0037,Data Mining,4,url,5
+S0037,Data Mining,4,homepage,3
+S0038,Python,1,oucontent,4
+S0038,Python,1,assign,7
+S0038,Python,1,glossary,6
+S0038,Python,1,subpage,4
+S0038,Python,1,url,3
+S0038,Python,2,resource,3
+S0038,Python,2,subpage,5
+S0038,Python,2,glossary,5
+S0038,Python,2,oucontent,3
+S0038,Python,3,assign,3
+S0038,Python,3,url,6
+S0038,Python,3,homepage,8
+S0038,Python,3,resource,4
+S0038,Python,3,forumng,8
+S0038,Python,4,forumng,4
+S0038,Python,4,glossary,7
+S0038,Python,4,page,4
+S0038,Python,4,homepage,3
+S0039,Machine Learning,1,page,7
+S0039,Machine Learning,1,assign,3
+S0039,Machine Learning,1,glossary,4
+S0039,Machine Learning,1,homepage,8
+S0039,Machine Learning,1,resource,10
+S0039,Machine Learning,1,forumng,7
+S0039,Machine Learning,2,forumng,7
+S0039,Machine Learning,2,glossary,6
+S0039,Machine Learning,2,resource,9
+S0039,Machine Learning,2,homepage,5
+S0039,Machine Learning,2,quiz,2
+S0039,Machine Learning,2,oucontent,6
+S0039,Machine Learning,3,subpage,9
+S0039,Machine Learning,3,url,3
+S0039,Machine Learning,3,page,2
+S0039,Machine Learning,3,glossary,7
+S0039,Machine Learning,3,quiz,7
+S0039,Machine Learning,4,subpage,6
+S0039,Machine Learning,4,resource,6
+S0039,Machine Learning,4,glossary,6
+S0040,Recommender Systems,1,forumng,9
+S0040,Recommender Systems,1,url,8
+S0040,Recommender Systems,1,assign,12
+S0040,Recommender Systems,2,resource,6
+S0040,Recommender Systems,2,homepage,17
+S0040,Recommender Systems,2,forumng,11
+S0040,Recommender Systems,2,subpage,8
+S0040,Recommender Systems,3,quiz,7
+S0040,Recommender Systems,3,homepage,11
+S0040,Recommender Systems,3,forumng,7
+S0040,Recommender Systems,3,page,11
+S0040,Recommender Systems,3,resource,11
+S0040,Recommender Systems,3,assign,12
+S0040,Recommender Systems,4,subpage,9
+S0040,Recommender Systems,4,homepage,14
+S0040,Recommender Systems,4,resource,12
+S0040,Recommender Systems,4,quiz,8
+S0041,Data Mining,1,resource,6
+S0041,Data Mining,1,subpage,1
+S0041,Data Mining,1,quiz,3
+S0041,Data Mining,2,url,4
+S0041,Data Mining,2,homepage,1
+S0041,Data Mining,2,page,3
+S0041,Data Mining,2,quiz,1
+S0041,Data Mining,3,quiz,4
+S0041,Data Mining,3,homepage,3
+S0041,Data Mining,3,url,2
+S0041,Data Mining,3,glossary,2
+S0041,Data Mining,4,assign,1
+S0041,Data Mining,4,subpage,2
+S0041,Data Mining,4,oucontent,3
+S0041,Data Mining,4,homepage,3
+S0041,Data Mining,4,resource,2
+S0041,Data Mining,4,forumng,1
+S0042,Python,1,assign,5
+S0042,Python,1,subpage,4
+S0042,Python,1,forumng,9
+S0042,Python,2,subpage,6
+S0042,Python,2,homepage,3
+S0042,Python,2,forumng,5
+S0042,Python,2,oucontent,4
+S0042,Python,2,page,3
+S0042,Python,2,glossary,2
+S0042,Python,3,glossary,4
+S0042,Python,3,resource,4
+S0042,Python,3,quiz,4
+S0042,Python,3,page,4
+S0042,Python,3,assign,5
+S0042,Python,4,homepage,4
+S0042,Python,4,assign,4
+S0042,Python,4,page,6
+S0042,Python,4,forumng,4
+S0043,Machine Learning,1,assign,11
+S0043,Machine Learning,1,url,4
+S0043,Machine Learning,1,homepage,1
+S0043,Machine Learning,1,subpage,9
+S0043,Machine Learning,2,homepage,4
+S0043,Machine Learning,2,page,1
+S0043,Machine Learning,2,glossary,4
+S0043,Machine Learning,2,quiz,3
+S0043,Machine Learning,3,homepage,8
+S0043,Machine Learning,3,subpage,4
+S0043,Machine Learning,3,oucontent,3
+S0043,Machine Learning,3,assign,7
+S0043,Machine Learning,3,resource,4
+S0043,Machine Learning,4,assign,1
+S0043,Machine Learning,4,forumng,8
+S0043,Machine Learning,4,url,5
+S0043,Machine Learning,4,oucontent,6
+S0044,Recommender Systems,1,quiz,14
+S0044,Recommender Systems,1,glossary,13
+S0044,Recommender Systems,1,assign,12
+S0044,Recommender Systems,1,subpage,9
+S0044,Recommender Systems,2,oucontent,10
+S0044,Recommender Systems,2,subpage,12
+S0044,Recommender Systems,2,homepage,7
+S0044,Recommender Systems,2,quiz,5
+S0044,Recommender Systems,2,forumng,11
+S0044,Recommender Systems,2,glossary,8
+S0044,Recommender Systems,3,glossary,8
+S0044,Recommender Systems,3,homepage,8
+S0044,Recommender Systems,3,resource,12
+S0044,Recommender Systems,3,forumng,9
+S0044,Recommender Systems,4,forumng,5
+S0044,Recommender Systems,4,glossary,14
+S0044,Recommender Systems,4,page,6
+S0045,Data Mining,1,subpage,6
+S0045,Data Mining,1,assign,3
+S0045,Data Mining,1,homepage,4
+S0045,Data Mining,1,url,3
+S0045,Data Mining,1,quiz,1
+S0045,Data Mining,2,oucontent,2
+S0045,Data Mining,2,url,3
+S0045,Data Mining,2,homepage,1
+S0045,Data Mining,2,subpage,3
+S0045,Data Mining,2,forumng,3
+S0045,Data Mining,3,oucontent,2
+S0045,Data Mining,3,page,2
+S0045,Data Mining,3,resource,1
+S0045,Data Mining,3,assign,2
+S0045,Data Mining,3,subpage,2
+S0045,Data Mining,4,oucontent,2
+S0045,Data Mining,4,forumng,1
+S0045,Data Mining,4,resource,7
+S0045,Data Mining,4,page,3
+S0045,Data Mining,4,url,3
+S0046,Python,1,subpage,2
+S0046,Python,1,assign,2
+S0046,Python,1,page,4
+S0046,Python,2,url,2
+S0046,Python,2,subpage,3
+S0046,Python,2,assign,3
+S0046,Python,3,resource,4
+S0046,Python,3,oucontent,5
+S0046,Python,3,assign,1
+S0046,Python,3,subpage,2
+S0046,Python,3,forumng,5
+S0046,Python,4,oucontent,3
+S0046,Python,4,assign,5
+S0046,Python,4,glossary,6
+S0046,Python,4,homepage,6
+S0046,Python,4,subpage,1
+S0046,Python,4,forumng,8
+S0047,Machine Learning,1,resource,10
+S0047,Machine Learning,1,page,7
+S0047,Machine Learning,1,url,8
+S0047,Machine Learning,1,assign,8
+S0047,Machine Learning,1,subpage,4
+S0047,Machine Learning,1,quiz,6
+S0047,Machine Learning,2,oucontent,6
+S0047,Machine Learning,2,quiz,5
+S0047,Machine Learning,2,subpage,6
+S0047,Machine Learning,2,forumng,5
+S0047,Machine Learning,3,quiz,12
+S0047,Machine Learning,3,forumng,5
+S0047,Machine Learning,3,assign,5
+S0047,Machine Learning,3,page,7
+S0047,Machine Learning,3,oucontent,5
+S0047,Machine Learning,4,url,8
+S0047,Machine Learning,4,assign,3
+S0047,Machine Learning,4,homepage,11
+S0047,Machine Learning,4,page,11
+S0048,Recommender Systems,1,assign,10
+S0048,Recommender Systems,1,glossary,9
+S0048,Recommender Systems,1,oucontent,9
+S0048,Recommender Systems,2,subpage,12
+S0048,Recommender Systems,2,glossary,12
+S0048,Recommender Systems,2,resource,10
+S0048,Recommender Systems,2,url,7
+S0048,Recommender Systems,2,forumng,13
+S0048,Recommender Systems,2,assign,6
+S0048,Recommender Systems,3,homepage,9
+S0048,Recommender Systems,3,oucontent,13
+S0048,Recommender Systems,3,forumng,10
+S0048,Recommender Systems,3,page,10
+S0048,Recommender Systems,3,url,12
+S0048,Recommender Systems,3,subpage,10
+S0048,Recommender Systems,4,glossary,9
+S0048,Recommender Systems,4,resource,7
+S0048,Recommender Systems,4,oucontent,8
+S0049,Data Mining,1,page,2
+S0049,Data Mining,1,homepage,1
+S0049,Data Mining,1,assign,5
+S0049,Data Mining,1,resource,1
+S0049,Data Mining,1,url,2
+S0049,Data Mining,1,forumng,1
+S0049,Data Mining,2,homepage,1
+S0049,Data Mining,2,oucontent,3
+S0049,Data Mining,2,url,1
+S0049,Data Mining,2,glossary,1
+S0049,Data Mining,2,forumng,4
+S0049,Data Mining,3,subpage,1
+S0049,Data Mining,3,quiz,1
+S0049,Data Mining,3,resource,2
+S0049,Data Mining,3,url,4
+S0049,Data Mining,4,forumng,5
+S0049,Data Mining,4,subpage,1
+S0049,Data Mining,4,url,3
+S0049,Data Mining,4,homepage,3
+S0049,Data Mining,4,assign,2
+S0050,Python,1,assign,2
+S0050,Python,1,resource,3
+S0050,Python,1,page,1
+S0050,Python,1,oucontent,5
+S0050,Python,1,homepage,3
+S0050,Python,2,glossary,4
+S0050,Python,2,subpage,4
+S0050,Python,2,assign,5
+S0050,Python,2,oucontent,8
+S0050,Python,2,quiz,2
+S0050,Python,3,oucontent,4
+S0050,Python,3,homepage,2
+S0050,Python,3,subpage,6
+S0050,Python,4,forumng,4
+S0050,Python,4,glossary,4
+S0050,Python,4,subpage,3
+S0050,Python,4,homepage,5
+S0050,Python,4,page,5
+S0051,Machine Learning,1,quiz,5
+S0051,Machine Learning,1,oucontent,4
+S0051,Machine Learning,1,glossary,6
+S0051,Machine Learning,1,url,5
+S0051,Machine Learning,2,glossary,9
+S0051,Machine Learning,2,forumng,6
+S0051,Machine Learning,2,url,2
+S0051,Machine Learning,3,homepage,4
+S0051,Machine Learning,3,quiz,6
+S0051,Machine Learning,3,forumng,5
+S0051,Machine Learning,4,url,9
+S0051,Machine Learning,4,subpage,2
+S0051,Machine Learning,4,glossary,12
+S0051,Machine Learning,4,quiz,8
+S0051,Machine Learning,4,forumng,10
+S0052,Recommender Systems,1,subpage,10
+S0052,Recommender Systems,1,assign,11
+S0052,Recommender Systems,1,oucontent,10
+S0052,Recommender Systems,1,quiz,10
+S0052,Recommender Systems,1,homepage,10
+S0052,Recommender Systems,1,url,15
+S0052,Recommender Systems,2,forumng,14
+S0052,Recommender Systems,2,page,12
+S0052,Recommender Systems,2,quiz,6
+S0052,Recommender Systems,2,homepage,11
+S0052,Recommender Systems,2,oucontent,14
+S0052,Recommender Systems,2,url,9
+S0052,Recommender Systems,3,url,10
+S0052,Recommender Systems,3,subpage,15
+S0052,Recommender Systems,3,glossary,10
+S0052,Recommender Systems,3,page,2
+S0052,Recommender Systems,4,url,7
+S0052,Recommender Systems,4,quiz,13
+S0052,Recommender Systems,4,forumng,13
+S0052,Recommender Systems,4,homepage,9
+S0052,Recommender Systems,4,page,14
+S0052,Recommender Systems,4,resource,6
+S0053,Data Mining,1,page,1
+S0053,Data Mining,1,assign,3
+S0053,Data Mining,1,glossary,3
+S0053,Data Mining,1,homepage,3
+S0053,Data Mining,1,oucontent,1
+S0053,Data Mining,2,oucontent,8
+S0053,Data Mining,2,glossary,2
+S0053,Data Mining,2,subpage,4
+S0053,Data Mining,2,url,1
+S0053,Data Mining,2,page,3
+S0053,Data Mining,2,resource,3
+S0053,Data Mining,3,page,2
+S0053,Data Mining,3,assign,5
+S0053,Data Mining,3,resource,2
+S0053,Data Mining,3,glossary,2
+S0053,Data Mining,4,homepage,3
+S0053,Data Mining,4,glossary,2
+S0053,Data Mining,4,url,1
+S0054,Python,1,forumng,4
+S0054,Python,1,subpage,3
+S0054,Python,1,quiz,4
+S0054,Python,1,assign,7
+S0054,Python,2,resource,4
+S0054,Python,2,forumng,7
+S0054,Python,2,url,8
+S0054,Python,2,homepage,4
+S0054,Python,2,quiz,5
+S0054,Python,2,page,6
+S0054,Python,3,glossary,2
+S0054,Python,3,resource,6
+S0054,Python,3,subpage,4
+S0054,Python,3,page,4
+S0054,Python,4,quiz,6
+S0054,Python,4,glossary,4
+S0054,Python,4,subpage,2
+S0055,Machine Learning,1,oucontent,6
+S0055,Machine Learning,1,quiz,15
+S0055,Machine Learning,1,url,4
+S0055,Machine Learning,1,forumng,10
+S0055,Machine Learning,1,assign,2
+S0055,Machine Learning,1,glossary,4
+S0055,Machine Learning,2,url,5
+S0055,Machine Learning,2,quiz,5
+S0055,Machine Learning,2,glossary,5
+S0055,Machine Learning,2,homepage,7
+S0055,Machine Learning,2,forumng,5
+S0055,Machine Learning,3,homepage,12
+S0055,Machine Learning,3,assign,8
+S0055,Machine Learning,3,forumng,6
+S0055,Machine Learning,3,glossary,7
+S0055,Machine Learning,3,resource,9
+S0055,Machine Learning,4,oucontent,8
+S0055,Machine Learning,4,resource,6
+S0055,Machine Learning,4,subpage,9
+S0056,Recommender Systems,1,forumng,11
+S0056,Recommender Systems,1,glossary,10
+S0056,Recommender Systems,1,subpage,10
+S0056,Recommender Systems,2,assign,7
+S0056,Recommender Systems,2,resource,12
+S0056,Recommender Systems,2,glossary,10
+S0056,Recommender Systems,3,glossary,9
+S0056,Recommender Systems,3,forumng,11
+S0056,Recommender Systems,3,oucontent,12
+S0056,Recommender Systems,3,quiz,9
+S0056,Recommender Systems,4,homepage,12
+S0056,Recommender Systems,4,subpage,14
+S0056,Recommender Systems,4,forumng,8
+S0056,Recommender Systems,4,resource,11
+S0057,Data Mining,1,forumng,1
+S0057,Data Mining,1,oucontent,2
+S0057,Data Mining,1,page,5
+S0057,Data Mining,2,quiz,6
+S0057,Data Mining,2,assign,2
+S0057,Data Mining,2,glossary,5
+S0057,Data Mining,2,page,2
+S0057,Data Mining,2,oucontent,1
+S0057,Data Mining,2,homepage,2
+S0057,Data Mining,3,glossary,4
+S0057,Data Mining,3,url,2
+S0057,Data Mining,3,forumng,2
+S0057,Data Mining,3,resource,1
+S0057,Data Mining,3,oucontent,6
+S0057,Data Mining,3,quiz,3
+S0057,Data Mining,4,subpage,1
+S0057,Data Mining,4,forumng,4
+S0057,Data Mining,4,quiz,4
+S0057,Data Mining,4,resource,6
+S0057,Data Mining,4,homepage,3
+S0058,Python,1,forumng,2
+S0058,Python,1,homepage,8
+S0058,Python,1,url,7
+S0058,Python,1,page,4
+S0058,Python,2,forumng,6
+S0058,Python,2,resource,2
+S0058,Python,2,glossary,9
+S0058,Python,2,subpage,1
+S0058,Python,2,homepage,1
+S0058,Python,2,assign,9
+S0058,Python,3,homepage,4
+S0058,Python,3,url,3
+S0058,Python,3,assign,4
+S0058,Python,4,subpage,4
+S0058,Python,4,forumng,2
+S0058,Python,4,glossary,2
+S0058,Python,4,page,2
+S0058,Python,4,url,5
+S0059,Machine Learning,1,page,9
+S0059,Machine Learning,1,homepage,10
+S0059,Machine Learning,1,oucontent,8
+S0059,Machine Learning,1,assign,2
+S0059,Machine Learning,1,forumng,4
+S0059,Machine Learning,1,quiz,4
+S0059,Machine Learning,2,url,5
+S0059,Machine Learning,2,subpage,10
+S0059,Machine Learning,2,oucontent,6
+S0059,Machine Learning,2,page,10
+S0059,Machine Learning,2,forumng,11
+S0059,Machine Learning,2,homepage,6
+S0059,Machine Learning,3,homepage,2
+S0059,Machine Learning,3,resource,7
+S0059,Machine Learning,3,url,4
+S0059,Machine Learning,4,resource,8
+S0059,Machine Learning,4,glossary,5
+S0059,Machine Learning,4,oucontent,9
+S0059,Machine Learning,4,url,4
+S0059,Machine Learning,4,page,3
+S0060,Recommender Systems,1,homepage,10
+S0060,Recommender Systems,1,forumng,14
+S0060,Recommender Systems,1,assign,10
+S0060,Recommender Systems,1,page,10
+S0060,Recommender Systems,1,quiz,12
+S0060,Recommender Systems,2,resource,8
+S0060,Recommender Systems,2,page,15
+S0060,Recommender Systems,2,glossary,12
+S0060,Recommender Systems,2,homepage,9
+S0060,Recommender Systems,2,assign,11
+S0060,Recommender Systems,2,url,12
+S0060,Recommender Systems,3,glossary,6
+S0060,Recommender Systems,3,quiz,7
+S0060,Recommender Systems,3,homepage,8
+S0060,Recommender Systems,3,page,6
+S0060,Recommender Systems,3,forumng,5
+S0060,Recommender Systems,4,assign,10
+S0060,Recommender Systems,4,quiz,10
+S0060,Recommender Systems,4,url,13
+S0060,Recommender Systems,4,page,9
+S0061,Data Mining,1,oucontent,3
+S0061,Data Mining,1,url,4
+S0061,Data Mining,1,assign,2
+S0061,Data Mining,2,assign,3
+S0061,Data Mining,2,resource,1
+S0061,Data Mining,2,homepage,3
+S0061,Data Mining,2,quiz,2
+S0061,Data Mining,3,subpage,4
+S0061,Data Mining,3,resource,4
+S0061,Data Mining,3,page,4
+S0061,Data Mining,4,glossary,2
+S0061,Data Mining,4,forumng,1
+S0061,Data Mining,4,page,2
+S0062,Python,1,page,6
+S0062,Python,1,glossary,6
+S0062,Python,1,quiz,2
+S0062,Python,1,resource,4
+S0062,Python,1,assign,6
+S0062,Python,2,page,6
+S0062,Python,2,glossary,5
+S0062,Python,2,oucontent,7
+S0062,Python,3,glossary,2
+S0062,Python,3,url,4
+S0062,Python,3,homepage,5
+S0062,Python,3,resource,7
+S0062,Python,4,oucontent,1
+S0062,Python,4,assign,7
+S0062,Python,4,forumng,2
+S0063,Machine Learning,1,url,5
+S0063,Machine Learning,1,resource,6
+S0063,Machine Learning,1,assign,8
+S0063,Machine Learning,1,forumng,1
+S0063,Machine Learning,1,glossary,11
+S0063,Machine Learning,1,oucontent,4
+S0063,Machine Learning,2,page,2
+S0063,Machine Learning,2,forumng,3
+S0063,Machine Learning,2,glossary,7
+S0063,Machine Learning,2,assign,15
+S0063,Machine Learning,2,oucontent,10
+S0063,Machine Learning,3,resource,6
+S0063,Machine Learning,3,assign,5
+S0063,Machine Learning,3,oucontent,4
+S0063,Machine Learning,3,subpage,6
+S0063,Machine Learning,4,resource,5
+S0063,Machine Learning,4,forumng,10
+S0063,Machine Learning,4,homepage,9
+S0063,Machine Learning,4,url,9
+S0063,Machine Learning,4,assign,5
+S0064,Recommender Systems,1,assign,10
+S0064,Recommender Systems,1,glossary,14
+S0064,Recommender Systems,1,forumng,9
+S0064,Recommender Systems,1,oucontent,9
+S0064,Recommender Systems,1,resource,8
+S0064,Recommender Systems,2,assign,9
+S0064,Recommender Systems,2,resource,10
+S0064,Recommender Systems,2,quiz,10
+S0064,Recommender Systems,2,subpage,10
+S0064,Recommender Systems,3,glossary,12
+S0064,Recommender Systems,3,url,8
+S0064,Recommender Systems,3,assign,14
+S0064,Recommender Systems,3,quiz,15
+S0064,Recommender Systems,4,oucontent,8
+S0064,Recommender Systems,4,url,11
+S0064,Recommender Systems,4,forumng,12
+S0064,Recommender Systems,4,page,3
+S0064,Recommender Systems,4,resource,12
+S0065,Data Mining,1,assign,2
+S0065,Data Mining,1,resource,2
+S0065,Data Mining,1,homepage,3
+S0065,Data Mining,1,forumng,2
+S0065,Data Mining,1,page,2
+S0065,Data Mining,2,forumng,3
+S0065,Data Mining,2,subpage,3
+S0065,Data Mining,2,oucontent,4
+S0065,Data Mining,2,url,3
+S0065,Data Mining,3,oucontent,1
+S0065,Data Mining,3,assign,1
+S0065,Data Mining,3,quiz,2
+S0065,Data Mining,3,homepage,3
+S0065,Data Mining,4,resource,3
+S0065,Data Mining,4,subpage,1
+S0065,Data Mining,4,forumng,2
+S0065,Data Mining,4,oucontent,2
+S0065,Data Mining,4,assign,1
+S0065,Data Mining,4,page,1
+S0066,Python,1,page,4
+S0066,Python,1,url,7
+S0066,Python,1,forumng,6
+S0066,Python,1,glossary,7
+S0066,Python,2,homepage,2
+S0066,Python,2,subpage,3
+S0066,Python,2,glossary,3
+S0066,Python,2,page,3
+S0066,Python,2,resource,6
+S0066,Python,3,homepage,4
+S0066,Python,3,subpage,5
+S0066,Python,3,quiz,4
+S0066,Python,3,glossary,3
+S0066,Python,3,resource,11
+S0066,Python,3,assign,8
+S0066,Python,4,quiz,5
+S0066,Python,4,resource,10
+S0066,Python,4,oucontent,5
+S0067,Machine Learning,1,quiz,13
+S0067,Machine Learning,1,forumng,8
+S0067,Machine Learning,1,page,6
+S0067,Machine Learning,1,url,3
+S0067,Machine Learning,1,glossary,6
+S0067,Machine Learning,1,homepage,6
+S0067,Machine Learning,2,glossary,6
+S0067,Machine Learning,2,resource,6
+S0067,Machine Learning,2,assign,8
+S0067,Machine Learning,3,assign,10
+S0067,Machine Learning,3,oucontent,6
+S0067,Machine Learning,3,page,6
+S0067,Machine Learning,4,assign,9
+S0067,Machine Learning,4,homepage,7
+S0067,Machine Learning,4,glossary,9
+S0067,Machine Learning,4,page,4
+S0067,Machine Learning,4,subpage,11
+S0067,Machine Learning,4,quiz,3
+S0068,Recommender Systems,1,resource,12
+S0068,Recommender Systems,1,assign,17
+S0068,Recommender Systems,1,quiz,7
+S0068,Recommender Systems,2,page,10
+S0068,Recommender Systems,2,resource,9
+S0068,Recommender Systems,2,url,9
+S0068,Recommender Systems,2,glossary,6
+S0068,Recommender Systems,2,homepage,4
+S0068,Recommender Systems,3,url,12
+S0068,Recommender Systems,3,oucontent,12
+S0068,Recommender Systems,3,forumng,13
+S0068,Recommender Systems,4,page,16
+S0068,Recommender Systems,4,forumng,7
+S0068,Recommender Systems,4,assign,9
+S0068,Recommender Systems,4,oucontent,12
+S0068,Recommender Systems,4,url,9
+S0069,Data Mining,1,oucontent,2
+S0069,Data Mining,1,forumng,2
+S0069,Data Mining,1,glossary,4
+S0069,Data Mining,2,glossary,3
+S0069,Data Mining,2,quiz,1
+S0069,Data Mining,2,resource,4
+S0069,Data Mining,2,page,2
+S0069,Data Mining,3,assign,1
+S0069,Data Mining,3,forumng,2
+S0069,Data Mining,3,subpage,4
+S0069,Data Mining,3,page,1
+S0069,Data Mining,3,homepage,1
+S0069,Data Mining,3,oucontent,4
+S0069,Data Mining,4,quiz,5
+S0069,Data Mining,4,url,2
+S0069,Data Mining,4,homepage,2
+S0069,Data Mining,4,oucontent,5
+S0069,Data Mining,4,assign,3
+S0069,Data Mining,4,forumng,1
+S0070,Python,1,homepage,8
+S0070,Python,1,page,5
+S0070,Python,1,glossary,7
+S0070,Python,2,assign,7
+S0070,Python,2,quiz,3
+S0070,Python,2,url,5
+S0070,Python,2,forumng,3
+S0070,Python,2,resource,11
+S0070,Python,2,homepage,5
+S0070,Python,3,oucontent,2
+S0070,Python,3,forumng,7
+S0070,Python,3,homepage,6
+S0070,Python,3,quiz,2
+S0070,Python,3,resource,2
+S0070,Python,4,glossary,7
+S0070,Python,4,oucontent,4
+S0070,Python,4,subpage,4
+S0070,Python,4,url,6
+S0071,Machine Learning,1,oucontent,9
+S0071,Machine Learning,1,glossary,12
+S0071,Machine Learning,1,page,4
+S0071,Machine Learning,1,subpage,3
+S0071,Machine Learning,1,homepage,7
+S0071,Machine Learning,1,assign,8
+S0071,Machine Learning,2,page,6
+S0071,Machine Learning,2,forumng,8
+S0071,Machine Learning,2,resource,5
+S0071,Machine Learning,2,quiz,3
+S0071,Machine Learning,2,url,6
+S0071,Machine Learning,2,assign,5
+S0071,Machine Learning,3,forumng,6
+S0071,Machine Learning,3,oucontent,6
+S0071,Machine Learning,3,glossary,8
+S0071,Machine Learning,3,quiz,10
+S0071,Machine Learning,3,url,3
+S0071,Machine Learning,4,homepage,1
+S0071,Machine Learning,4,subpage,5
+S0071,Machine Learning,4,assign,6
+S0072,Recommender Systems,1,quiz,6
+S0072,Recommender Systems,1,homepage,7
+S0072,Recommender Systems,1,assign,9
+S0072,Recommender Systems,1,url,13
+S0072,Recommender Systems,1,glossary,10
+S0072,Recommender Systems,2,assign,7
+S0072,Recommender Systems,2,glossary,11
+S0072,Recommender Systems,2,forumng,13
+S0072,Recommender Systems,2,subpage,12
+S0072,Recommender Systems,3,homepage,6
+S0072,Recommender Systems,3,quiz,7
+S0072,Recommender Systems,3,oucontent,5
+S0072,Recommender Systems,3,assign,12
+S0072,Recommender Systems,3,url,9
+S0072,Recommender Systems,4,homepage,13
+S0072,Recommender Systems,4,assign,7
+S0072,Recommender Systems,4,subpage,7
+S0072,Recommender Systems,4,forumng,8
+S0073,Data Mining,1,glossary,3
+S0073,Data Mining,1,resource,9
+S0073,Data Mining,1,page,5
+S0073,Data Mining,1,quiz,5
+S0073,Data Mining,2,page,1
+S0073,Data Mining,2,glossary,3
+S0073,Data Mining,2,forumng,1
+S0073,Data Mining,2,homepage,2
+S0073,Data Mining,2,assign,6
+S0073,Data Mining,3,oucontent,3
+S0073,Data Mining,3,forumng,2
+S0073,Data Mining,3,homepage,1
+S0073,Data Mining,3,page,1
+S0073,Data Mining,4,homepage,1
+S0073,Data Mining,4,subpage,3
+S0073,Data Mining,4,page,4
+S0073,Data Mining,4,assign,1
+S0073,Data Mining,4,resource,1
+S0073,Data Mining,4,oucontent,2
+S0074,Python,1,homepage,4
+S0074,Python,1,resource,6
+S0074,Python,1,oucontent,6
+S0074,Python,1,page,1
+S0074,Python,2,page,4
+S0074,Python,2,subpage,4
+S0074,Python,2,resource,6
+S0074,Python,3,url,4
+S0074,Python,3,page,6
+S0074,Python,3,homepage,2
+S0074,Python,4,quiz,7
+S0074,Python,4,subpage,3
+S0074,Python,4,glossary,8
+S0074,Python,4,assign,2
+S0075,Machine Learning,1,homepage,7
+S0075,Machine Learning,1,oucontent,4
+S0075,Machine Learning,1,forumng,5
+S0075,Machine Learning,2,quiz,8
+S0075,Machine Learning,2,assign,8
+S0075,Machine Learning,2,forumng,4
+S0075,Machine Learning,2,glossary,4
+S0075,Machine Learning,2,url,7
+S0075,Machine Learning,2,oucontent,7
+S0075,Machine Learning,3,homepage,8
+S0075,Machine Learning,3,oucontent,12
+S0075,Machine Learning,3,resource,6
+S0075,Machine Learning,3,quiz,7
+S0075,Machine Learning,3,url,5
+S0075,Machine Learning,4,oucontent,6
+S0075,Machine Learning,4,quiz,7
+S0075,Machine Learning,4,glossary,3
+S0075,Machine Learning,4,assign,6
+S0075,Machine Learning,4,forumng,10
+S0076,Recommender Systems,1,oucontent,8
+S0076,Recommender Systems,1,assign,12
+S0076,Recommender Systems,1,glossary,9
+S0076,Recommender Systems,1,subpage,13
+S0076,Recommender Systems,1,forumng,15
+S0076,Recommender Systems,2,oucontent,8
+S0076,Recommender Systems,2,quiz,9
+S0076,Recommender Systems,2,resource,10
+S0076,Recommender Systems,3,assign,7
+S0076,Recommender Systems,3,quiz,15
+S0076,Recommender Systems,3,glossary,6
+S0076,Recommender Systems,3,resource,14
+S0076,Recommender Systems,3,url,12
+S0076,Recommender Systems,4,oucontent,16
+S0076,Recommender Systems,4,page,11
+S0076,Recommender Systems,4,url,14
+S0076,Recommender Systems,4,homepage,10
+S0076,Recommender Systems,4,glossary,10
+S0077,Data Mining,1,quiz,3
+S0077,Data Mining,1,page,1
+S0077,Data Mining,1,homepage,2
+S0077,Data Mining,2,quiz,1
+S0077,Data Mining,2,glossary,2
+S0077,Data Mining,2,page,4
+S0077,Data Mining,2,url,3
+S0077,Data Mining,2,assign,1
+S0077,Data Mining,3,oucontent,4
+S0077,Data Mining,3,assign,4
+S0077,Data Mining,3,url,4
+S0077,Data Mining,4,forumng,6
+S0077,Data Mining,4,url,5
+S0077,Data Mining,4,quiz,1
+S0077,Data Mining,4,assign,4
+S0077,Data Mining,4,page,4
+S0078,Python,1,homepage,6
+S0078,Python,1,oucontent,3
+S0078,Python,1,quiz,4
+S0078,Python,1,assign,6
+S0078,Python,2,quiz,5
+S0078,Python,2,assign,5
+S0078,Python,2,subpage,5
+S0078,Python,2,homepage,5
+S0078,Python,3,subpage,3
+S0078,Python,3,oucontent,1
+S0078,Python,3,forumng,7
+S0078,Python,3,assign,9
+S0078,Python,3,glossary,3
+S0078,Python,3,quiz,1
+S0078,Python,4,url,4
+S0078,Python,4,glossary,4
+S0078,Python,4,subpage,5
+S0078,Python,4,oucontent,3
+S0078,Python,4,quiz,3
+S0079,Machine Learning,1,oucontent,6
+S0079,Machine Learning,1,forumng,2
+S0079,Machine Learning,1,page,5
+S0079,Machine Learning,1,quiz,7
+S0079,Machine Learning,1,url,5
+S0079,Machine Learning,1,assign,4
+S0079,Machine Learning,2,homepage,7
+S0079,Machine Learning,2,assign,7
+S0079,Machine Learning,2,page,10
+S0079,Machine Learning,2,oucontent,2
+S0079,Machine Learning,2,quiz,11
+S0079,Machine Learning,2,glossary,5
+S0079,Machine Learning,3,glossary,7
+S0079,Machine Learning,3,assign,7
+S0079,Machine Learning,3,resource,7
+S0079,Machine Learning,3,homepage,12
+S0079,Machine Learning,3,page,5
+S0079,Machine Learning,3,url,3
+S0079,Machine Learning,4,forumng,6
+S0079,Machine Learning,4,url,4
+S0079,Machine Learning,4,quiz,10
+S0080,Recommender Systems,1,glossary,12
+S0080,Recommender Systems,1,forumng,9
+S0080,Recommender Systems,1,page,13
+S0080,Recommender Systems,1,homepage,15
+S0080,Recommender Systems,1,quiz,10
+S0080,Recommender Systems,1,assign,10
+S0080,Recommender Systems,2,page,10
+S0080,Recommender Systems,2,quiz,8
+S0080,Recommender Systems,2,assign,12
+S0080,Recommender Systems,2,glossary,9
+S0080,Recommender Systems,2,url,12
+S0080,Recommender Systems,3,glossary,7
+S0080,Recommender Systems,3,quiz,12
+S0080,Recommender Systems,3,oucontent,10
+S0080,Recommender Systems,3,subpage,7
+S0080,Recommender Systems,4,subpage,3
+S0080,Recommender Systems,4,homepage,11
+S0080,Recommender Systems,4,resource,8
+S0080,Recommender Systems,4,page,9
+S0080,Recommender Systems,4,quiz,11
+S0081,Data Mining,1,forumng,2
+S0081,Data Mining,1,assign,5
+S0081,Data Mining,1,subpage,3
+S0081,Data Mining,1,page,2
+S0081,Data Mining,2,assign,3
+S0081,Data Mining,2,page,1
+S0081,Data Mining,2,oucontent,2
+S0081,Data Mining,2,homepage,1
+S0081,Data Mining,2,subpage,1
+S0081,Data Mining,3,glossary,1
+S0081,Data Mining,3,url,1
+S0081,Data Mining,3,page,1
+S0081,Data Mining,3,quiz,3
+S0081,Data Mining,3,resource,3
+S0081,Data Mining,4,subpage,1
+S0081,Data Mining,4,assign,2
+S0081,Data Mining,4,resource,3
+S0081,Data Mining,4,quiz,3
+S0081,Data Mining,4,glossary,7
+S0082,Python,1,forumng,3
+S0082,Python,1,page,5
+S0082,Python,1,quiz,7
+S0082,Python,2,homepage,1
+S0082,Python,2,assign,6
+S0082,Python,2,subpage,4
+S0082,Python,2,quiz,2
+S0082,Python,2,forumng,5
+S0082,Python,3,url,2
+S0082,Python,3,subpage,1
+S0082,Python,3,homepage,8
+S0082,Python,3,glossary,3
+S0082,Python,3,oucontent,3
+S0082,Python,4,oucontent,4
+S0082,Python,4,glossary,3
+S0082,Python,4,resource,3
+S0082,Python,4,forumng,4
+S0082,Python,4,subpage,3
+S0083,Machine Learning,1,forumng,2
+S0083,Machine Learning,1,oucontent,10
+S0083,Machine Learning,1,glossary,7
+S0083,Machine Learning,1,homepage,6
+S0083,Machine Learning,1,assign,8
+S0083,Machine Learning,1,url,6
+S0083,Machine Learning,2,subpage,8
+S0083,Machine Learning,2,resource,6
+S0083,Machine Learning,2,homepage,3
+S0083,Machine Learning,2,assign,2
+S0083,Machine Learning,2,oucontent,7
+S0083,Machine Learning,2,glossary,3
+S0083,Machine Learning,3,page,2
+S0083,Machine Learning,3,subpage,6
+S0083,Machine Learning,3,resource,7
+S0083,Machine Learning,3,oucontent,8
+S0083,Machine Learning,4,resource,6
+S0083,Machine Learning,4,url,3
+S0083,Machine Learning,4,quiz,5
+S0083,Machine Learning,4,assign,1
+S0083,Machine Learning,4,subpage,10
+S0084,Recommender Systems,1,assign,9
+S0084,Recommender Systems,1,subpage,8
+S0084,Recommender Systems,1,resource,7
+S0084,Recommender Systems,1,page,8
+S0084,Recommender Systems,2,assign,16
+S0084,Recommender Systems,2,page,8
+S0084,Recommender Systems,2,forumng,9
+S0084,Recommender Systems,3,page,4
+S0084,Recommender Systems,3,subpage,8
+S0084,Recommender Systems,3,homepage,10
+S0084,Recommender Systems,4,subpage,7
+S0084,Recommender Systems,4,resource,13
+S0084,Recommender Systems,4,glossary,7
+S0084,Recommender Systems,4,quiz,10
+S0084,Recommender Systems,4,page,8
+S0084,Recommender Systems,4,url,14
+S0085,Data Mining,1,glossary,4
+S0085,Data Mining,1,oucontent,2
+S0085,Data Mining,1,subpage,1
+S0085,Data Mining,2,assign,1
+S0085,Data Mining,2,glossary,4
+S0085,Data Mining,2,resource,3
+S0085,Data Mining,2,quiz,5
+S0085,Data Mining,3,resource,4
+S0085,Data Mining,3,glossary,4
+S0085,Data Mining,3,homepage,1
+S0085,Data Mining,3,oucontent,2
+S0085,Data Mining,4,glossary,1
+S0085,Data Mining,4,oucontent,1
+S0085,Data Mining,4,forumng,4
+S0086,Python,1,oucontent,6
+S0086,Python,1,glossary,5
+S0086,Python,1,page,1
+S0086,Python,1,resource,4
+S0086,Python,1,homepage,2
+S0086,Python,2,glossary,4
+S0086,Python,2,quiz,1
+S0086,Python,2,url,5
+S0086,Python,2,forumng,8
+S0086,Python,3,assign,6
+S0086,Python,3,homepage,4
+S0086,Python,3,resource,4
+S0086,Python,3,forumng,4
+S0086,Python,3,url,3
+S0086,Python,4,assign,3
+S0086,Python,4,oucontent,2
+S0086,Python,4,subpage,8
+S0086,Python,4,quiz,4
+S0087,Machine Learning,1,page,5
+S0087,Machine Learning,1,assign,11
+S0087,Machine Learning,1,subpage,6
+S0087,Machine Learning,1,homepage,8
+S0087,Machine Learning,2,page,10
+S0087,Machine Learning,2,subpage,9
+S0087,Machine Learning,2,oucontent,6
+S0087,Machine Learning,2,resource,8
+S0087,Machine Learning,2,url,7
+S0087,Machine Learning,3,url,9
+S0087,Machine Learning,3,forumng,7
+S0087,Machine Learning,3,glossary,13
+S0087,Machine Learning,3,oucontent,8
+S0087,Machine Learning,4,oucontent,3
+S0087,Machine Learning,4,forumng,4
+S0087,Machine Learning,4,glossary,11
+S0087,Machine Learning,4,url,8
+S0087,Machine Learning,4,quiz,8
+S0088,Recommender Systems,1,assign,2
+S0088,Recommender Systems,1,oucontent,12
+S0088,Recommender Systems,1,forumng,10
+S0088,Recommender Systems,1,homepage,8
+S0088,Recommender Systems,1,url,9
+S0088,Recommender Systems,2,homepage,13
+S0088,Recommender Systems,2,oucontent,10
+S0088,Recommender Systems,2,page,14
+S0088,Recommender Systems,3,quiz,7
+S0088,Recommender Systems,3,glossary,10
+S0088,Recommender Systems,3,resource,15
+S0088,Recommender Systems,3,forumng,12
+S0088,Recommender Systems,4,url,13
+S0088,Recommender Systems,4,resource,8
+S0088,Recommender Systems,4,assign,11
+S0088,Recommender Systems,4,homepage,10
+S0088,Recommender Systems,4,subpage,10
+S0088,Recommender Systems,4,forumng,11
+S0089,Data Mining,1,oucontent,1
+S0089,Data Mining,1,forumng,3
+S0089,Data Mining,1,assign,3
+S0089,Data Mining,1,subpage,2
+S0089,Data Mining,2,page,2
+S0089,Data Mining,2,assign,3
+S0089,Data Mining,2,homepage,4
+S0089,Data Mining,2,url,2
+S0089,Data Mining,2,forumng,1
+S0089,Data Mining,3,homepage,4
+S0089,Data Mining,3,assign,2
+S0089,Data Mining,3,quiz,3
+S0089,Data Mining,4,url,4
+S0089,Data Mining,4,assign,3
+S0089,Data Mining,4,resource,2
+S0090,Python,1,quiz,5
+S0090,Python,1,assign,6
+S0090,Python,1,page,2
+S0090,Python,2,forumng,3
+S0090,Python,2,subpage,9
+S0090,Python,2,url,5
+S0090,Python,2,resource,7
+S0090,Python,2,glossary,4
+S0090,Python,2,oucontent,10
+S0090,Python,3,forumng,8
+S0090,Python,3,oucontent,7
+S0090,Python,3,glossary,7
+S0090,Python,4,homepage,3
+S0090,Python,4,page,5
+S0090,Python,4,url,6
+S0090,Python,4,oucontent,6
+S0091,Machine Learning,1,url,13
+S0091,Machine Learning,1,page,6
+S0091,Machine Learning,1,forumng,5
+S0091,Machine Learning,1,resource,5
+S0091,Machine Learning,1,glossary,9
+S0091,Machine Learning,1,oucontent,6
+S0091,Machine Learning,2,glossary,6
+S0091,Machine Learning,2,assign,6
+S0091,Machine Learning,2,forumng,8
+S0091,Machine Learning,2,resource,5
+S0091,Machine Learning,2,url,8
+S0091,Machine Learning,3,forumng,10
+S0091,Machine Learning,3,glossary,4
+S0091,Machine Learning,3,resource,3
+S0091,Machine Learning,4,oucontent,4
+S0091,Machine Learning,4,glossary,7
+S0091,Machine Learning,4,quiz,12
+S0091,Machine Learning,4,url,4
+S0091,Machine Learning,4,subpage,6
+S0092,Recommender Systems,1,subpage,12
+S0092,Recommender Systems,1,forumng,10
+S0092,Recommender Systems,1,resource,8
+S0092,Recommender Systems,1,url,12
+S0092,Recommender Systems,1,oucontent,13
+S0092,Recommender Systems,1,assign,11
+S0092,Recommender Systems,2,assign,13
+S0092,Recommender Systems,2,subpage,10
+S0092,Recommender Systems,2,page,14
+S0092,Recommender Systems,3,resource,7
+S0092,Recommender Systems,3,glossary,10
+S0092,Recommender Systems,3,quiz,7
+S0092,Recommender Systems,3,homepage,10
+S0092,Recommender Systems,3,oucontent,11
+S0092,Recommender Systems,3,url,4
+S0092,Recommender Systems,4,quiz,18
+S0092,Recommender Systems,4,resource,4
+S0092,Recommender Systems,4,url,6
+S0092,Recommender Systems,4,forumng,9
+S0092,Recommender Systems,4,glossary,5
+S0092,Recommender Systems,4,oucontent,10
+S0093,Data Mining,1,url,1
+S0093,Data Mining,1,quiz,1
+S0093,Data Mining,1,page,1
+S0093,Data Mining,1,assign,2
+S0093,Data Mining,1,forumng,3
+S0093,Data Mining,2,subpage,6
+S0093,Data Mining,2,resource,1
+S0093,Data Mining,2,forumng,2
+S0093,Data Mining,3,url,2
+S0093,Data Mining,3,page,2
+S0093,Data Mining,3,assign,1
+S0093,Data Mining,3,quiz,1
+S0093,Data Mining,3,forumng,2
+S0093,Data Mining,3,resource,1
+S0093,Data Mining,4,url,3
+S0093,Data Mining,4,quiz,1
+S0093,Data Mining,4,assign,2
+S0093,Data Mining,4,page,1
+S0093,Data Mining,4,oucontent,3
+S0093,Data Mining,4,homepage,2
+S0094,Python,1,quiz,3
+S0094,Python,1,homepage,6
+S0094,Python,1,glossary,5
+S0094,Python,1,assign,3
+S0094,Python,2,homepage,6
+S0094,Python,2,assign,4
+S0094,Python,2,subpage,1
+S0094,Python,2,forumng,7
+S0094,Python,3,glossary,1
+S0094,Python,3,resource,6
+S0094,Python,3,assign,5
+S0094,Python,3,url,1
+S0094,Python,3,forumng,1
+S0094,Python,4,glossary,7
+S0094,Python,4,url,1
+S0094,Python,4,homepage,3
+S0094,Python,4,page,8
+S0094,Python,4,subpage,1
+S0094,Python,4,assign,5
+S0095,Machine Learning,1,page,5
+S0095,Machine Learning,1,forumng,7
+S0095,Machine Learning,1,url,5
+S0095,Machine Learning,1,oucontent,9
+S0095,Machine Learning,1,subpage,10
+S0095,Machine Learning,2,url,8
+S0095,Machine Learning,2,glossary,7
+S0095,Machine Learning,2,forumng,6
+S0095,Machine Learning,2,quiz,4
+S0095,Machine Learning,2,resource,5
+S0095,Machine Learning,2,assign,5
+S0095,Machine Learning,3,homepage,7
+S0095,Machine Learning,3,page,10
+S0095,Machine Learning,3,forumng,8
+S0095,Machine Learning,3,subpage,8
+S0095,Machine Learning,3,resource,10
+S0095,Machine Learning,4,glossary,10
+S0095,Machine Learning,4,quiz,9
+S0095,Machine Learning,4,page,6
+S0095,Machine Learning,4,assign,4
+S0095,Machine Learning,4,resource,9
+S0096,Recommender Systems,1,forumng,9
+S0096,Recommender Systems,1,glossary,8
+S0096,Recommender Systems,1,homepage,8
+S0096,Recommender Systems,2,subpage,11
+S0096,Recommender Systems,2,forumng,9
+S0096,Recommender Systems,2,quiz,11
+S0096,Recommender Systems,3,assign,13
+S0096,Recommender Systems,3,quiz,7
+S0096,Recommender Systems,3,homepage,10
+S0096,Recommender Systems,3,resource,12
+S0096,Recommender Systems,3,forumng,1
+S0096,Recommender Systems,3,glossary,9
+S0096,Recommender Systems,4,forumng,11
+S0096,Recommender Systems,4,subpage,12
+S0096,Recommender Systems,4,assign,11
+S0097,Data Mining,1,oucontent,2
+S0097,Data Mining,1,subpage,4
+S0097,Data Mining,1,homepage,3
+S0097,Data Mining,1,glossary,1
+S0097,Data Mining,1,assign,1
+S0097,Data Mining,1,resource,2
+S0097,Data Mining,2,url,5
+S0097,Data Mining,2,assign,2
+S0097,Data Mining,2,subpage,1
+S0097,Data Mining,2,oucontent,1
+S0097,Data Mining,2,page,3
+S0097,Data Mining,3,url,6
+S0097,Data Mining,3,subpage,2
+S0097,Data Mining,3,resource,1
+S0097,Data Mining,4,glossary,1
+S0097,Data Mining,4,subpage,1
+S0097,Data Mining,4,url,5
+S0097,Data Mining,4,assign,2
+S0097,Data Mining,4,quiz,1
+S0098,Python,1,homepage,11
+S0098,Python,1,resource,7
+S0098,Python,1,forumng,9
+S0098,Python,1,assign,3
+S0098,Python,1,url,5
+S0098,Python,1,oucontent,6
+S0098,Python,2,quiz,2
+S0098,Python,2,page,5
+S0098,Python,2,oucontent,3
+S0098,Python,3,page,4
+S0098,Python,3,forumng,2
+S0098,Python,3,url,6
+S0098,Python,4,page,5
+S0098,Python,4,quiz,3
+S0098,Python,4,oucontent,6
+S0099,Machine Learning,1,homepage,9
+S0099,Machine Learning,1,oucontent,7
+S0099,Machine Learning,1,url,7
+S0099,Machine Learning,2,quiz,6
+S0099,Machine Learning,2,forumng,4
+S0099,Machine Learning,2,glossary,12
+S0099,Machine Learning,3,quiz,7
+S0099,Machine Learning,3,subpage,7
+S0099,Machine Learning,3,forumng,4
+S0099,Machine Learning,3,page,5
+S0099,Machine Learning,3,homepage,8
+S0099,Machine Learning,4,subpage,11
+S0099,Machine Learning,4,forumng,5
+S0099,Machine Learning,4,homepage,9
+S0099,Machine Learning,4,url,4
+S0100,Recommender Systems,1,assign,12
+S0100,Recommender Systems,1,url,5
+S0100,Recommender Systems,1,quiz,8
+S0100,Recommender Systems,1,forumng,6
+S0100,Recommender Systems,2,url,13
+S0100,Recommender Systems,2,page,15
+S0100,Recommender Systems,2,subpage,11
+S0100,Recommender Systems,3,glossary,14
+S0100,Recommender Systems,3,oucontent,4
+S0100,Recommender Systems,3,forumng,12
+S0100,Recommender Systems,3,quiz,10
+S0100,Recommender Systems,3,resource,12
+S0100,Recommender Systems,3,page,7
+S0100,Recommender Systems,4,subpage,7
+S0100,Recommender Systems,4,resource,12
+S0100,Recommender Systems,4,oucontent,12
+S0100,Recommender Systems,4,url,10
+S0100,Recommender Systems,4,assign,14
+S0101,Data Mining,1,subpage,1
+S0101,Data Mining,1,oucontent,2
+S0101,Data Mining,1,page,1
+S0101,Data Mining,1,quiz,5
+S0101,Data Mining,2,glossary,5
+S0101,Data Mining,2,page,3
+S0101,Data Mining,2,forumng,1
+S0101,Data Mining,2,subpage,1
+S0101,Data Mining,2,assign,1
+S0101,Data Mining,2,homepage,4
+S0101,Data Mining,3,glossary,3
+S0101,Data Mining,3,subpage,4
+S0101,Data Mining,3,page,3
+S0101,Data Mining,4,resource,3
+S0101,Data Mining,4,glossary,1
+S0101,Data Mining,4,homepage,1
+S0101,Data Mining,4,quiz,5
+S0101,Data Mining,4,page,3
+S0101,Data Mining,4,assign,2
+S0102,Python,1,url,4
+S0102,Python,1,resource,6
+S0102,Python,1,homepage,2
+S0102,Python,1,forumng,4
+S0102,Python,2,url,8
+S0102,Python,2,resource,2
+S0102,Python,2,oucontent,3
+S0102,Python,2,assign,1
+S0102,Python,3,forumng,5
+S0102,Python,3,quiz,1
+S0102,Python,3,homepage,5
+S0102,Python,3,assign,5
+S0102,Python,3,url,6
+S0102,Python,3,resource,4
+S0102,Python,4,assign,3
+S0102,Python,4,subpage,1
+S0102,Python,4,forumng,8
+S0102,Python,4,glossary,6
+S0102,Python,4,homepage,1
+S0102,Python,4,page,6
+S0103,Machine Learning,1,homepage,5
+S0103,Machine Learning,1,glossary,5
+S0103,Machine Learning,1,url,6
+S0103,Machine Learning,2,resource,7
+S0103,Machine Learning,2,glossary,7
+S0103,Machine Learning,2,homepage,4
+S0103,Machine Learning,2,page,8
+S0103,Machine Learning,2,quiz,9
+S0103,Machine Learning,3,quiz,8
+S0103,Machine Learning,3,assign,10
+S0103,Machine Learning,3,forumng,8
+S0103,Machine Learning,3,resource,12
+S0103,Machine Learning,3,subpage,8
+S0103,Machine Learning,3,homepage,9
+S0103,Machine Learning,4,page,5
+S0103,Machine Learning,4,assign,8
+S0103,Machine Learning,4,url,8
+S0103,Machine Learning,4,quiz,6
+S0103,Machine Learning,4,forumng,5
+S0104,Recommender Systems,1,quiz,9
+S0104,Recommender Systems,1,page,8
+S0104,Recommender Systems,1,homepage,5
+S0104,Recommender Systems,1,subpage,14
+S0104,Recommender Systems,1,oucontent,10
+S0104,Recommender Systems,1,resource,16
+S0104,Recommender Systems,2,quiz,9
+S0104,Recommender Systems,2,homepage,15
+S0104,Recommender Systems,2,assign,7
+S0104,Recommender Systems,2,forumng,14
+S0104,Recommender Systems,3,resource,6
+S0104,Recommender Systems,3,page,13
+S0104,Recommender Systems,3,url,8
+S0104,Recommender Systems,3,subpage,9
+S0104,Recommender Systems,3,homepage,11
+S0104,Recommender Systems,4,subpage,6
+S0104,Recommender Systems,4,quiz,8
+S0104,Recommender Systems,4,glossary,3
+S0104,Recommender Systems,4,homepage,13
+S0104,Recommender Systems,4,url,13
+S0104,Recommender Systems,4,oucontent,10
+S0105,Data Mining,1,forumng,5
+S0105,Data Mining,1,url,1
+S0105,Data Mining,1,homepage,4
+S0105,Data Mining,1,oucontent,1
+S0105,Data Mining,1,quiz,1
+S0105,Data Mining,2,homepage,1
+S0105,Data Mining,2,glossary,1
+S0105,Data Mining,2,oucontent,1
+S0105,Data Mining,2,assign,2
+S0105,Data Mining,2,page,5
+S0105,Data Mining,2,subpage,2
+S0105,Data Mining,3,homepage,1
+S0105,Data Mining,3,resource,2
+S0105,Data Mining,3,assign,1
+S0105,Data Mining,3,url,4
+S0105,Data Mining,3,forumng,3
+S0105,Data Mining,4,resource,4
+S0105,Data Mining,4,url,2
+S0105,Data Mining,4,glossary,5
+S0105,Data Mining,4,oucontent,3
+S0105,Data Mining,4,page,2
+S0105,Data Mining,4,quiz,3
+S0106,Python,1,page,5
+S0106,Python,1,assign,3
+S0106,Python,1,homepage,4
+S0106,Python,1,subpage,6
+S0106,Python,1,quiz,6
+S0106,Python,1,resource,4
+S0106,Python,2,page,7
+S0106,Python,2,url,3
+S0106,Python,2,quiz,2
+S0106,Python,2,homepage,3
+S0106,Python,2,glossary,4
+S0106,Python,3,forumng,3
+S0106,Python,3,resource,4
+S0106,Python,3,assign,6
+S0106,Python,4,oucontent,6
+S0106,Python,4,forumng,5
+S0106,Python,4,assign,5
+S0107,Machine Learning,1,url,4
+S0107,Machine Learning,1,quiz,3
+S0107,Machine Learning,1,subpage,8
+S0107,Machine Learning,1,assign,6
+S0107,Machine Learning,2,quiz,8
+S0107,Machine Learning,2,homepage,8
+S0107,Machine Learning,2,glossary,4
+S0107,Machine Learning,2,page,8
+S0107,Machine Learning,2,assign,2
+S0107,Machine Learning,2,forumng,8
+S0107,Machine Learning,3,page,5
+S0107,Machine Learning,3,homepage,6
+S0107,Machine Learning,3,url,5
+S0107,Machine Learning,3,subpage,11
+S0107,Machine Learning,3,quiz,3
+S0107,Machine Learning,3,assign,5
+S0107,Machine Learning,4,forumng,7
+S0107,Machine Learning,4,assign,4
+S0107,Machine Learning,4,resource,9
+S0107,Machine Learning,4,url,2
+S0107,Machine Learning,4,glossary,9
+S0107,Machine Learning,4,quiz,10
+S0108,Recommender Systems,1,assign,6
+S0108,Recommender Systems,1,forumng,8
+S0108,Recommender Systems,1,page,12
+S0108,Recommender Systems,1,resource,15
+S0108,Recommender Systems,2,quiz,11
+S0108,Recommender Systems,2,subpage,9
+S0108,Recommender Systems,2,oucontent,8
+S0108,Recommender Systems,2,forumng,15
+S0108,Recommender Systems,2,url,8
+S0108,Recommender Systems,3,forumng,13
+S0108,Recommender Systems,3,page,12
+S0108,Recommender Systems,3,resource,9
+S0108,Recommender Systems,3,url,10
+S0108,Recommender Systems,4,assign,17
+S0108,Recommender Systems,4,page,6
+S0108,Recommender Systems,4,resource,11
+S0108,Recommender Systems,4,subpage,7
+S0108,Recommender Systems,4,oucontent,8
+S0108,Recommender Systems,4,forumng,13
+S0109,Data Mining,1,homepage,1
+S0109,Data Mining,1,subpage,1
+S0109,Data Mining,1,assign,4
+S0109,Data Mining,1,resource,7
+S0109,Data Mining,1,page,1
+S0109,Data Mining,1,forumng,1
+S0109,Data Mining,2,homepage,3
+S0109,Data Mining,2,oucontent,1
+S0109,Data Mining,2,glossary,5
+S0109,Data Mining,2,forumng,3
+S0109,Data Mining,2,page,1
+S0109,Data Mining,2,resource,2
+S0109,Data Mining,3,assign,1
+S0109,Data Mining,3,oucontent,2
+S0109,Data Mining,3,homepage,2
+S0109,Data Mining,3,resource,3
+S0109,Data Mining,3,url,2
+S0109,Data Mining,3,page,1
+S0109,Data Mining,4,glossary,3
+S0109,Data Mining,4,page,4
+S0109,Data Mining,4,subpage,3
+S0109,Data Mining,4,url,6
+S0109,Data Mining,4,assign,2
+S0109,Data Mining,4,quiz,2
+S0110,Python,1,glossary,3
+S0110,Python,1,resource,3
+S0110,Python,1,subpage,7
+S0110,Python,1,url,4
+S0110,Python,2,glossary,6
+S0110,Python,2,assign,4
+S0110,Python,2,quiz,3
+S0110,Python,3,forumng,5
+S0110,Python,3,resource,6
+S0110,Python,3,subpage,2
+S0110,Python,3,glossary,4
+S0110,Python,3,oucontent,7
+S0110,Python,3,homepage,3
+S0110,Python,4,subpage,3
+S0110,Python,4,quiz,7
+S0110,Python,4,url,4
+S0110,Python,4,glossary,4
+S0111,Machine Learning,1,quiz,7
+S0111,Machine Learning,1,homepage,4
+S0111,Machine Learning,1,oucontent,9
+S0111,Machine Learning,1,subpage,7
+S0111,Machine Learning,1,forumng,8
+S0111,Machine Learning,2,subpage,5
+S0111,Machine Learning,2,url,5
+S0111,Machine Learning,2,oucontent,6
+S0111,Machine Learning,3,url,9
+S0111,Machine Learning,3,oucontent,9
+S0111,Machine Learning,3,page,3
+S0111,Machine Learning,4,glossary,2
+S0111,Machine Learning,4,quiz,4
+S0111,Machine Learning,4,homepage,3
+S0111,Machine Learning,4,page,5
+S0111,Machine Learning,4,resource,4
+S0112,Recommender Systems,1,assign,10
+S0112,Recommender Systems,1,resource,17
+S0112,Recommender Systems,1,homepage,11
+S0112,Recommender Systems,1,oucontent,11
+S0112,Recommender Systems,2,page,11
+S0112,Recommender Systems,2,oucontent,15
+S0112,Recommender Systems,2,url,8
+S0112,Recommender Systems,2,assign,16
+S0112,Recommender Systems,2,homepage,7
+S0112,Recommender Systems,2,quiz,10
+S0112,Recommender Systems,3,oucontent,9
+S0112,Recommender Systems,3,homepage,9
+S0112,Recommender Systems,3,glossary,9
+S0112,Recommender Systems,3,quiz,10
+S0112,Recommender Systems,3,resource,9
+S0112,Recommender Systems,4,glossary,12
+S0112,Recommender Systems,4,quiz,11
+S0112,Recommender Systems,4,homepage,6
+S0112,Recommender Systems,4,oucontent,10
+S0112,Recommender Systems,4,resource,8
+S0113,Data Mining,1,homepage,5
+S0113,Data Mining,1,url,2
+S0113,Data Mining,1,assign,3
+S0113,Data Mining,1,subpage,1
+S0113,Data Mining,1,resource,5
+S0113,Data Mining,2,quiz,2
+S0113,Data Mining,2,page,3
+S0113,Data Mining,2,oucontent,2
+S0113,Data Mining,2,url,1
+S0113,Data Mining,2,forumng,4
+S0113,Data Mining,3,glossary,1
+S0113,Data Mining,3,forumng,3
+S0113,Data Mining,3,oucontent,4
+S0113,Data Mining,3,assign,1
+S0113,Data Mining,3,quiz,3
+S0113,Data Mining,4,oucontent,4
+S0113,Data Mining,4,subpage,4
+S0113,Data Mining,4,url,3
+S0114,Python,1,subpage,3
+S0114,Python,1,oucontent,8
+S0114,Python,1,quiz,9
+S0114,Python,2,url,1
+S0114,Python,2,glossary,4
+S0114,Python,2,page,9
+S0114,Python,2,subpage,8
+S0114,Python,2,assign,3
+S0114,Python,3,assign,9
+S0114,Python,3,quiz,4
+S0114,Python,3,oucontent,4
+S0114,Python,3,page,6
+S0114,Python,4,forumng,10
+S0114,Python,4,page,6
+S0114,Python,4,assign,7
+S0115,Machine Learning,1,oucontent,3
+S0115,Machine Learning,1,quiz,13
+S0115,Machine Learning,1,glossary,5
+S0115,Machine Learning,1,subpage,4
+S0115,Machine Learning,1,resource,7
+S0115,Machine Learning,1,homepage,6
+S0115,Machine Learning,2,assign,8
+S0115,Machine Learning,2,oucontent,2
+S0115,Machine Learning,2,glossary,8
+S0115,Machine Learning,2,homepage,13
+S0115,Machine Learning,3,quiz,8
+S0115,Machine Learning,3,subpage,11
+S0115,Machine Learning,3,page,10
+S0115,Machine Learning,3,forumng,8
+S0115,Machine Learning,4,resource,14
+S0115,Machine Learning,4,quiz,6
+S0115,Machine Learning,4,assign,6
+S0115,Machine Learning,4,page,6
+S0115,Machine Learning,4,oucontent,7
+S0116,Recommender Systems,1,oucontent,11
+S0116,Recommender Systems,1,homepage,5
+S0116,Recommender Systems,1,forumng,11
+S0116,Recommender Systems,1,url,14
+S0116,Recommender Systems,1,subpage,12
+S0116,Recommender Systems,1,assign,7
+S0116,Recommender Systems,2,resource,10
+S0116,Recommender Systems,2,quiz,11
+S0116,Recommender Systems,2,page,9
+S0116,Recommender Systems,2,assign,15
+S0116,Recommender Systems,2,url,11
+S0116,Recommender Systems,3,assign,12
+S0116,Recommender Systems,3,forumng,10
+S0116,Recommender Systems,3,subpage,9
+S0116,Recommender Systems,3,url,7
+S0116,Recommender Systems,3,resource,5
+S0116,Recommender Systems,4,resource,11
+S0116,Recommender Systems,4,glossary,14
+S0116,Recommender Systems,4,subpage,10
+S0117,Data Mining,1,oucontent,2
+S0117,Data Mining,1,forumng,4
+S0117,Data Mining,1,assign,1
+S0117,Data Mining,1,resource,3
+S0117,Data Mining,1,quiz,8
+S0117,Data Mining,1,page,1
+S0117,Data Mining,2,forumng,1
+S0117,Data Mining,2,quiz,1
+S0117,Data Mining,2,assign,3
+S0117,Data Mining,2,glossary,1
+S0117,Data Mining,2,page,5
+S0117,Data Mining,2,url,2
+S0117,Data Mining,3,url,5
+S0117,Data Mining,3,subpage,2
+S0117,Data Mining,3,quiz,1
+S0117,Data Mining,3,resource,1
+S0117,Data Mining,4,oucontent,3
+S0117,Data Mining,4,glossary,1
+S0117,Data Mining,4,homepage,3
+S0117,Data Mining,4,assign,2
+S0117,Data Mining,4,url,3
+S0117,Data Mining,4,quiz,3
+S0118,Python,1,glossary,4
+S0118,Python,1,resource,2
+S0118,Python,1,quiz,1
+S0118,Python,1,subpage,4
+S0118,Python,1,homepage,7
+S0118,Python,1,assign,4
+S0118,Python,2,subpage,4
+S0118,Python,2,page,6
+S0118,Python,2,glossary,9
+S0118,Python,2,quiz,3
+S0118,Python,3,quiz,3
+S0118,Python,3,forumng,4
+S0118,Python,3,oucontent,8
+S0118,Python,3,glossary,2
+S0118,Python,3,subpage,1
+S0118,Python,4,quiz,2
+S0118,Python,4,url,8
+S0118,Python,4,assign,5
+S0118,Python,4,glossary,3
+S0118,Python,4,forumng,3
+S0118,Python,4,oucontent,6
+S0119,Machine Learning,1,resource,2
+S0119,Machine Learning,1,url,5
+S0119,Machine Learning,1,glossary,10
+S0119,Machine Learning,2,homepage,10
+S0119,Machine Learning,2,quiz,7
+S0119,Machine Learning,2,oucontent,6
+S0119,Machine Learning,2,forumng,4
+S0119,Machine Learning,2,page,5
+S0119,Machine Learning,2,assign,6
+S0119,Machine Learning,3,assign,8
+S0119,Machine Learning,3,oucontent,9
+S0119,Machine Learning,3,resource,3
+S0119,Machine Learning,3,subpage,7
+S0119,Machine Learning,3,homepage,5
+S0119,Machine Learning,4,assign,6
+S0119,Machine Learning,4,homepage,13
+S0119,Machine Learning,4,subpage,10
+S0119,Machine Learning,4,quiz,5
+S0120,Recommender Systems,1,subpage,11
+S0120,Recommender Systems,1,oucontent,14
+S0120,Recommender Systems,1,page,12
+S0120,Recommender Systems,1,url,6
+S0120,Recommender Systems,1,forumng,11
+S0120,Recommender Systems,2,page,11
+S0120,Recommender Systems,2,resource,10
+S0120,Recommender Systems,2,homepage,11
+S0120,Recommender Systems,3,quiz,10
+S0120,Recommender Systems,3,assign,9
+S0120,Recommender Systems,3,resource,10
+S0120,Recommender Systems,3,page,14
+S0120,Recommender Systems,3,homepage,10
+S0120,Recommender Systems,3,url,9
+S0120,Recommender Systems,4,page,8
+S0120,Recommender Systems,4,oucontent,3
+S0120,Recommender Systems,4,homepage,9
+S0120,Recommender Systems,4,forumng,11
+S0120,Recommender Systems,4,quiz,6
+S0121,Data Mining,1,subpage,4
+S0121,Data Mining,1,oucontent,4
+S0121,Data Mining,1,url,1
+S0121,Data Mining,2,homepage,5
+S0121,Data Mining,2,glossary,2
+S0121,Data Mining,2,url,1
+S0121,Data Mining,2,forumng,1
+S0121,Data Mining,2,quiz,3
+S0121,Data Mining,3,glossary,2
+S0121,Data Mining,3,homepage,3
+S0121,Data Mining,3,resource,2
+S0121,Data Mining,3,assign,4
+S0121,Data Mining,3,oucontent,1
+S0121,Data Mining,4,forumng,2
+S0121,Data Mining,4,url,2
+S0121,Data Mining,4,subpage,1
+S0122,Python,1,resource,5
+S0122,Python,1,forumng,7
+S0122,Python,1,homepage,4
+S0122,Python,1,subpage,10
+S0122,Python,2,resource,3
+S0122,Python,2,oucontent,3
+S0122,Python,2,assign,4
+S0122,Python,2,page,5
+S0122,Python,2,quiz,2
+S0122,Python,3,assign,7
+S0122,Python,3,subpage,3
+S0122,Python,3,resource,4
+S0122,Python,3,forumng,5
+S0122,Python,3,glossary,12
+S0122,Python,4,url,4
+S0122,Python,4,resource,1
+S0122,Python,4,subpage,7
+S0122,Python,4,page,3
+S0123,Machine Learning,1,resource,6
+S0123,Machine Learning,1,homepage,6
+S0123,Machine Learning,1,forumng,8
+S0123,Machine Learning,1,url,6
+S0123,Machine Learning,2,resource,7
+S0123,Machine Learning,2,oucontent,8
+S0123,Machine Learning,2,glossary,5
+S0123,Machine Learning,2,homepage,6
+S0123,Machine Learning,3,page,4
+S0123,Machine Learning,3,assign,7
+S0123,Machine Learning,3,oucontent,3
+S0123,Machine Learning,4,quiz,7
+S0123,Machine Learning,4,oucontent,9
+S0123,Machine Learning,4,assign,1
+S0123,Machine Learning,4,url,7
+S0123,Machine Learning,4,page,7
+S0123,Machine Learning,4,glossary,12
+S0124,Recommender Systems,1,url,8
+S0124,Recommender Systems,1,oucontent,11
+S0124,Recommender Systems,1,forumng,7
+S0124,Recommender Systems,1,quiz,13
+S0124,Recommender Systems,2,page,9
+S0124,Recommender Systems,2,homepage,5
+S0124,Recommender Systems,2,resource,10
+S0124,Recommender Systems,3,glossary,6
+S0124,Recommender Systems,3,quiz,13
+S0124,Recommender Systems,3,homepage,7
+S0124,Recommender Systems,4,url,8
+S0124,Recommender Systems,4,oucontent,14
+S0124,Recommender Systems,4,forumng,13
+S0125,Data Mining,1,page,3
+S0125,Data Mining,1,subpage,3
+S0125,Data Mining,1,homepage,4
+S0125,Data Mining,1,forumng,3
+S0125,Data Mining,1,url,1
+S0125,Data Mining,1,resource,1
+S0125,Data Mining,2,oucontent,6
+S0125,Data Mining,2,glossary,2
+S0125,Data Mining,2,assign,3
+S0125,Data Mining,2,subpage,1
+S0125,Data Mining,2,resource,3
+S0125,Data Mining,3,page,1
+S0125,Data Mining,3,assign,1
+S0125,Data Mining,3,quiz,3
+S0125,Data Mining,3,forumng,3
+S0125,Data Mining,4,assign,4
+S0125,Data Mining,4,resource,1
+S0125,Data Mining,4,homepage,5
+S0125,Data Mining,4,url,3
+S0125,Data Mining,4,subpage,2
+S0126,Python,1,homepage,5
+S0126,Python,1,oucontent,6
+S0126,Python,1,quiz,3
+S0126,Python,1,url,2
+S0126,Python,1,resource,7
+S0126,Python,1,glossary,2
+S0126,Python,2,page,6
+S0126,Python,2,quiz,6
+S0126,Python,2,url,5
+S0126,Python,3,url,4
+S0126,Python,3,quiz,4
+S0126,Python,3,page,5
+S0126,Python,3,resource,5
+S0126,Python,3,subpage,4
+S0126,Python,3,oucontent,5
+S0126,Python,4,url,7
+S0126,Python,4,oucontent,2
+S0126,Python,4,homepage,8
+S0126,Python,4,glossary,5
+S0126,Python,4,page,3
+S0126,Python,4,quiz,2
+S0127,Machine Learning,1,url,4
+S0127,Machine Learning,1,subpage,6
+S0127,Machine Learning,1,forumng,8
+S0127,Machine Learning,1,homepage,6
+S0127,Machine Learning,2,glossary,7
+S0127,Machine Learning,2,url,2
+S0127,Machine Learning,2,homepage,9
+S0127,Machine Learning,3,assign,12
+S0127,Machine Learning,3,oucontent,5
+S0127,Machine Learning,3,forumng,6
+S0127,Machine Learning,4,resource,5
+S0127,Machine Learning,4,assign,7
+S0127,Machine Learning,4,forumng,9
+S0128,Recommender Systems,1,quiz,6
+S0128,Recommender Systems,1,resource,11
+S0128,Recommender Systems,1,subpage,13
+S0128,Recommender Systems,1,forumng,5
+S0128,Recommender Systems,1,glossary,10
+S0128,Recommender Systems,1,url,10
+S0128,Recommender Systems,2,url,8
+S0128,Recommender Systems,2,assign,12
+S0128,Recommender Systems,2,forumng,9
+S0128,Recommender Systems,2,page,9
+S0128,Recommender Systems,2,subpage,10
+S0128,Recommender Systems,2,quiz,18
+S0128,Recommender Systems,3,assign,11
+S0128,Recommender Systems,3,subpage,10
+S0128,Recommender Systems,3,quiz,10
+S0128,Recommender Systems,3,homepage,10
+S0128,Recommender Systems,4,subpage,12
+S0128,Recommender Systems,4,resource,14
+S0128,Recommender Systems,4,url,3
+S0128,Recommender Systems,4,assign,12
+S0128,Recommender Systems,4,glossary,10
+S0128,Recommender Systems,4,forumng,13
+S0129,Data Mining,1,subpage,1
+S0129,Data Mining,1,resource,4
+S0129,Data Mining,1,oucontent,4
+S0129,Data Mining,1,forumng,6
+S0129,Data Mining,1,url,1
+S0129,Data Mining,2,forumng,2
+S0129,Data Mining,2,glossary,6
+S0129,Data Mining,2,subpage,3
+S0129,Data Mining,2,oucontent,2
+S0129,Data Mining,3,glossary,5
+S0129,Data Mining,3,page,1
+S0129,Data Mining,3,homepage,1
+S0129,Data Mining,4,page,1
+S0129,Data Mining,4,resource,2
+S0129,Data Mining,4,subpage,3
+S0129,Data Mining,4,url,2
+S0130,Python,1,homepage,2
+S0130,Python,1,subpage,4
+S0130,Python,1,glossary,6
+S0130,Python,1,quiz,5
+S0130,Python,1,oucontent,3
+S0130,Python,2,glossary,4
+S0130,Python,2,url,2
+S0130,Python,2,assign,3
+S0130,Python,2,forumng,3
+S0130,Python,2,resource,4
+S0130,Python,3,homepage,4
+S0130,Python,3,subpage,4
+S0130,Python,3,url,5
+S0130,Python,3,glossary,1
+S0130,Python,4,subpage,10
+S0130,Python,4,url,4
+S0130,Python,4,homepage,4
+S0130,Python,4,assign,7
+S0130,Python,4,oucontent,10
+S0131,Machine Learning,1,subpage,3
+S0131,Machine Learning,1,oucontent,5
+S0131,Machine Learning,1,homepage,7
+S0131,Machine Learning,2,resource,9
+S0131,Machine Learning,2,oucontent,7
+S0131,Machine Learning,2,forumng,7
+S0131,Machine Learning,3,homepage,6
+S0131,Machine Learning,3,quiz,5
+S0131,Machine Learning,3,resource,3
+S0131,Machine Learning,3,subpage,9
+S0131,Machine Learning,3,page,2
+S0131,Machine Learning,4,url,5
+S0131,Machine Learning,4,glossary,8
+S0131,Machine Learning,4,assign,6
+S0131,Machine Learning,4,homepage,8
+S0132,Recommender Systems,1,oucontent,15
+S0132,Recommender Systems,1,resource,14
+S0132,Recommender Systems,1,glossary,10
+S0132,Recommender Systems,1,quiz,17
+S0132,Recommender Systems,1,subpage,9
+S0132,Recommender Systems,2,glossary,4
+S0132,Recommender Systems,2,forumng,6
+S0132,Recommender Systems,2,page,13
+S0132,Recommender Systems,2,resource,8
+S0132,Recommender Systems,2,assign,7
+S0132,Recommender Systems,2,oucontent,12
+S0132,Recommender Systems,3,forumng,13
+S0132,Recommender Systems,3,page,10
+S0132,Recommender Systems,3,quiz,12
+S0132,Recommender Systems,3,glossary,10
+S0132,Recommender Systems,4,page,12
+S0132,Recommender Systems,4,oucontent,9
+S0132,Recommender Systems,4,assign,18
+S0132,Recommender Systems,4,url,9
+S0133,Data Mining,1,url,5
+S0133,Data Mining,1,oucontent,2
+S0133,Data Mining,1,subpage,1
+S0133,Data Mining,1,forumng,2
+S0133,Data Mining,2,homepage,3
+S0133,Data Mining,2,glossary,4
+S0133,Data Mining,2,oucontent,4
+S0133,Data Mining,3,subpage,1
+S0133,Data Mining,3,oucontent,3
+S0133,Data Mining,3,page,5
+S0133,Data Mining,3,resource,1
+S0133,Data Mining,4,oucontent,1
+S0133,Data Mining,4,resource,2
+S0133,Data Mining,4,page,5
+S0133,Data Mining,4,forumng,1
+S0134,Python,1,resource,5
+S0134,Python,1,url,3
+S0134,Python,1,page,1
+S0134,Python,1,oucontent,6
+S0134,Python,1,homepage,5
+S0134,Python,1,assign,4
+S0134,Python,2,forumng,6
+S0134,Python,2,glossary,3
+S0134,Python,2,oucontent,6
+S0134,Python,2,subpage,8
+S0134,Python,2,resource,9
+S0134,Python,3,assign,4
+S0134,Python,3,url,4
+S0134,Python,3,oucontent,5
+S0134,Python,4,assign,4
+S0134,Python,4,forumng,4
+S0134,Python,4,homepage,3
+S0134,Python,4,resource,1
+S0134,Python,4,oucontent,5
+S0135,Machine Learning,1,page,7
+S0135,Machine Learning,1,quiz,5
+S0135,Machine Learning,1,oucontent,4
+S0135,Machine Learning,1,forumng,9
+S0135,Machine Learning,1,subpage,7
+S0135,Machine Learning,2,homepage,5
+S0135,Machine Learning,2,subpage,11
+S0135,Machine Learning,2,quiz,2
+S0135,Machine Learning,2,assign,3
+S0135,Machine Learning,2,glossary,2
+S0135,Machine Learning,3,homepage,10
+S0135,Machine Learning,3,subpage,7
+S0135,Machine Learning,3,quiz,6
+S0135,Machine Learning,3,resource,11
+S0135,Machine Learning,3,forumng,9
+S0135,Machine Learning,3,page,8
+S0135,Machine Learning,4,subpage,6
+S0135,Machine Learning,4,quiz,5
+S0135,Machine Learning,4,glossary,5
+S0135,Machine Learning,4,homepage,9
+S0135,Machine Learning,4,forumng,13
+S0136,Recommender Systems,1,oucontent,6
+S0136,Recommender Systems,1,quiz,15
+S0136,Recommender Systems,1,homepage,9
+S0136,Recommender Systems,1,url,14
+S0136,Recommender Systems,1,resource,6
+S0136,Recommender Systems,1,subpage,11
+S0136,Recommender Systems,2,subpage,12
+S0136,Recommender Systems,2,assign,9
+S0136,Recommender Systems,2,forumng,12
+S0136,Recommender Systems,3,page,10
+S0136,Recommender Systems,3,url,12
+S0136,Recommender Systems,3,assign,15
+S0136,Recommender Systems,3,quiz,9
+S0136,Recommender Systems,3,oucontent,16
+S0136,Recommender Systems,4,url,15
+S0136,Recommender Systems,4,oucontent,15
+S0136,Recommender Systems,4,glossary,12
+S0137,Data Mining,1,quiz,1
+S0137,Data Mining,1,oucontent,3
+S0137,Data Mining,1,homepage,2
+S0137,Data Mining,1,subpage,2
+S0137,Data Mining,1,forumng,6
+S0137,Data Mining,1,page,1
+S0137,Data Mining,2,forumng,1
+S0137,Data Mining,2,assign,3
+S0137,Data Mining,2,resource,2
+S0137,Data Mining,3,page,1
+S0137,Data Mining,3,assign,1
+S0137,Data Mining,3,resource,5
+S0137,Data Mining,4,oucontent,2
+S0137,Data Mining,4,forumng,3
+S0137,Data Mining,4,homepage,4
+S0137,Data Mining,4,page,1
+S0138,Python,1,oucontent,6
+S0138,Python,1,forumng,6
+S0138,Python,1,assign,5
+S0138,Python,2,glossary,2
+S0138,Python,2,oucontent,6
+S0138,Python,2,assign,5
+S0138,Python,3,forumng,6
+S0138,Python,3,quiz,1
+S0138,Python,3,subpage,5
+S0138,Python,3,url,5
+S0138,Python,3,homepage,2
+S0138,Python,4,quiz,3
+S0138,Python,4,subpage,3
+S0138,Python,4,page,2
+S0139,Machine Learning,1,page,4
+S0139,Machine Learning,1,resource,8
+S0139,Machine Learning,1,assign,8
+S0139,Machine Learning,1,glossary,3
+S0139,Machine Learning,1,subpage,3
+S0139,Machine Learning,1,oucontent,6
+S0139,Machine Learning,2,url,7
+S0139,Machine Learning,2,assign,9
+S0139,Machine Learning,2,homepage,2
+S0139,Machine Learning,2,resource,7
+S0139,Machine Learning,2,oucontent,7
+S0139,Machine Learning,3,assign,5
+S0139,Machine Learning,3,page,7
+S0139,Machine Learning,3,oucontent,7
+S0139,Machine Learning,4,homepage,10
+S0139,Machine Learning,4,oucontent,6
+S0139,Machine Learning,4,url,6
+S0139,Machine Learning,4,assign,7
+S0139,Machine Learning,4,glossary,5
+S0139,Machine Learning,4,forumng,8
+S0140,Recommender Systems,1,url,9
+S0140,Recommender Systems,1,page,10
+S0140,Recommender Systems,1,assign,12
+S0140,Recommender Systems,1,subpage,8
+S0140,Recommender Systems,1,oucontent,7
+S0140,Recommender Systems,1,resource,14
+S0140,Recommender Systems,2,oucontent,7
+S0140,Recommender Systems,2,quiz,10
+S0140,Recommender Systems,2,assign,8
+S0140,Recommender Systems,2,page,12
+S0140,Recommender Systems,2,forumng,8
+S0140,Recommender Systems,3,url,10
+S0140,Recommender Systems,3,oucontent,6
+S0140,Recommender Systems,3,assign,17
+S0140,Recommender Systems,4,oucontent,15
+S0140,Recommender Systems,4,page,11
+S0140,Recommender Systems,4,forumng,9
+S0140,Recommender Systems,4,assign,11
+S0140,Recommender Systems,4,quiz,9
+S0140,Recommender Systems,4,url,8
+S0141,Data Mining,1,url,3
+S0141,Data Mining,1,quiz,1
+S0141,Data Mining,1,subpage,1
+S0141,Data Mining,1,assign,1
+S0141,Data Mining,1,resource,1
+S0141,Data Mining,1,forumng,4
+S0141,Data Mining,2,page,1
+S0141,Data Mining,2,resource,3
+S0141,Data Mining,2,glossary,1
+S0141,Data Mining,2,oucontent,3
+S0141,Data Mining,3,oucontent,1
+S0141,Data Mining,3,page,1
+S0141,Data Mining,3,glossary,1
+S0141,Data Mining,3,subpage,1
+S0141,Data Mining,3,homepage,3
+S0141,Data Mining,3,assign,6
+S0141,Data Mining,4,page,3
+S0141,Data Mining,4,glossary,5
+S0141,Data Mining,4,oucontent,1
+S0142,Python,1,quiz,3
+S0142,Python,1,forumng,1
+S0142,Python,1,oucontent,3
+S0142,Python,2,homepage,4
+S0142,Python,2,glossary,3
+S0142,Python,2,resource,5
+S0142,Python,2,url,4
+S0142,Python,3,url,4
+S0142,Python,3,assign,3
+S0142,Python,3,homepage,5
+S0142,Python,3,forumng,7
+S0142,Python,3,resource,1
+S0142,Python,3,oucontent,3
+S0142,Python,4,quiz,4
+S0142,Python,4,subpage,4
+S0142,Python,4,assign,5
+S0142,Python,4,homepage,4
+S0143,Machine Learning,1,url,8
+S0143,Machine Learning,1,quiz,5
+S0143,Machine Learning,1,resource,4
+S0143,Machine Learning,2,assign,7
+S0143,Machine Learning,2,homepage,7
+S0143,Machine Learning,2,page,4
+S0143,Machine Learning,2,forumng,6
+S0143,Machine Learning,2,oucontent,7
+S0143,Machine Learning,3,assign,3
+S0143,Machine Learning,3,forumng,4
+S0143,Machine Learning,3,url,8
+S0143,Machine Learning,3,glossary,10
+S0143,Machine Learning,3,quiz,11
+S0143,Machine Learning,3,subpage,7
+S0143,Machine Learning,4,oucontent,4
+S0143,Machine Learning,4,quiz,5
+S0143,Machine Learning,4,resource,9
+S0143,Machine Learning,4,assign,9
+S0143,Machine Learning,4,forumng,2
+S0143,Machine Learning,4,homepage,6
+S0144,Recommender Systems,1,assign,9
+S0144,Recommender Systems,1,glossary,13
+S0144,Recommender Systems,1,subpage,6
+S0144,Recommender Systems,1,quiz,10
+S0144,Recommender Systems,1,forumng,7
+S0144,Recommender Systems,2,assign,13
+S0144,Recommender Systems,2,page,9
+S0144,Recommender Systems,2,quiz,9
+S0144,Recommender Systems,2,oucontent,8
+S0144,Recommender Systems,2,url,13
+S0144,Recommender Systems,3,glossary,9
+S0144,Recommender Systems,3,forumng,8
+S0144,Recommender Systems,3,homepage,11
+S0144,Recommender Systems,3,resource,9
+S0144,Recommender Systems,3,quiz,8
+S0144,Recommender Systems,3,subpage,8
+S0144,Recommender Systems,4,assign,7
+S0144,Recommender Systems,4,glossary,7
+S0144,Recommender Systems,4,oucontent,6
+S0144,Recommender Systems,4,resource,3
+S0144,Recommender Systems,4,quiz,6
+S0144,Recommender Systems,4,page,9
+S0145,Data Mining,1,page,4
+S0145,Data Mining,1,resource,3
+S0145,Data Mining,1,homepage,1
+S0145,Data Mining,1,subpage,2
+S0145,Data Mining,2,oucontent,4
+S0145,Data Mining,2,url,1
+S0145,Data Mining,2,glossary,1
+S0145,Data Mining,2,page,2
+S0145,Data Mining,3,resource,2
+S0145,Data Mining,3,homepage,3
+S0145,Data Mining,3,subpage,4
+S0145,Data Mining,4,assign,2
+S0145,Data Mining,4,homepage,1
+S0145,Data Mining,4,url,2
+S0145,Data Mining,4,forumng,2
+S0146,Python,1,homepage,1
+S0146,Python,1,url,9
+S0146,Python,1,page,4
+S0146,Python,1,oucontent,9
+S0146,Python,2,oucontent,3
+S0146,Python,2,forumng,4
+S0146,Python,2,resource,5
+S0146,Python,3,assign,7
+S0146,Python,3,subpage,6
+S0146,Python,3,homepage,9
+S0146,Python,3,page,6
+S0146,Python,3,oucontent,3
+S0146,Python,3,glossary,3
+S0146,Python,4,subpage,7
+S0146,Python,4,homepage,4
+S0146,Python,4,quiz,4
+S0146,Python,4,glossary,8
+S0146,Python,4,assign,6
+S0146,Python,4,forumng,1
+S0147,Machine Learning,1,forumng,5
+S0147,Machine Learning,1,subpage,8
+S0147,Machine Learning,1,oucontent,11
+S0147,Machine Learning,1,homepage,8
+S0147,Machine Learning,2,page,5
+S0147,Machine Learning,2,url,8
+S0147,Machine Learning,2,assign,6
+S0147,Machine Learning,2,forumng,7
+S0147,Machine Learning,2,quiz,2
+S0147,Machine Learning,3,quiz,8
+S0147,Machine Learning,3,homepage,5
+S0147,Machine Learning,3,glossary,11
+S0147,Machine Learning,3,oucontent,10
+S0147,Machine Learning,3,url,9
+S0147,Machine Learning,4,homepage,5
+S0147,Machine Learning,4,forumng,3
+S0147,Machine Learning,4,url,4
+S0148,Recommender Systems,1,url,5
+S0148,Recommender Systems,1,glossary,12
+S0148,Recommender Systems,1,oucontent,12
+S0148,Recommender Systems,1,page,9
+S0148,Recommender Systems,1,assign,10
+S0148,Recommender Systems,1,forumng,10
+S0148,Recommender Systems,2,quiz,16
+S0148,Recommender Systems,2,assign,8
+S0148,Recommender Systems,2,page,11
+S0148,Recommender Systems,2,url,14
+S0148,Recommender Systems,3,url,13
+S0148,Recommender Systems,3,glossary,10
+S0148,Recommender Systems,3,resource,12
+S0148,Recommender Systems,3,oucontent,10
+S0148,Recommender Systems,3,subpage,12
+S0148,Recommender Systems,4,url,8
+S0148,Recommender Systems,4,assign,7
+S0148,Recommender Systems,4,quiz,5
+S0148,Recommender Systems,4,page,17
+S0148,Recommender Systems,4,subpage,13
+S0149,Data Mining,1,quiz,1
+S0149,Data Mining,1,page,1
+S0149,Data Mining,1,resource,2
+S0149,Data Mining,1,homepage,4
+S0149,Data Mining,2,url,1
+S0149,Data Mining,2,page,3
+S0149,Data Mining,2,oucontent,4
+S0149,Data Mining,2,resource,3
+S0149,Data Mining,2,subpage,3
+S0149,Data Mining,3,url,2
+S0149,Data Mining,3,quiz,1
+S0149,Data Mining,3,forumng,1
+S0149,Data Mining,3,resource,1
+S0149,Data Mining,4,url,2
+S0149,Data Mining,4,forumng,2
+S0149,Data Mining,4,resource,2
+S0149,Data Mining,4,glossary,5
+S0149,Data Mining,4,subpage,1
+S0150,Python,1,subpage,6
+S0150,Python,1,quiz,1
+S0150,Python,1,homepage,5
+S0150,Python,2,homepage,10
+S0150,Python,2,glossary,4
+S0150,Python,2,oucontent,3
+S0150,Python,2,resource,3
+S0150,Python,3,page,8
+S0150,Python,3,quiz,5
+S0150,Python,3,homepage,7
+S0150,Python,4,forumng,6
+S0150,Python,4,subpage,4
+S0150,Python,4,assign,4
+S0150,Python,4,url,5
+S0150,Python,4,homepage,7
+S0151,Machine Learning,1,page,6
+S0151,Machine Learning,1,forumng,11
+S0151,Machine Learning,1,quiz,8
+S0151,Machine Learning,2,subpage,11
+S0151,Machine Learning,2,glossary,6
+S0151,Machine Learning,2,homepage,4
+S0151,Machine Learning,3,forumng,4
+S0151,Machine Learning,3,quiz,5
+S0151,Machine Learning,3,url,7
+S0151,Machine Learning,4,subpage,3
+S0151,Machine Learning,4,glossary,4
+S0151,Machine Learning,4,url,6
+S0151,Machine Learning,4,resource,8
+S0152,Recommender Systems,1,forumng,12
+S0152,Recommender Systems,1,subpage,10
+S0152,Recommender Systems,1,url,14
+S0152,Recommender Systems,2,glossary,8
+S0152,Recommender Systems,2,assign,18
+S0152,Recommender Systems,2,url,11
+S0152,Recommender Systems,3,subpage,10
+S0152,Recommender Systems,3,url,7
+S0152,Recommender Systems,3,page,12
+S0152,Recommender Systems,3,homepage,3
+S0152,Recommender Systems,3,glossary,8
+S0152,Recommender Systems,4,assign,9
+S0152,Recommender Systems,4,page,11
+S0152,Recommender Systems,4,resource,17
+S0152,Recommender Systems,4,oucontent,5
+S0152,Recommender Systems,4,homepage,11
+S0153,Data Mining,1,assign,1
+S0153,Data Mining,1,page,2
+S0153,Data Mining,1,glossary,1
+S0153,Data Mining,2,glossary,3
+S0153,Data Mining,2,url,4
+S0153,Data Mining,2,forumng,1
+S0153,Data Mining,2,assign,2
+S0153,Data Mining,2,oucontent,2
+S0153,Data Mining,3,resource,4
+S0153,Data Mining,3,glossary,2
+S0153,Data Mining,3,homepage,2
+S0153,Data Mining,3,forumng,1
+S0153,Data Mining,4,oucontent,1
+S0153,Data Mining,4,homepage,1
+S0153,Data Mining,4,glossary,6
+S0153,Data Mining,4,quiz,2
+S0153,Data Mining,4,url,2
+S0154,Python,1,homepage,5
+S0154,Python,1,quiz,7
+S0154,Python,1,subpage,2
+S0154,Python,1,url,4
+S0154,Python,1,forumng,5
+S0154,Python,1,page,7
+S0154,Python,2,quiz,3
+S0154,Python,2,assign,2
+S0154,Python,2,resource,1
+S0154,Python,2,url,4
+S0154,Python,2,page,3
+S0154,Python,3,forumng,3
+S0154,Python,3,homepage,8
+S0154,Python,3,quiz,6
+S0154,Python,3,assign,3
+S0154,Python,3,oucontent,5
+S0154,Python,3,page,2
+S0154,Python,4,page,7
+S0154,Python,4,subpage,5
+S0154,Python,4,forumng,4
+S0154,Python,4,assign,7
+S0154,Python,4,url,4
+S0155,Machine Learning,1,homepage,1
+S0155,Machine Learning,1,forumng,5
+S0155,Machine Learning,1,quiz,10
+S0155,Machine Learning,1,assign,7
+S0155,Machine Learning,1,subpage,7
+S0155,Machine Learning,2,resource,6
+S0155,Machine Learning,2,assign,11
+S0155,Machine Learning,2,quiz,7
+S0155,Machine Learning,2,page,5
+S0155,Machine Learning,2,forumng,9
+S0155,Machine Learning,3,url,5
+S0155,Machine Learning,3,quiz,5
+S0155,Machine Learning,3,assign,9
+S0155,Machine Learning,3,page,5
+S0155,Machine Learning,3,glossary,2
+S0155,Machine Learning,4,subpage,5
+S0155,Machine Learning,4,url,4
+S0155,Machine Learning,4,oucontent,5
+S0156,Recommender Systems,1,page,14
+S0156,Recommender Systems,1,glossary,6
+S0156,Recommender Systems,1,url,14
+S0156,Recommender Systems,1,assign,15
+S0156,Recommender Systems,1,oucontent,13
+S0156,Recommender Systems,1,quiz,10
+S0156,Recommender Systems,2,glossary,10
+S0156,Recommender Systems,2,assign,10
+S0156,Recommender Systems,2,resource,10
+S0156,Recommender Systems,2,homepage,12
+S0156,Recommender Systems,3,subpage,13
+S0156,Recommender Systems,3,glossary,11
+S0156,Recommender Systems,3,resource,7
+S0156,Recommender Systems,3,assign,12
+S0156,Recommender Systems,3,quiz,16
+S0156,Recommender Systems,4,page,13
+S0156,Recommender Systems,4,forumng,13
+S0156,Recommender Systems,4,glossary,8
+S0156,Recommender Systems,4,resource,9
+S0156,Recommender Systems,4,url,13
+S0156,Recommender Systems,4,homepage,10
+S0157,Data Mining,1,glossary,1
+S0157,Data Mining,1,forumng,2
+S0157,Data Mining,1,oucontent,2
+S0157,Data Mining,1,subpage,2
+S0157,Data Mining,1,homepage,3
+S0157,Data Mining,1,page,3
+S0157,Data Mining,2,url,1
+S0157,Data Mining,2,forumng,1
+S0157,Data Mining,2,page,1
+S0157,Data Mining,2,glossary,2
+S0157,Data Mining,3,page,3
+S0157,Data Mining,3,url,3
+S0157,Data Mining,3,forumng,1
+S0157,Data Mining,3,assign,1
+S0157,Data Mining,3,homepage,2
+S0157,Data Mining,4,homepage,7
+S0157,Data Mining,4,subpage,2
+S0157,Data Mining,4,glossary,1
+S0157,Data Mining,4,resource,3
+S0157,Data Mining,4,forumng,2
+S0158,Python,1,glossary,7
+S0158,Python,1,subpage,3
+S0158,Python,1,resource,3
+S0158,Python,1,page,1
+S0158,Python,1,forumng,6
+S0158,Python,2,oucontent,9
+S0158,Python,2,forumng,3
+S0158,Python,2,url,5
+S0158,Python,2,quiz,3
+S0158,Python,2,page,4
+S0158,Python,2,glossary,8
+S0158,Python,3,subpage,4
+S0158,Python,3,oucontent,8
+S0158,Python,3,quiz,5
+S0158,Python,3,url,5
+S0158,Python,3,homepage,1
+S0158,Python,4,url,5
+S0158,Python,4,oucontent,6
+S0158,Python,4,quiz,3
+S0158,Python,4,homepage,7
+S0158,Python,4,page,3
+S0158,Python,4,assign,4
+S0159,Machine Learning,1,subpage,6
+S0159,Machine Learning,1,assign,2
+S0159,Machine Learning,1,url,5
+S0159,Machine Learning,2,quiz,8
+S0159,Machine Learning,2,resource,5
+S0159,Machine Learning,2,url,6
+S0159,Machine Learning,2,homepage,4
+S0159,Machine Learning,2,subpage,3
+S0159,Machine Learning,2,page,3
+S0159,Machine Learning,3,page,9
+S0159,Machine Learning,3,forumng,5
+S0159,Machine Learning,3,glossary,5
+S0159,Machine Learning,3,url,8
+S0159,Machine Learning,4,page,7
+S0159,Machine Learning,4,url,9
+S0159,Machine Learning,4,subpage,1
+S0159,Machine Learning,4,resource,12
+S0159,Machine Learning,4,glossary,5
+S0159,Machine Learning,4,assign,4
+S0160,Recommender Systems,1,page,15
+S0160,Recommender Systems,1,homepage,12
+S0160,Recommender Systems,1,forumng,11
+S0160,Recommender Systems,1,url,11
+S0160,Recommender Systems,2,page,9
+S0160,Recommender Systems,2,oucontent,10
+S0160,Recommender Systems,2,glossary,6
+S0160,Recommender Systems,2,quiz,12
+S0160,Recommender Systems,3,subpage,11
+S0160,Recommender Systems,3,glossary,12
+S0160,Recommender Systems,3,oucontent,4
+S0160,Recommender Systems,4,assign,9
+S0160,Recommender Systems,4,url,11
+S0160,Recommender Systems,4,forumng,6
+S0160,Recommender Systems,4,subpage,18
+S0160,Recommender Systems,4,resource,10
+S0161,Data Mining,1,quiz,2
+S0161,Data Mining,1,homepage,1
+S0161,Data Mining,1,glossary,3
+S0161,Data Mining,1,forumng,1
+S0161,Data Mining,1,url,3
+S0161,Data Mining,1,oucontent,5
+S0161,Data Mining,2,subpage,2
+S0161,Data Mining,2,page,1
+S0161,Data Mining,2,forumng,1
+S0161,Data Mining,2,quiz,3
+S0161,Data Mining,2,resource,1
+S0161,Data Mining,3,assign,3
+S0161,Data Mining,3,resource,3
+S0161,Data Mining,3,subpage,2
+S0161,Data Mining,3,oucontent,3
+S0161,Data Mining,3,glossary,2
+S0161,Data Mining,4,forumng,1
+S0161,Data Mining,4,subpage,1
+S0161,Data Mining,4,oucontent,4
+S0161,Data Mining,4,glossary,1
+S0161,Data Mining,4,page,4
+S0162,Python,1,oucontent,6
+S0162,Python,1,page,5
+S0162,Python,1,resource,7
+S0162,Python,1,quiz,4
+S0162,Python,1,assign,3
+S0162,Python,1,homepage,3
+S0162,Python,2,assign,7
+S0162,Python,2,subpage,4
+S0162,Python,2,resource,6
+S0162,Python,2,homepage,5
+S0162,Python,3,subpage,3
+S0162,Python,3,forumng,6
+S0162,Python,3,quiz,4
+S0162,Python,3,homepage,4
+S0162,Python,3,glossary,2
+S0162,Python,4,url,5
+S0162,Python,4,resource,3
+S0162,Python,4,homepage,5
+S0162,Python,4,oucontent,7
+S0162,Python,4,page,4
+S0162,Python,4,forumng,8
+S0163,Machine Learning,1,glossary,8
+S0163,Machine Learning,1,oucontent,6
+S0163,Machine Learning,1,subpage,7
+S0163,Machine Learning,1,page,5
+S0163,Machine Learning,2,subpage,5
+S0163,Machine Learning,2,homepage,7
+S0163,Machine Learning,2,assign,1
+S0163,Machine Learning,3,subpage,5
+S0163,Machine Learning,3,homepage,5
+S0163,Machine Learning,3,url,8
+S0163,Machine Learning,4,oucontent,3
+S0163,Machine Learning,4,glossary,4
+S0163,Machine Learning,4,assign,8
+S0163,Machine Learning,4,resource,7
+S0164,Recommender Systems,1,subpage,13
+S0164,Recommender Systems,1,homepage,10
+S0164,Recommender Systems,1,quiz,16
+S0164,Recommender Systems,2,quiz,12
+S0164,Recommender Systems,2,oucontent,6
+S0164,Recommender Systems,2,resource,9
+S0164,Recommender Systems,3,oucontent,11
+S0164,Recommender Systems,3,homepage,12
+S0164,Recommender Systems,3,forumng,8
+S0164,Recommender Systems,3,resource,6
+S0164,Recommender Systems,3,assign,6
+S0164,Recommender Systems,3,subpage,5
+S0164,Recommender Systems,4,forumng,12
+S0164,Recommender Systems,4,subpage,11
+S0164,Recommender Systems,4,page,12
+S0165,Data Mining,1,assign,5
+S0165,Data Mining,1,url,2
+S0165,Data Mining,1,subpage,3
+S0165,Data Mining,2,subpage,2
+S0165,Data Mining,2,homepage,2
+S0165,Data Mining,2,quiz,3
+S0165,Data Mining,2,url,1
+S0165,Data Mining,2,glossary,2
+S0165,Data Mining,2,forumng,3
+S0165,Data Mining,3,resource,1
+S0165,Data Mining,3,page,1
+S0165,Data Mining,3,oucontent,3
+S0165,Data Mining,4,subpage,2
+S0165,Data Mining,4,resource,2
+S0165,Data Mining,4,assign,5
+S0165,Data Mining,4,glossary,3
+S0165,Data Mining,4,quiz,1
+S0166,Python,1,forumng,7
+S0166,Python,1,glossary,3
+S0166,Python,1,page,4
+S0166,Python,1,quiz,8
+S0166,Python,1,oucontent,3
+S0166,Python,2,forumng,2
+S0166,Python,2,page,4
+S0166,Python,2,assign,4
+S0166,Python,2,subpage,6
+S0166,Python,2,url,5
+S0166,Python,2,glossary,3
+S0166,Python,3,url,3
+S0166,Python,3,glossary,4
+S0166,Python,3,homepage,1
+S0166,Python,3,quiz,6
+S0166,Python,4,subpage,7
+S0166,Python,4,quiz,7
+S0166,Python,4,forumng,8
+S0167,Machine Learning,1,url,7
+S0167,Machine Learning,1,resource,9
+S0167,Machine Learning,1,homepage,9
+S0167,Machine Learning,1,forumng,8
+S0167,Machine Learning,1,glossary,8
+S0167,Machine Learning,1,subpage,4
+S0167,Machine Learning,2,quiz,8
+S0167,Machine Learning,2,page,8
+S0167,Machine Learning,2,homepage,3
+S0167,Machine Learning,3,subpage,7
+S0167,Machine Learning,3,page,10
+S0167,Machine Learning,3,resource,8
+S0167,Machine Learning,3,glossary,3
+S0167,Machine Learning,3,forumng,4
+S0167,Machine Learning,3,assign,4
+S0167,Machine Learning,4,assign,8
+S0167,Machine Learning,4,oucontent,7
+S0167,Machine Learning,4,glossary,8
+S0167,Machine Learning,4,url,5
+S0167,Machine Learning,4,forumng,8
+S0168,Recommender Systems,1,subpage,13
+S0168,Recommender Systems,1,url,5
+S0168,Recommender Systems,1,assign,8
+S0168,Recommender Systems,1,glossary,10
+S0168,Recommender Systems,2,quiz,8
+S0168,Recommender Systems,2,assign,12
+S0168,Recommender Systems,2,page,10
+S0168,Recommender Systems,2,glossary,15
+S0168,Recommender Systems,3,page,4
+S0168,Recommender Systems,3,subpage,18
+S0168,Recommender Systems,3,oucontent,11
+S0168,Recommender Systems,3,homepage,16
+S0168,Recommender Systems,3,assign,8
+S0168,Recommender Systems,3,resource,12
+S0168,Recommender Systems,4,oucontent,11
+S0168,Recommender Systems,4,subpage,12
+S0168,Recommender Systems,4,quiz,14
+S0168,Recommender Systems,4,resource,10
+S0168,Recommender Systems,4,glossary,13
+S0168,Recommender Systems,4,assign,9
+S0169,Data Mining,1,oucontent,1
+S0169,Data Mining,1,resource,2
+S0169,Data Mining,1,page,3
+S0169,Data Mining,1,url,1
+S0169,Data Mining,1,subpage,4
+S0169,Data Mining,2,glossary,3
+S0169,Data Mining,2,quiz,1
+S0169,Data Mining,2,forumng,1
+S0169,Data Mining,2,resource,5
+S0169,Data Mining,2,url,6
+S0169,Data Mining,2,subpage,3
+S0169,Data Mining,3,oucontent,1
+S0169,Data Mining,3,homepage,2
+S0169,Data Mining,3,page,1
+S0169,Data Mining,3,subpage,7
+S0169,Data Mining,3,url,3
+S0169,Data Mining,3,forumng,7
+S0169,Data Mining,4,page,4
+S0169,Data Mining,4,forumng,2
+S0169,Data Mining,4,resource,6
+S0169,Data Mining,4,homepage,2
+S0169,Data Mining,4,subpage,3
+S0169,Data Mining,4,quiz,3
+S0170,Python,1,glossary,6
+S0170,Python,1,oucontent,3
+S0170,Python,1,quiz,5
+S0170,Python,1,url,3
+S0170,Python,1,assign,3
+S0170,Python,1,resource,4
+S0170,Python,2,quiz,1
+S0170,Python,2,forumng,6
+S0170,Python,2,assign,3
+S0170,Python,2,subpage,7
+S0170,Python,3,homepage,5
+S0170,Python,3,assign,8
+S0170,Python,3,oucontent,4
+S0170,Python,3,url,3
+S0170,Python,4,page,3
+S0170,Python,4,url,4
+S0170,Python,4,resource,6
+S0171,Machine Learning,1,page,12
+S0171,Machine Learning,1,homepage,8
+S0171,Machine Learning,1,url,11
+S0171,Machine Learning,1,assign,6
+S0171,Machine Learning,2,quiz,6
+S0171,Machine Learning,2,glossary,7
+S0171,Machine Learning,2,url,4
+S0171,Machine Learning,2,resource,6
+S0171,Machine Learning,2,assign,5
+S0171,Machine Learning,2,subpage,11
+S0171,Machine Learning,3,url,4
+S0171,Machine Learning,3,quiz,6
+S0171,Machine Learning,3,oucontent,7
+S0171,Machine Learning,3,page,3
+S0171,Machine Learning,3,forumng,8
+S0171,Machine Learning,3,glossary,6
+S0171,Machine Learning,4,subpage,4
+S0171,Machine Learning,4,oucontent,5
+S0171,Machine Learning,4,forumng,6
+S0171,Machine Learning,4,page,4
+S0172,Recommender Systems,1,oucontent,11
+S0172,Recommender Systems,1,forumng,10
+S0172,Recommender Systems,1,assign,8
+S0172,Recommender Systems,2,assign,13
+S0172,Recommender Systems,2,quiz,11
+S0172,Recommender Systems,2,url,10
+S0172,Recommender Systems,3,oucontent,8
+S0172,Recommender Systems,3,subpage,11
+S0172,Recommender Systems,3,url,13
+S0172,Recommender Systems,3,homepage,4
+S0172,Recommender Systems,3,forumng,14
+S0172,Recommender Systems,4,resource,6
+S0172,Recommender Systems,4,assign,8
+S0172,Recommender Systems,4,page,10
+S0172,Recommender Systems,4,oucontent,9
+S0173,Data Mining,1,homepage,2
+S0173,Data Mining,1,forumng,1
+S0173,Data Mining,1,url,3
+S0173,Data Mining,2,page,5
+S0173,Data Mining,2,glossary,3
+S0173,Data Mining,2,resource,2
+S0173,Data Mining,3,quiz,3
+S0173,Data Mining,3,subpage,1
+S0173,Data Mining,3,url,1
+S0173,Data Mining,3,oucontent,3
+S0173,Data Mining,4,resource,4
+S0173,Data Mining,4,subpage,5
+S0173,Data Mining,4,page,4
+S0173,Data Mining,4,homepage,4
+S0173,Data Mining,4,oucontent,5
+S0174,Python,1,forumng,2
+S0174,Python,1,glossary,6
+S0174,Python,1,homepage,6
+S0174,Python,2,forumng,4
+S0174,Python,2,assign,5
+S0174,Python,2,url,3
+S0174,Python,2,homepage,2
+S0174,Python,2,page,4
+S0174,Python,2,resource,1
+S0174,Python,3,subpage,12
+S0174,Python,3,forumng,4
+S0174,Python,3,url,5
+S0174,Python,3,assign,4
+S0174,Python,4,oucontent,2
+S0174,Python,4,url,6
+S0174,Python,4,resource,7
+S0175,Machine Learning,1,quiz,6
+S0175,Machine Learning,1,subpage,8
+S0175,Machine Learning,1,resource,8
+S0175,Machine Learning,1,page,9
+S0175,Machine Learning,1,glossary,17
+S0175,Machine Learning,1,url,6
+S0175,Machine Learning,2,forumng,5
+S0175,Machine Learning,2,homepage,5
+S0175,Machine Learning,2,oucontent,5
+S0175,Machine Learning,2,subpage,11
+S0175,Machine Learning,2,quiz,8
+S0175,Machine Learning,2,page,3
+S0175,Machine Learning,3,glossary,4
+S0175,Machine Learning,3,resource,10
+S0175,Machine Learning,3,assign,5
+S0175,Machine Learning,4,url,5
+S0175,Machine Learning,4,quiz,7
+S0175,Machine Learning,4,glossary,5
+S0175,Machine Learning,4,oucontent,8
+S0176,Recommender Systems,1,oucontent,10
+S0176,Recommender Systems,1,quiz,6
+S0176,Recommender Systems,1,homepage,5
+S0176,Recommender Systems,1,assign,10
+S0176,Recommender Systems,2,url,10
+S0176,Recommender Systems,2,homepage,10
+S0176,Recommender Systems,2,quiz,14
+S0176,Recommender Systems,2,resource,13
+S0176,Recommender Systems,3,url,10
+S0176,Recommender Systems,3,quiz,7
+S0176,Recommender Systems,3,homepage,7
+S0176,Recommender Systems,4,glossary,7
+S0176,Recommender Systems,4,oucontent,10
+S0176,Recommender Systems,4,homepage,15
+S0176,Recommender Systems,4,resource,7
+S0176,Recommender Systems,4,page,12
+S0176,Recommender Systems,4,subpage,11
+S0177,Data Mining,1,quiz,2
+S0177,Data Mining,1,oucontent,3
+S0177,Data Mining,1,url,5
+S0177,Data Mining,1,page,1
+S0177,Data Mining,1,assign,1
+S0177,Data Mining,1,subpage,3
+S0177,Data Mining,2,oucontent,3
+S0177,Data Mining,2,homepage,6
+S0177,Data Mining,2,glossary,3
+S0177,Data Mining,3,assign,1
+S0177,Data Mining,3,forumng,2
+S0177,Data Mining,3,resource,3
+S0177,Data Mining,3,url,4
+S0177,Data Mining,4,url,2
+S0177,Data Mining,4,quiz,1
+S0177,Data Mining,4,homepage,1
+S0177,Data Mining,4,forumng,1
+S0178,Python,1,resource,3
+S0178,Python,1,page,6
+S0178,Python,1,glossary,4
+S0178,Python,2,forumng,5
+S0178,Python,2,resource,6
+S0178,Python,2,assign,6
+S0178,Python,2,url,3
+S0178,Python,2,page,5
+S0178,Python,3,resource,2
+S0178,Python,3,forumng,5
+S0178,Python,3,glossary,5
+S0178,Python,3,assign,3
+S0178,Python,4,quiz,5
+S0178,Python,4,page,2
+S0178,Python,4,oucontent,1
+S0179,Machine Learning,1,page,3
+S0179,Machine Learning,1,quiz,5
+S0179,Machine Learning,1,url,5
+S0179,Machine Learning,1,oucontent,3
+S0179,Machine Learning,1,assign,4
+S0179,Machine Learning,2,page,4
+S0179,Machine Learning,2,homepage,5
+S0179,Machine Learning,2,assign,10
+S0179,Machine Learning,2,glossary,5
+S0179,Machine Learning,2,oucontent,6
+S0179,Machine Learning,2,forumng,12
+S0179,Machine Learning,3,glossary,7
+S0179,Machine Learning,3,resource,9
+S0179,Machine Learning,3,page,7
+S0179,Machine Learning,4,resource,10
+S0179,Machine Learning,4,glossary,7
+S0179,Machine Learning,4,assign,7
+S0179,Machine Learning,4,forumng,8
+S0179,Machine Learning,4,subpage,5
+S0180,Recommender Systems,1,subpage,13
+S0180,Recommender Systems,1,resource,10
+S0180,Recommender Systems,1,page,8
+S0180,Recommender Systems,1,assign,8
+S0180,Recommender Systems,1,forumng,6
+S0180,Recommender Systems,1,homepage,6
+S0180,Recommender Systems,2,oucontent,8
+S0180,Recommender Systems,2,assign,9
+S0180,Recommender Systems,2,quiz,6
+S0180,Recommender Systems,3,glossary,13
+S0180,Recommender Systems,3,resource,15
+S0180,Recommender Systems,3,url,8
+S0180,Recommender Systems,4,url,11
+S0180,Recommender Systems,4,oucontent,6
+S0180,Recommender Systems,4,subpage,6
+S0180,Recommender Systems,4,quiz,9
+S0180,Recommender Systems,4,glossary,7
+S0180,Recommender Systems,4,homepage,6
+S0181,Data Mining,1,subpage,2
+S0181,Data Mining,1,url,2
+S0181,Data Mining,1,forumng,5
+S0181,Data Mining,2,assign,1
+S0181,Data Mining,2,subpage,1
+S0181,Data Mining,2,page,6
+S0181,Data Mining,2,glossary,2
+S0181,Data Mining,3,homepage,2
+S0181,Data Mining,3,quiz,6
+S0181,Data Mining,3,glossary,1
+S0181,Data Mining,3,page,1
+S0181,Data Mining,3,resource,2
+S0181,Data Mining,4,glossary,1
+S0181,Data Mining,4,quiz,1
+S0181,Data Mining,4,page,1
+S0181,Data Mining,4,assign,2
+S0181,Data Mining,4,url,8
+S0181,Data Mining,4,resource,5
+S0182,Python,1,quiz,7
+S0182,Python,1,assign,7
+S0182,Python,1,forumng,6
+S0182,Python,1,page,3
+S0182,Python,1,glossary,4
+S0182,Python,2,subpage,5
+S0182,Python,2,homepage,4
+S0182,Python,2,url,4
+S0182,Python,3,homepage,7
+S0182,Python,3,assign,8
+S0182,Python,3,url,1
+S0182,Python,3,subpage,7
+S0182,Python,3,quiz,8
+S0182,Python,4,subpage,5
+S0182,Python,4,quiz,3
+S0182,Python,4,glossary,3
+S0182,Python,4,assign,1
+S0182,Python,4,oucontent,8
+S0182,Python,4,forumng,2
+S0183,Machine Learning,1,assign,9
+S0183,Machine Learning,1,forumng,12
+S0183,Machine Learning,1,subpage,7
+S0183,Machine Learning,1,homepage,8
+S0183,Machine Learning,2,glossary,8
+S0183,Machine Learning,2,homepage,7
+S0183,Machine Learning,2,resource,9
+S0183,Machine Learning,2,quiz,6
+S0183,Machine Learning,2,forumng,5
+S0183,Machine Learning,2,oucontent,5
+S0183,Machine Learning,3,assign,3
+S0183,Machine Learning,3,glossary,3
+S0183,Machine Learning,3,oucontent,9
+S0183,Machine Learning,3,page,8
+S0183,Machine Learning,4,url,3
+S0183,Machine Learning,4,oucontent,2
+S0183,Machine Learning,4,homepage,7
+S0184,Recommender Systems,1,oucontent,11
+S0184,Recommender Systems,1,quiz,9
+S0184,Recommender Systems,1,forumng,14
+S0184,Recommender Systems,1,glossary,13
+S0184,Recommender Systems,1,page,11
+S0184,Recommender Systems,1,assign,9
+S0184,Recommender Systems,2,glossary,9
+S0184,Recommender Systems,2,homepage,12
+S0184,Recommender Systems,2,resource,9
+S0184,Recommender Systems,2,subpage,6
+S0184,Recommender Systems,3,assign,12
+S0184,Recommender Systems,3,glossary,12
+S0184,Recommender Systems,3,page,13
+S0184,Recommender Systems,3,homepage,10
+S0184,Recommender Systems,3,oucontent,8
+S0184,Recommender Systems,4,quiz,16
+S0184,Recommender Systems,4,page,8
+S0184,Recommender Systems,4,subpage,8
+S0185,Data Mining,1,glossary,6
+S0185,Data Mining,1,forumng,2
+S0185,Data Mining,1,oucontent,4
+S0185,Data Mining,2,oucontent,5
+S0185,Data Mining,2,quiz,5
+S0185,Data Mining,2,page,1
+S0185,Data Mining,2,assign,1
+S0185,Data Mining,3,quiz,1
+S0185,Data Mining,3,subpage,1
+S0185,Data Mining,3,homepage,3
+S0185,Data Mining,3,page,4
+S0185,Data Mining,3,resource,2
+S0185,Data Mining,3,forumng,3
+S0185,Data Mining,4,assign,2
+S0185,Data Mining,4,quiz,5
+S0185,Data Mining,4,subpage,4
+S0186,Python,1,assign,1
+S0186,Python,1,oucontent,8
+S0186,Python,1,glossary,5
+S0186,Python,1,resource,4
+S0186,Python,2,oucontent,2
+S0186,Python,2,homepage,10
+S0186,Python,2,quiz,3
+S0186,Python,3,subpage,2
+S0186,Python,3,page,3
+S0186,Python,3,assign,4
+S0186,Python,3,oucontent,2
+S0186,Python,3,resource,4
+S0186,Python,3,forumng,5
+S0186,Python,4,resource,2
+S0186,Python,4,oucontent,6
+S0186,Python,4,quiz,3
+S0186,Python,4,forumng,6
+S0186,Python,4,page,2
+S0187,Machine Learning,1,resource,4
+S0187,Machine Learning,1,quiz,7
+S0187,Machine Learning,1,assign,7
+S0187,Machine Learning,1,oucontent,6
+S0187,Machine Learning,2,oucontent,4
+S0187,Machine Learning,2,url,7
+S0187,Machine Learning,2,forumng,7
+S0187,Machine Learning,2,glossary,9
+S0187,Machine Learning,2,homepage,5
+S0187,Machine Learning,3,page,9
+S0187,Machine Learning,3,glossary,9
+S0187,Machine Learning,3,assign,7
+S0187,Machine Learning,3,forumng,10
+S0187,Machine Learning,3,homepage,4
+S0187,Machine Learning,4,homepage,3
+S0187,Machine Learning,4,subpage,9
+S0187,Machine Learning,4,forumng,2
+S0187,Machine Learning,4,glossary,3
+S0187,Machine Learning,4,quiz,6
+S0187,Machine Learning,4,page,6
+S0188,Recommender Systems,1,quiz,9
+S0188,Recommender Systems,1,resource,8
+S0188,Recommender Systems,1,glossary,8
+S0188,Recommender Systems,1,subpage,9
+S0188,Recommender Systems,2,subpage,12
+S0188,Recommender Systems,2,glossary,13
+S0188,Recommender Systems,2,resource,11
+S0188,Recommender Systems,3,homepage,11
+S0188,Recommender Systems,3,quiz,12
+S0188,Recommender Systems,3,forumng,6
+S0188,Recommender Systems,3,glossary,9
+S0188,Recommender Systems,3,oucontent,8
+S0188,Recommender Systems,4,glossary,10
+S0188,Recommender Systems,4,quiz,6
+S0188,Recommender Systems,4,forumng,14
+S0188,Recommender Systems,4,page,10
+S0188,Recommender Systems,4,subpage,9
+S0188,Recommender Systems,4,resource,10
+S0189,Data Mining,1,subpage,1
+S0189,Data Mining,1,homepage,7
+S0189,Data Mining,1,glossary,4
+S0189,Data Mining,2,homepage,1
+S0189,Data Mining,2,subpage,4
+S0189,Data Mining,2,oucontent,4
+S0189,Data Mining,2,glossary,1
+S0189,Data Mining,3,oucontent,1
+S0189,Data Mining,3,resource,4
+S0189,Data Mining,3,url,4
+S0189,Data Mining,4,subpage,1
+S0189,Data Mining,4,homepage,1
+S0189,Data Mining,4,url,1
+S0189,Data Mining,4,oucontent,3
+S0190,Python,1,forumng,3
+S0190,Python,1,homepage,1
+S0190,Python,1,quiz,4
+S0190,Python,1,assign,4
+S0190,Python,1,glossary,4
+S0190,Python,2,oucontent,2
+S0190,Python,2,subpage,3
+S0190,Python,2,page,3
+S0190,Python,2,homepage,1
+S0190,Python,3,oucontent,10
+S0190,Python,3,assign,2
+S0190,Python,3,resource,6
+S0190,Python,4,url,1
+S0190,Python,4,subpage,3
+S0190,Python,4,assign,5
+S0190,Python,4,resource,5
+S0190,Python,4,page,2
+S0191,Machine Learning,1,assign,2
+S0191,Machine Learning,1,glossary,5
+S0191,Machine Learning,1,subpage,5
+S0191,Machine Learning,2,subpage,6
+S0191,Machine Learning,2,resource,7
+S0191,Machine Learning,2,glossary,10
+S0191,Machine Learning,2,page,5
+S0191,Machine Learning,2,quiz,7
+S0191,Machine Learning,2,url,6
+S0191,Machine Learning,3,assign,5
+S0191,Machine Learning,3,homepage,10
+S0191,Machine Learning,3,quiz,1
+S0191,Machine Learning,3,oucontent,4
+S0191,Machine Learning,4,url,12
+S0191,Machine Learning,4,homepage,1
+S0191,Machine Learning,4,quiz,11
+S0192,Recommender Systems,1,oucontent,13
+S0192,Recommender Systems,1,quiz,10
+S0192,Recommender Systems,1,url,8
+S0192,Recommender Systems,2,homepage,7
+S0192,Recommender Systems,2,oucontent,7
+S0192,Recommender Systems,2,resource,11
+S0192,Recommender Systems,2,forumng,14
+S0192,Recommender Systems,2,glossary,10
+S0192,Recommender Systems,2,url,14
+S0192,Recommender Systems,3,subpage,6
+S0192,Recommender Systems,3,homepage,8
+S0192,Recommender Systems,3,forumng,13
+S0192,Recommender Systems,3,oucontent,13
+S0192,Recommender Systems,3,resource,6
+S0192,Recommender Systems,4,url,8
+S0192,Recommender Systems,4,page,9
+S0192,Recommender Systems,4,resource,8
+S0192,Recommender Systems,4,oucontent,8
+S0192,Recommender Systems,4,glossary,11
+S0193,Data Mining,1,page,2
+S0193,Data Mining,1,glossary,1
+S0193,Data Mining,1,forumng,4
+S0193,Data Mining,1,homepage,1
+S0193,Data Mining,2,glossary,2
+S0193,Data Mining,2,oucontent,5
+S0193,Data Mining,2,subpage,5
+S0193,Data Mining,2,forumng,2
+S0193,Data Mining,2,url,1
+S0193,Data Mining,3,page,4
+S0193,Data Mining,3,homepage,1
+S0193,Data Mining,3,quiz,2
+S0193,Data Mining,3,assign,3
+S0193,Data Mining,3,resource,3
+S0193,Data Mining,4,forumng,5
+S0193,Data Mining,4,assign,1
+S0193,Data Mining,4,glossary,3
+S0193,Data Mining,4,resource,1
+S0193,Data Mining,4,homepage,2
+S0194,Python,1,assign,3
+S0194,Python,1,quiz,2
+S0194,Python,1,page,6
+S0194,Python,1,subpage,1
+S0194,Python,1,url,1
+S0194,Python,1,oucontent,4
+S0194,Python,2,resource,5
+S0194,Python,2,url,2
+S0194,Python,2,glossary,1
+S0194,Python,3,glossary,6
+S0194,Python,3,resource,4
+S0194,Python,3,oucontent,2
+S0194,Python,4,oucontent,5
+S0194,Python,4,glossary,5
+S0194,Python,4,quiz,1
+S0195,Machine Learning,1,oucontent,6
+S0195,Machine Learning,1,url,7
+S0195,Machine Learning,1,glossary,8
+S0195,Machine Learning,2,assign,11
+S0195,Machine Learning,2,quiz,9
+S0195,Machine Learning,2,oucontent,10
+S0195,Machine Learning,2,forumng,5
+S0195,Machine Learning,2,page,4
+S0195,Machine Learning,2,glossary,7
+S0195,Machine Learning,3,resource,10
+S0195,Machine Learning,3,quiz,6
+S0195,Machine Learning,3,subpage,12
+S0195,Machine Learning,3,url,7
+S0195,Machine Learning,3,glossary,7
+S0195,Machine Learning,3,assign,9
+S0195,Machine Learning,4,url,8
+S0195,Machine Learning,4,oucontent,5
+S0195,Machine Learning,4,quiz,5
+S0195,Machine Learning,4,page,5
+S0195,Machine Learning,4,subpage,3
+S0196,Recommender Systems,1,oucontent,10
+S0196,Recommender Systems,1,homepage,11
+S0196,Recommender Systems,1,subpage,9
+S0196,Recommender Systems,2,quiz,6
+S0196,Recommender Systems,2,resource,10
+S0196,Recommender Systems,2,forumng,9
+S0196,Recommender Systems,3,page,11
+S0196,Recommender Systems,3,url,13
+S0196,Recommender Systems,3,quiz,7
+S0196,Recommender Systems,4,forumng,14
+S0196,Recommender Systems,4,page,5
+S0196,Recommender Systems,4,homepage,5
+S0196,Recommender Systems,4,subpage,9
+S0197,Data Mining,1,assign,2
+S0197,Data Mining,1,url,2
+S0197,Data Mining,1,page,3
+S0197,Data Mining,1,glossary,3
+S0197,Data Mining,1,homepage,1
+S0197,Data Mining,1,subpage,1
+S0197,Data Mining,2,page,2
+S0197,Data Mining,2,resource,2
+S0197,Data Mining,2,forumng,1
+S0197,Data Mining,2,homepage,3
+S0197,Data Mining,2,quiz,4
+S0197,Data Mining,3,url,2
+S0197,Data Mining,3,forumng,5
+S0197,Data Mining,3,assign,3
+S0197,Data Mining,3,homepage,1
+S0197,Data Mining,3,page,1
+S0197,Data Mining,4,homepage,1
+S0197,Data Mining,4,forumng,3
+S0197,Data Mining,4,page,1
+S0198,Python,1,quiz,6
+S0198,Python,1,url,6
+S0198,Python,1,homepage,1
+S0198,Python,1,assign,8
+S0198,Python,1,forumng,4
+S0198,Python,2,quiz,4
+S0198,Python,2,url,3
+S0198,Python,2,homepage,5
+S0198,Python,3,page,3
+S0198,Python,3,assign,1
+S0198,Python,3,quiz,2
+S0198,Python,3,resource,10
+S0198,Python,3,subpage,5
+S0198,Python,3,homepage,5
+S0198,Python,4,assign,5
+S0198,Python,4,page,6
+S0198,Python,4,forumng,6
+S0198,Python,4,glossary,7
+S0198,Python,4,oucontent,2
+S0198,Python,4,quiz,4
+S0199,Machine Learning,1,url,5
+S0199,Machine Learning,1,oucontent,3
+S0199,Machine Learning,1,homepage,15
+S0199,Machine Learning,1,resource,7
+S0199,Machine Learning,2,quiz,4
+S0199,Machine Learning,2,resource,11
+S0199,Machine Learning,2,forumng,9
+S0199,Machine Learning,2,subpage,4
+S0199,Machine Learning,2,url,10
+S0199,Machine Learning,3,url,6
+S0199,Machine Learning,3,resource,7
+S0199,Machine Learning,3,glossary,14
+S0199,Machine Learning,3,subpage,11
+S0199,Machine Learning,3,homepage,9
+S0199,Machine Learning,4,glossary,7
+S0199,Machine Learning,4,quiz,5
+S0199,Machine Learning,4,oucontent,6
+S0200,Recommender Systems,1,subpage,12
+S0200,Recommender Systems,1,resource,8
+S0200,Recommender Systems,1,quiz,10
+S0200,Recommender Systems,1,assign,13
+S0200,Recommender Systems,2,assign,11
+S0200,Recommender Systems,2,url,6
+S0200,Recommender Systems,2,resource,13
+S0200,Recommender Systems,2,homepage,9
+S0200,Recommender Systems,2,oucontent,7
+S0200,Recommender Systems,2,subpage,4
+S0200,Recommender Systems,3,subpage,9
+S0200,Recommender Systems,3,glossary,7
+S0200,Recommender Systems,3,oucontent,5
+S0200,Recommender Systems,3,homepage,11
+S0200,Recommender Systems,3,url,11
+S0200,Recommender Systems,3,assign,10
+S0200,Recommender Systems,4,oucontent,8
+S0200,Recommender Systems,4,quiz,7
+S0200,Recommender Systems,4,resource,5
+S0200,Recommender Systems,4,assign,14
+S0200,Recommender Systems,4,page,8
+S0200,Recommender Systems,4,forumng,8
+S0201,Data Mining,1,page,5
+S0201,Data Mining,1,resource,1
+S0201,Data Mining,1,oucontent,4
+S0201,Data Mining,1,quiz,2
+S0201,Data Mining,1,subpage,3
+S0201,Data Mining,1,url,2
+S0201,Data Mining,2,assign,5
+S0201,Data Mining,2,url,2
+S0201,Data Mining,2,forumng,2
+S0201,Data Mining,2,quiz,3
+S0201,Data Mining,2,glossary,2
+S0201,Data Mining,3,homepage,2
+S0201,Data Mining,3,page,3
+S0201,Data Mining,3,url,1
+S0201,Data Mining,3,subpage,2
+S0201,Data Mining,3,resource,1
+S0201,Data Mining,3,oucontent,2
+S0201,Data Mining,4,quiz,1
+S0201,Data Mining,4,assign,1
+S0201,Data Mining,4,oucontent,2
+S0201,Data Mining,4,page,3
+S0201,Data Mining,4,forumng,2
+S0202,Python,1,assign,3
+S0202,Python,1,quiz,4
+S0202,Python,1,glossary,5
+S0202,Python,1,homepage,5
+S0202,Python,1,resource,4
+S0202,Python,2,quiz,3
+S0202,Python,2,resource,1
+S0202,Python,2,oucontent,5
+S0202,Python,2,forumng,4
+S0202,Python,3,quiz,5
+S0202,Python,3,assign,6
+S0202,Python,3,page,3
+S0202,Python,3,oucontent,6
+S0202,Python,4,url,8
+S0202,Python,4,homepage,1
+S0202,Python,4,resource,5
+S0202,Python,4,forumng,4
+S0203,Machine Learning,1,assign,3
+S0203,Machine Learning,1,oucontent,2
+S0203,Machine Learning,1,page,9
+S0203,Machine Learning,1,quiz,3
+S0203,Machine Learning,1,resource,3
+S0203,Machine Learning,1,forumng,8
+S0203,Machine Learning,2,assign,8
+S0203,Machine Learning,2,page,8
+S0203,Machine Learning,2,homepage,10
+S0203,Machine Learning,2,resource,4
+S0203,Machine Learning,3,quiz,9
+S0203,Machine Learning,3,page,4
+S0203,Machine Learning,3,glossary,8
+S0203,Machine Learning,3,resource,6
+S0203,Machine Learning,3,url,7
+S0203,Machine Learning,3,forumng,4
+S0203,Machine Learning,4,homepage,3
+S0203,Machine Learning,4,url,5
+S0203,Machine Learning,4,oucontent,5
+S0203,Machine Learning,4,page,5
+S0203,Machine Learning,4,forumng,7
+S0203,Machine Learning,4,quiz,5
+S0204,Recommender Systems,1,assign,8
+S0204,Recommender Systems,1,subpage,11
+S0204,Recommender Systems,1,resource,7
+S0204,Recommender Systems,1,url,6
+S0204,Recommender Systems,2,homepage,16
+S0204,Recommender Systems,2,oucontent,11
+S0204,Recommender Systems,2,glossary,10
+S0204,Recommender Systems,2,url,13
+S0204,Recommender Systems,3,resource,9
+S0204,Recommender Systems,3,oucontent,8
+S0204,Recommender Systems,3,url,6
+S0204,Recommender Systems,3,assign,8
+S0204,Recommender Systems,4,forumng,15
+S0204,Recommender Systems,4,quiz,14
+S0204,Recommender Systems,4,resource,15
+S0205,Data Mining,1,quiz,5
+S0205,Data Mining,1,forumng,1
+S0205,Data Mining,1,glossary,4
+S0205,Data Mining,1,subpage,4
+S0205,Data Mining,1,url,3
+S0205,Data Mining,2,glossary,1
+S0205,Data Mining,2,quiz,2
+S0205,Data Mining,2,forumng,3
+S0205,Data Mining,3,assign,2
+S0205,Data Mining,3,subpage,2
+S0205,Data Mining,3,homepage,4
+S0205,Data Mining,3,url,1
+S0205,Data Mining,3,oucontent,3
+S0205,Data Mining,4,url,2
+S0205,Data Mining,4,glossary,1
+S0205,Data Mining,4,homepage,1
+S0205,Data Mining,4,assign,2
+S0206,Python,1,forumng,3
+S0206,Python,1,subpage,4
+S0206,Python,1,homepage,7
+S0206,Python,1,page,1
+S0206,Python,1,assign,4
+S0206,Python,1,glossary,8
+S0206,Python,2,subpage,4
+S0206,Python,2,url,5
+S0206,Python,2,quiz,6
+S0206,Python,2,glossary,5
+S0206,Python,2,oucontent,2
+S0206,Python,2,forumng,4
+S0206,Python,3,oucontent,4
+S0206,Python,3,forumng,6
+S0206,Python,3,glossary,3
+S0206,Python,3,page,2
+S0206,Python,3,url,6
+S0206,Python,3,homepage,5
+S0206,Python,4,subpage,4
+S0206,Python,4,assign,7
+S0206,Python,4,url,12
+S0207,Machine Learning,1,url,3
+S0207,Machine Learning,1,resource,6
+S0207,Machine Learning,1,forumng,3
+S0207,Machine Learning,2,assign,4
+S0207,Machine Learning,2,glossary,8
+S0207,Machine Learning,2,subpage,4
+S0207,Machine Learning,2,page,4
+S0207,Machine Learning,2,url,3
+S0207,Machine Learning,3,oucontent,1
+S0207,Machine Learning,3,assign,7
+S0207,Machine Learning,3,subpage,10
+S0207,Machine Learning,3,forumng,6
+S0207,Machine Learning,3,url,4
+S0207,Machine Learning,3,quiz,5
+S0207,Machine Learning,4,forumng,7
+S0207,Machine Learning,4,resource,5
+S0207,Machine Learning,4,assign,3
+S0207,Machine Learning,4,quiz,5
+S0208,Recommender Systems,1,quiz,10
+S0208,Recommender Systems,1,glossary,11
+S0208,Recommender Systems,1,oucontent,14
+S0208,Recommender Systems,1,assign,10
+S0208,Recommender Systems,1,page,6
+S0208,Recommender Systems,2,subpage,9
+S0208,Recommender Systems,2,oucontent,13
+S0208,Recommender Systems,2,page,14
+S0208,Recommender Systems,2,assign,12
+S0208,Recommender Systems,2,homepage,7
+S0208,Recommender Systems,2,glossary,11
+S0208,Recommender Systems,3,quiz,11
+S0208,Recommender Systems,3,assign,14
+S0208,Recommender Systems,3,oucontent,13
+S0208,Recommender Systems,4,url,10
+S0208,Recommender Systems,4,subpage,11
+S0208,Recommender Systems,4,glossary,11
+S0208,Recommender Systems,4,quiz,11
+S0209,Data Mining,1,homepage,2
+S0209,Data Mining,1,assign,4
+S0209,Data Mining,1,quiz,2
+S0209,Data Mining,1,resource,1
+S0209,Data Mining,2,homepage,4
+S0209,Data Mining,2,resource,3
+S0209,Data Mining,2,glossary,5
+S0209,Data Mining,2,oucontent,2
+S0209,Data Mining,2,url,1
+S0209,Data Mining,3,page,3
+S0209,Data Mining,3,resource,1
+S0209,Data Mining,3,quiz,4
+S0209,Data Mining,3,forumng,1
+S0209,Data Mining,3,subpage,4
+S0209,Data Mining,3,oucontent,2
+S0209,Data Mining,4,resource,1
+S0209,Data Mining,4,forumng,1
+S0209,Data Mining,4,glossary,1
+S0209,Data Mining,4,quiz,4
+S0210,Python,1,url,2
+S0210,Python,1,glossary,6
+S0210,Python,1,assign,5
+S0210,Python,1,resource,5
+S0210,Python,1,page,10
+S0210,Python,1,forumng,5
+S0210,Python,2,assign,5
+S0210,Python,2,forumng,4
+S0210,Python,2,resource,8
+S0210,Python,2,url,7
+S0210,Python,2,glossary,6
+S0210,Python,3,resource,1
+S0210,Python,3,assign,1
+S0210,Python,3,subpage,5
+S0210,Python,3,glossary,7
+S0210,Python,4,oucontent,5
+S0210,Python,4,glossary,5
+S0210,Python,4,subpage,9
+S0210,Python,4,quiz,4
+S0211,Machine Learning,1,glossary,3
+S0211,Machine Learning,1,forumng,10
+S0211,Machine Learning,1,oucontent,5
+S0211,Machine Learning,1,subpage,9
+S0211,Machine Learning,1,homepage,8
+S0211,Machine Learning,2,resource,6
+S0211,Machine Learning,2,forumng,13
+S0211,Machine Learning,2,oucontent,5
+S0211,Machine Learning,3,page,6
+S0211,Machine Learning,3,oucontent,10
+S0211,Machine Learning,3,quiz,2
+S0211,Machine Learning,3,url,4
+S0211,Machine Learning,4,homepage,3
+S0211,Machine Learning,4,glossary,8
+S0211,Machine Learning,4,resource,7
+S0211,Machine Learning,4,forumng,5
+S0211,Machine Learning,4,quiz,6
+S0211,Machine Learning,4,url,7
+S0212,Recommender Systems,1,glossary,9
+S0212,Recommender Systems,1,forumng,11
+S0212,Recommender Systems,1,assign,8
+S0212,Recommender Systems,1,oucontent,6
+S0212,Recommender Systems,1,page,13
+S0212,Recommender Systems,2,quiz,16
+S0212,Recommender Systems,2,homepage,12
+S0212,Recommender Systems,2,url,10
+S0212,Recommender Systems,2,assign,13
+S0212,Recommender Systems,3,glossary,11
+S0212,Recommender Systems,3,oucontent,7
+S0212,Recommender Systems,3,resource,6
+S0212,Recommender Systems,3,forumng,5
+S0212,Recommender Systems,4,page,7
+S0212,Recommender Systems,4,glossary,13
+S0212,Recommender Systems,4,homepage,11
+S0213,Data Mining,1,assign,2
+S0213,Data Mining,1,homepage,4
+S0213,Data Mining,1,resource,2
+S0213,Data Mining,2,page,1
+S0213,Data Mining,2,url,3
+S0213,Data Mining,2,oucontent,3
+S0213,Data Mining,2,assign,3
+S0213,Data Mining,2,homepage,5
+S0213,Data Mining,2,quiz,2
+S0213,Data Mining,3,quiz,1
+S0213,Data Mining,3,homepage,3
+S0213,Data Mining,3,page,2
+S0213,Data Mining,3,forumng,5
+S0213,Data Mining,3,assign,2
+S0213,Data Mining,4,url,3
+S0213,Data Mining,4,oucontent,4
+S0213,Data Mining,4,subpage,4
+S0213,Data Mining,4,assign,2
+S0213,Data Mining,4,homepage,5
+S0213,Data Mining,4,forumng,2
+S0214,Python,1,assign,2
+S0214,Python,1,page,1
+S0214,Python,1,oucontent,4
+S0214,Python,1,subpage,4
+S0214,Python,1,url,4
+S0214,Python,2,subpage,7
+S0214,Python,2,forumng,5
+S0214,Python,2,resource,1
+S0214,Python,2,page,3
+S0214,Python,2,url,6
+S0214,Python,2,assign,4
+S0214,Python,3,forumng,1
+S0214,Python,3,oucontent,9
+S0214,Python,3,url,13
+S0214,Python,4,url,9
+S0214,Python,4,subpage,6
+S0214,Python,4,homepage,2
+S0214,Python,4,resource,6
+S0214,Python,4,assign,8
+S0215,Machine Learning,1,homepage,7
+S0215,Machine Learning,1,url,7
+S0215,Machine Learning,1,assign,8
+S0215,Machine Learning,1,resource,4
+S0215,Machine Learning,1,quiz,12
+S0215,Machine Learning,2,oucontent,9
+S0215,Machine Learning,2,page,6
+S0215,Machine Learning,2,homepage,8
+S0215,Machine Learning,2,glossary,10
+S0215,Machine Learning,2,quiz,9
+S0215,Machine Learning,2,subpage,9
+S0215,Machine Learning,3,forumng,3
+S0215,Machine Learning,3,oucontent,9
+S0215,Machine Learning,3,assign,6
+S0215,Machine Learning,4,quiz,9
+S0215,Machine Learning,4,homepage,4
+S0215,Machine Learning,4,page,5
+S0216,Recommender Systems,1,assign,7
+S0216,Recommender Systems,1,glossary,12
+S0216,Recommender Systems,1,subpage,12
+S0216,Recommender Systems,2,forumng,12
+S0216,Recommender Systems,2,glossary,13
+S0216,Recommender Systems,2,quiz,8
+S0216,Recommender Systems,3,quiz,14
+S0216,Recommender Systems,3,glossary,8
+S0216,Recommender Systems,3,homepage,12
+S0216,Recommender Systems,3,oucontent,9
+S0216,Recommender Systems,3,url,13
+S0216,Recommender Systems,3,assign,9
+S0216,Recommender Systems,4,oucontent,13
+S0216,Recommender Systems,4,subpage,8
+S0216,Recommender Systems,4,glossary,10
+S0216,Recommender Systems,4,page,9
+S0216,Recommender Systems,4,assign,12
+S0216,Recommender Systems,4,url,8
+S0217,Data Mining,1,page,4
+S0217,Data Mining,1,subpage,3
+S0217,Data Mining,1,url,1
+S0217,Data Mining,1,glossary,3
+S0217,Data Mining,1,resource,4
+S0217,Data Mining,2,oucontent,1
+S0217,Data Mining,2,homepage,2
+S0217,Data Mining,2,assign,2
+S0217,Data Mining,2,resource,2
+S0217,Data Mining,2,subpage,3
+S0217,Data Mining,3,forumng,1
+S0217,Data Mining,3,page,4
+S0217,Data Mining,3,subpage,4
+S0217,Data Mining,3,assign,1
+S0217,Data Mining,3,resource,2
+S0217,Data Mining,3,quiz,2
+S0217,Data Mining,4,forumng,1
+S0217,Data Mining,4,quiz,1
+S0217,Data Mining,4,url,4
+S0217,Data Mining,4,resource,2
+S0217,Data Mining,4,homepage,1
+S0217,Data Mining,4,subpage,3
+S0218,Python,1,url,5
+S0218,Python,1,homepage,2
+S0218,Python,1,oucontent,2
+S0218,Python,1,quiz,5
+S0218,Python,2,resource,2
+S0218,Python,2,oucontent,3
+S0218,Python,2,page,7
+S0218,Python,2,assign,6
+S0218,Python,2,url,7
+S0218,Python,2,homepage,1
+S0218,Python,3,resource,6
+S0218,Python,3,quiz,5
+S0218,Python,3,subpage,4
+S0218,Python,3,glossary,1
+S0218,Python,4,quiz,7
+S0218,Python,4,assign,5
+S0218,Python,4,page,4
+S0218,Python,4,homepage,6
+S0219,Machine Learning,1,page,5
+S0219,Machine Learning,1,quiz,11
+S0219,Machine Learning,1,oucontent,5
+S0219,Machine Learning,1,glossary,11
+S0219,Machine Learning,1,assign,6
+S0219,Machine Learning,1,subpage,7
+S0219,Machine Learning,2,homepage,14
+S0219,Machine Learning,2,quiz,8
+S0219,Machine Learning,2,page,10
+S0219,Machine Learning,2,oucontent,3
+S0219,Machine Learning,3,oucontent,12
+S0219,Machine Learning,3,url,7
+S0219,Machine Learning,3,glossary,4
+S0219,Machine Learning,3,forumng,11
+S0219,Machine Learning,3,subpage,6
+S0219,Machine Learning,3,resource,11
+S0219,Machine Learning,4,assign,7
+S0219,Machine Learning,4,resource,6
+S0219,Machine Learning,4,quiz,10
+S0219,Machine Learning,4,glossary,9
+S0220,Recommender Systems,1,resource,12
+S0220,Recommender Systems,1,forumng,8
+S0220,Recommender Systems,1,quiz,7
+S0220,Recommender Systems,1,homepage,12
+S0220,Recommender Systems,1,page,8
+S0220,Recommender Systems,2,url,8
+S0220,Recommender Systems,2,glossary,15
+S0220,Recommender Systems,2,page,6
+S0220,Recommender Systems,2,oucontent,13
+S0220,Recommender Systems,2,resource,8
+S0220,Recommender Systems,2,subpage,10
+S0220,Recommender Systems,3,page,11
+S0220,Recommender Systems,3,glossary,8
+S0220,Recommender Systems,3,subpage,7
+S0220,Recommender Systems,3,homepage,7
+S0220,Recommender Systems,3,assign,4
+S0220,Recommender Systems,3,resource,9
+S0220,Recommender Systems,4,subpage,7
+S0220,Recommender Systems,4,forumng,7
+S0220,Recommender Systems,4,oucontent,12
+S0220,Recommender Systems,4,homepage,9
+S0220,Recommender Systems,4,assign,12
+S0221,Data Mining,1,url,1
+S0221,Data Mining,1,homepage,1
+S0221,Data Mining,1,assign,3
+S0221,Data Mining,2,page,1
+S0221,Data Mining,2,homepage,2
+S0221,Data Mining,2,quiz,4
+S0221,Data Mining,2,subpage,4
+S0221,Data Mining,2,resource,1
+S0221,Data Mining,3,assign,1
+S0221,Data Mining,3,url,5
+S0221,Data Mining,3,glossary,4
+S0221,Data Mining,3,page,3
+S0221,Data Mining,3,homepage,4
+S0221,Data Mining,4,resource,3
+S0221,Data Mining,4,url,1
+S0221,Data Mining,4,glossary,8
+S0222,Python,1,page,3
+S0222,Python,1,quiz,7
+S0222,Python,1,forumng,8
+S0222,Python,1,url,2
+S0222,Python,2,page,4
+S0222,Python,2,resource,4
+S0222,Python,2,oucontent,5
+S0222,Python,2,subpage,5
+S0222,Python,2,quiz,4
+S0222,Python,3,quiz,7
+S0222,Python,3,forumng,4
+S0222,Python,3,homepage,4
+S0222,Python,3,oucontent,4
+S0222,Python,4,assign,4
+S0222,Python,4,quiz,4
+S0222,Python,4,resource,3
+S0222,Python,4,oucontent,4
+S0222,Python,4,forumng,4
+S0222,Python,4,subpage,1
+S0223,Machine Learning,1,forumng,11
+S0223,Machine Learning,1,url,7
+S0223,Machine Learning,1,oucontent,7
+S0223,Machine Learning,1,homepage,6
+S0223,Machine Learning,2,page,5
+S0223,Machine Learning,2,resource,6
+S0223,Machine Learning,2,glossary,8
+S0223,Machine Learning,2,url,2
+S0223,Machine Learning,2,subpage,8
+S0223,Machine Learning,2,forumng,9
+S0223,Machine Learning,3,assign,9
+S0223,Machine Learning,3,quiz,4
+S0223,Machine Learning,3,subpage,2
+S0223,Machine Learning,4,quiz,3
+S0223,Machine Learning,4,page,7
+S0223,Machine Learning,4,forumng,9
+S0223,Machine Learning,4,resource,12
+S0223,Machine Learning,4,url,9
+S0224,Recommender Systems,1,homepage,6
+S0224,Recommender Systems,1,assign,10
+S0224,Recommender Systems,1,forumng,9
+S0224,Recommender Systems,1,page,10
+S0224,Recommender Systems,1,quiz,15
+S0224,Recommender Systems,1,url,15
+S0224,Recommender Systems,2,subpage,11
+S0224,Recommender Systems,2,resource,8
+S0224,Recommender Systems,2,glossary,12
+S0224,Recommender Systems,2,page,8
+S0224,Recommender Systems,2,assign,16
+S0224,Recommender Systems,3,assign,13
+S0224,Recommender Systems,3,glossary,18
+S0224,Recommender Systems,3,url,14
+S0224,Recommender Systems,3,forumng,9
+S0224,Recommender Systems,3,subpage,15
+S0224,Recommender Systems,3,quiz,11
+S0224,Recommender Systems,4,subpage,14
+S0224,Recommender Systems,4,quiz,8
+S0224,Recommender Systems,4,oucontent,13
+S0224,Recommender Systems,4,url,5
+S0224,Recommender Systems,4,resource,12
+S0224,Recommender Systems,4,homepage,9
+S0225,Data Mining,1,assign,3
+S0225,Data Mining,1,forumng,1
+S0225,Data Mining,1,glossary,3
+S0225,Data Mining,1,page,4
+S0225,Data Mining,1,quiz,3
+S0225,Data Mining,1,url,3
+S0225,Data Mining,2,url,2
+S0225,Data Mining,2,homepage,1
+S0225,Data Mining,2,oucontent,1
+S0225,Data Mining,2,assign,4
+S0225,Data Mining,2,subpage,2
+S0225,Data Mining,3,subpage,3
+S0225,Data Mining,3,resource,3
+S0225,Data Mining,3,forumng,7
+S0225,Data Mining,3,assign,5
+S0225,Data Mining,3,quiz,3
+S0225,Data Mining,3,glossary,1
+S0225,Data Mining,4,page,4
+S0225,Data Mining,4,forumng,1
+S0225,Data Mining,4,subpage,3
+S0225,Data Mining,4,homepage,3
+S0225,Data Mining,4,resource,3
+S0225,Data Mining,4,quiz,2
+S0226,Python,1,glossary,8
+S0226,Python,1,page,2
+S0226,Python,1,forumng,5
+S0226,Python,1,assign,4
+S0226,Python,2,quiz,3
+S0226,Python,2,assign,4
+S0226,Python,2,glossary,3
+S0226,Python,3,oucontent,4
+S0226,Python,3,subpage,2
+S0226,Python,3,url,3
+S0226,Python,3,homepage,2
+S0226,Python,3,resource,2
+S0226,Python,4,oucontent,6
+S0226,Python,4,subpage,9
+S0226,Python,4,forumng,4
+S0226,Python,4,assign,5
+S0226,Python,4,page,6
+S0227,Machine Learning,1,oucontent,6
+S0227,Machine Learning,1,assign,7
+S0227,Machine Learning,1,homepage,3
+S0227,Machine Learning,1,quiz,6
+S0227,Machine Learning,2,assign,10
+S0227,Machine Learning,2,url,9
+S0227,Machine Learning,2,forumng,7
+S0227,Machine Learning,2,glossary,10
+S0227,Machine Learning,2,resource,5
+S0227,Machine Learning,3,oucontent,4
+S0227,Machine Learning,3,forumng,6
+S0227,Machine Learning,3,quiz,7
+S0227,Machine Learning,4,glossary,6
+S0227,Machine Learning,4,assign,6
+S0227,Machine Learning,4,page,6
+S0228,Recommender Systems,1,forumng,12
+S0228,Recommender Systems,1,homepage,9
+S0228,Recommender Systems,1,glossary,10
+S0228,Recommender Systems,2,url,6
+S0228,Recommender Systems,2,quiz,10
+S0228,Recommender Systems,2,homepage,6
+S0228,Recommender Systems,2,assign,9
+S0228,Recommender Systems,2,glossary,13
+S0228,Recommender Systems,3,oucontent,15
+S0228,Recommender Systems,3,subpage,9
+S0228,Recommender Systems,3,page,11
+S0228,Recommender Systems,3,glossary,12
+S0228,Recommender Systems,3,forumng,5
+S0228,Recommender Systems,4,oucontent,8
+S0228,Recommender Systems,4,homepage,14
+S0228,Recommender Systems,4,assign,17
+S0228,Recommender Systems,4,resource,6
+S0229,Data Mining,1,glossary,2
+S0229,Data Mining,1,page,1
+S0229,Data Mining,1,quiz,1
+S0229,Data Mining,2,resource,3
+S0229,Data Mining,2,oucontent,5
+S0229,Data Mining,2,quiz,1
+S0229,Data Mining,2,page,2
+S0229,Data Mining,3,forumng,3
+S0229,Data Mining,3,homepage,4
+S0229,Data Mining,3,url,1
+S0229,Data Mining,3,page,4
+S0229,Data Mining,3,subpage,3
+S0229,Data Mining,3,resource,2
+S0229,Data Mining,4,oucontent,1
+S0229,Data Mining,4,url,6
+S0229,Data Mining,4,homepage,1
+S0229,Data Mining,4,resource,6
+S0229,Data Mining,4,subpage,5
+S0230,Python,1,resource,7
+S0230,Python,1,assign,4
+S0230,Python,1,quiz,7
+S0230,Python,1,glossary,6
+S0230,Python,1,url,6
+S0230,Python,2,homepage,7
+S0230,Python,2,glossary,2
+S0230,Python,2,quiz,4
+S0230,Python,2,url,6
+S0230,Python,2,assign,4
+S0230,Python,2,oucontent,6
+S0230,Python,3,forumng,4
+S0230,Python,3,quiz,2
+S0230,Python,3,resource,5
+S0230,Python,3,assign,1
+S0230,Python,3,homepage,5
+S0230,Python,4,quiz,5
+S0230,Python,4,oucontent,4
+S0230,Python,4,resource,6
+S0230,Python,4,forumng,3
+S0230,Python,4,homepage,3
+S0230,Python,4,url,5
+S0231,Machine Learning,1,resource,8
+S0231,Machine Learning,1,subpage,4
+S0231,Machine Learning,1,forumng,11
+S0231,Machine Learning,2,forumng,9
+S0231,Machine Learning,2,resource,5
+S0231,Machine Learning,2,glossary,9
+S0231,Machine Learning,2,quiz,11
+S0231,Machine Learning,2,page,5
+S0231,Machine Learning,3,forumng,7
+S0231,Machine Learning,3,assign,5
+S0231,Machine Learning,3,page,5
+S0231,Machine Learning,3,subpage,9
+S0231,Machine Learning,3,url,5
+S0231,Machine Learning,3,resource,7
+S0231,Machine Learning,4,assign,11
+S0231,Machine Learning,4,forumng,8
+S0231,Machine Learning,4,resource,5
+S0231,Machine Learning,4,homepage,4
+S0232,Recommender Systems,1,page,11
+S0232,Recommender Systems,1,quiz,13
+S0232,Recommender Systems,1,resource,7
+S0232,Recommender Systems,1,subpage,12
+S0232,Recommender Systems,1,homepage,10
+S0232,Recommender Systems,2,subpage,13
+S0232,Recommender Systems,2,glossary,5
+S0232,Recommender Systems,2,quiz,5
+S0232,Recommender Systems,2,resource,13
+S0232,Recommender Systems,2,homepage,10
+S0232,Recommender Systems,2,forumng,14
+S0232,Recommender Systems,3,page,9
+S0232,Recommender Systems,3,glossary,7
+S0232,Recommender Systems,3,quiz,12
+S0232,Recommender Systems,3,oucontent,10
+S0232,Recommender Systems,3,forumng,5
+S0232,Recommender Systems,4,url,14
+S0232,Recommender Systems,4,oucontent,5
+S0232,Recommender Systems,4,forumng,6
+S0232,Recommender Systems,4,homepage,9
+S0233,Data Mining,1,url,1
+S0233,Data Mining,1,resource,1
+S0233,Data Mining,1,oucontent,1
+S0233,Data Mining,1,page,2
+S0233,Data Mining,1,glossary,1
+S0233,Data Mining,2,forumng,7
+S0233,Data Mining,2,subpage,3
+S0233,Data Mining,2,homepage,2
+S0233,Data Mining,2,oucontent,2
+S0233,Data Mining,2,quiz,2
+S0233,Data Mining,2,assign,3
+S0233,Data Mining,3,resource,4
+S0233,Data Mining,3,assign,1
+S0233,Data Mining,3,quiz,3
+S0233,Data Mining,4,assign,5
+S0233,Data Mining,4,quiz,1
+S0233,Data Mining,4,homepage,4
+S0233,Data Mining,4,subpage,4
+S0233,Data Mining,4,oucontent,3
+S0233,Data Mining,4,url,2
+S0234,Python,1,oucontent,2
+S0234,Python,1,url,1
+S0234,Python,1,assign,2
+S0234,Python,1,forumng,1
+S0234,Python,1,page,3
+S0234,Python,2,assign,5
+S0234,Python,2,page,5
+S0234,Python,2,oucontent,2
+S0234,Python,3,subpage,3
+S0234,Python,3,quiz,5
+S0234,Python,3,homepage,3
+S0234,Python,4,oucontent,7
+S0234,Python,4,glossary,7
+S0234,Python,4,assign,3
+S0235,Machine Learning,1,resource,13
+S0235,Machine Learning,1,oucontent,8
+S0235,Machine Learning,1,forumng,9
+S0235,Machine Learning,1,homepage,8
+S0235,Machine Learning,2,glossary,4
+S0235,Machine Learning,2,page,4
+S0235,Machine Learning,2,homepage,4
+S0235,Machine Learning,3,page,7
+S0235,Machine Learning,3,resource,5
+S0235,Machine Learning,3,oucontent,8
+S0235,Machine Learning,3,glossary,4
+S0235,Machine Learning,4,glossary,7
+S0235,Machine Learning,4,oucontent,1
+S0235,Machine Learning,4,resource,7
+S0236,Recommender Systems,1,resource,15
+S0236,Recommender Systems,1,oucontent,14
+S0236,Recommender Systems,1,forumng,8
+S0236,Recommender Systems,1,assign,12
+S0236,Recommender Systems,1,subpage,12
+S0236,Recommender Systems,2,subpage,16
+S0236,Recommender Systems,2,homepage,10
+S0236,Recommender Systems,2,resource,6
+S0236,Recommender Systems,2,oucontent,15
+S0236,Recommender Systems,3,forumng,10
+S0236,Recommender Systems,3,glossary,15
+S0236,Recommender Systems,3,page,7
+S0236,Recommender Systems,4,resource,13
+S0236,Recommender Systems,4,oucontent,11
+S0236,Recommender Systems,4,assign,7
+S0237,Data Mining,1,url,3
+S0237,Data Mining,1,subpage,3
+S0237,Data Mining,1,resource,4
+S0237,Data Mining,1,homepage,5
+S0237,Data Mining,1,forumng,1
+S0237,Data Mining,2,quiz,1
+S0237,Data Mining,2,oucontent,1
+S0237,Data Mining,2,glossary,1
+S0237,Data Mining,3,subpage,1
+S0237,Data Mining,3,url,4
+S0237,Data Mining,3,assign,3
+S0237,Data Mining,3,quiz,1
+S0237,Data Mining,4,quiz,6
+S0237,Data Mining,4,resource,3
+S0237,Data Mining,4,forumng,2
+S0237,Data Mining,4,oucontent,1
+S0237,Data Mining,4,page,4
+S0237,Data Mining,4,subpage,3
+S0238,Python,1,oucontent,5
+S0238,Python,1,forumng,7
+S0238,Python,1,glossary,3
+S0238,Python,1,homepage,5
+S0238,Python,1,subpage,1
+S0238,Python,2,page,5
+S0238,Python,2,resource,4
+S0238,Python,2,quiz,9
+S0238,Python,2,subpage,2
+S0238,Python,3,oucontent,6
+S0238,Python,3,page,7
+S0238,Python,3,subpage,11
+S0238,Python,3,homepage,1
+S0238,Python,3,forumng,8
+S0238,Python,4,quiz,5
+S0238,Python,4,subpage,3
+S0238,Python,4,url,6
+S0238,Python,4,homepage,7
+S0238,Python,4,forumng,3
+S0239,Machine Learning,1,oucontent,7
+S0239,Machine Learning,1,assign,5
+S0239,Machine Learning,1,glossary,10
+S0239,Machine Learning,1,url,6
+S0239,Machine Learning,1,quiz,7
+S0239,Machine Learning,2,page,6
+S0239,Machine Learning,2,url,3
+S0239,Machine Learning,2,homepage,12
+S0239,Machine Learning,3,glossary,4
+S0239,Machine Learning,3,subpage,9
+S0239,Machine Learning,3,page,8
+S0239,Machine Learning,3,resource,10
+S0239,Machine Learning,3,quiz,6
+S0239,Machine Learning,4,quiz,9
+S0239,Machine Learning,4,homepage,7
+S0239,Machine Learning,4,resource,4
+S0239,Machine Learning,4,page,5
+S0239,Machine Learning,4,oucontent,6
+S0239,Machine Learning,4,glossary,3
+S0240,Recommender Systems,1,resource,11
+S0240,Recommender Systems,1,quiz,10
+S0240,Recommender Systems,1,homepage,20
+S0240,Recommender Systems,1,oucontent,16
+S0240,Recommender Systems,2,subpage,4
+S0240,Recommender Systems,2,glossary,12
+S0240,Recommender Systems,2,forumng,10
+S0240,Recommender Systems,2,url,14
+S0240,Recommender Systems,2,page,13
+S0240,Recommender Systems,2,oucontent,10
+S0240,Recommender Systems,3,url,7
+S0240,Recommender Systems,3,page,6
+S0240,Recommender Systems,3,glossary,14
+S0240,Recommender Systems,3,oucontent,13
+S0240,Recommender Systems,3,forumng,8
+S0240,Recommender Systems,4,page,13
+S0240,Recommender Systems,4,forumng,10
+S0240,Recommender Systems,4,glossary,11
+S0240,Recommender Systems,4,assign,9

@@ -1,0 +1,5 @@
+# Recommender Systems concepts - Offline educational sample
+
+Content-based filtering can use TF-IDF vector representations of a learning resource's title, topic, and description. Cosine similarity estimates the match between a student's expressed learning goal and each resource. For cold-start students with no recorded history, content-based methods can provide meaningful recommendations without inventing past interactions.
+
+Collaborative filtering uses multiple people's interactions with the same item catalog. Truncated SVD represents sparse student-resource interaction matrices with latent factors. Hybrid recommendations combine content matching, collaborative patterns, explicit feedback and task context when those signals are available. New student accounts do not have enough interaction history for collaborative filtering. Rank quality can be evaluated on held-out historical interactions using Precision at K, Recall at K, and normalized discounted cumulative gain (NDCG) at K. Evaluation on synthetic data demonstrates an algorithm, not real improvements in student learning outcomes.

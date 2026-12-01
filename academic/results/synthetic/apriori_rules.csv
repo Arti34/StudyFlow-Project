@@ -1,0 +1,265 @@
+antecedent,consequent,support,confidence,lift,antecedent_support,consequent_support
+"page, subpage",resource,0.0792,0.472,1.079,0.1677,0.4375
+"quiz, url",glossary,0.0938,0.4663,1.046,0.201,0.4458
+"glossary, url",quiz,0.0938,0.4865,1.0425,0.1927,0.4667
+"forumng, subpage",homepage,0.0865,0.4637,1.0233,0.1865,0.4531
+resource,subpage,0.1948,0.4452,1.0177,0.4375,0.4375
+subpage,resource,0.1948,0.4452,1.0177,0.4375,0.4375
+"page, resource",subpage,0.0792,0.4444,1.0159,0.1781,0.4375
+"assign, oucontent",page,0.0885,0.4381,1.0135,0.2021,0.4323
+"assign, glossary",quiz,0.0906,0.4677,1.0023,0.1938,0.4667
+"resource, url",forumng,0.0802,0.4611,1.0014,0.174,0.4604
+url,forumng,0.2104,0.4591,0.9971,0.4583,0.4604
+forumng,url,0.2104,0.457,0.9971,0.4604,0.4583
+"glossary, quiz",url,0.0938,0.4569,0.9968,0.2052,0.4583
+"assign, quiz",page,0.0938,0.4306,0.9961,0.2177,0.4323
+"forumng, homepage",subpage,0.0865,0.4346,0.9933,0.199,0.4375
+page,quiz,0.2,0.4627,0.9914,0.4323,0.4667
+quiz,page,0.2,0.4286,0.9914,0.4667,0.4323
+"page, url",assign,0.0854,0.474,0.9913,0.1802,0.4781
+"forumng, quiz",page,0.0865,0.4278,0.9897,0.2021,0.4323
+"assign, page",quiz,0.0938,0.4615,0.989,0.2031,0.4667
+subpage,homepage,0.1958,0.4476,0.9878,0.4375,0.4531
+homepage,subpage,0.1958,0.4322,0.9878,0.4531,0.4375
+"assign, forumng",page,0.0906,0.4265,0.9865,0.2125,0.4323
+glossary,quiz,0.2052,0.4603,0.9863,0.4458,0.4667
+quiz,glossary,0.2052,0.4397,0.9863,0.4667,0.4458
+"resource, url",subpage,0.075,0.4311,0.9855,0.174,0.4375
+page,assign,0.2031,0.4699,0.9828,0.4323,0.4781
+assign,page,0.2031,0.4248,0.9828,0.4781,0.4323
+"page, quiz",assign,0.0938,0.4688,0.9804,0.2,0.4781
+"forumng, page",assign,0.0906,0.4677,0.9783,0.1938,0.4781
+"quiz, resource",page,0.076,0.422,0.9761,0.1802,0.4323
+quiz,assign,0.2177,0.4665,0.9757,0.4667,0.4781
+assign,quiz,0.2177,0.4553,0.9757,0.4781,0.4667
+"quiz, url",assign,0.0938,0.4663,0.9753,0.201,0.4781
+"oucontent, subpage",homepage,0.0792,0.4419,0.9751,0.1792,0.4531
+page,forumng,0.1938,0.4482,0.9735,0.4323,0.4604
+forumng,page,0.1938,0.4208,0.9735,0.4604,0.4323
+"oucontent, page",assign,0.0885,0.4645,0.9715,0.1906,0.4781
+"assign, page",forumng,0.0906,0.4462,0.969,0.2031,0.4604
+"assign, url",forumng,0.0927,0.445,0.9665,0.2083,0.4604
+forumng,assign,0.2125,0.4615,0.9653,0.4604,0.4781
+assign,forumng,0.2125,0.4444,0.9653,0.4781,0.4604
+"homepage, page",forumng,0.0792,0.4444,0.9653,0.1781,0.4604
+"assign, url",quiz,0.0938,0.45,0.9643,0.2083,0.4667
+"homepage, subpage",forumng,0.0865,0.4415,0.9589,0.1958,0.4604
+"forumng, resource",assign,0.0844,0.4576,0.9571,0.1844,0.4781
+"forumng, page",quiz,0.0865,0.4462,0.9562,0.1938,0.4667
+resource,glossary,0.1865,0.4262,0.9559,0.4375,0.4458
+glossary,resource,0.1865,0.4182,0.9559,0.4458,0.4375
+page,oucontent,0.1906,0.441,0.9556,0.4323,0.4615
+"forumng, resource",subpage,0.0771,0.4181,0.9556,0.1844,0.4375
+"homepage, resource",subpage,0.0771,0.4181,0.9556,0.1844,0.4375
+oucontent,page,0.1906,0.4131,0.9556,0.4615,0.4323
+homepage,forumng,0.199,0.4391,0.9537,0.4531,0.4604
+forumng,homepage,0.199,0.4321,0.9537,0.4604,0.4531
+"oucontent, quiz",page,0.0802,0.4118,0.9525,0.1948,0.4323
+"forumng, glossary",quiz,0.0833,0.4444,0.9524,0.1875,0.4667
+"assign, forumng",url,0.0927,0.4363,0.9519,0.2125,0.4583
+"quiz, resource",subpage,0.075,0.4162,0.9513,0.1802,0.4375
+url,assign,0.2083,0.4545,0.9507,0.4583,0.4781
+assign,url,0.2083,0.4357,0.9507,0.4781,0.4583
+"forumng, resource",url,0.0802,0.435,0.9492,0.1844,0.4583
+"assign, url",page,0.0854,0.41,0.9484,0.2083,0.4323
+"quiz, resource",glossary,0.076,0.422,0.9465,0.1802,0.4458
+"quiz, url",forumng,0.0875,0.4352,0.9453,0.201,0.4604
+"forumng, subpage",resource,0.0771,0.4134,0.9449,0.1865,0.4375
+"forumng, quiz",url,0.0875,0.433,0.9447,0.2021,0.4583
+"assign, page",oucontent,0.0885,0.4359,0.9446,0.2031,0.4615
+glossary,url,0.1927,0.4322,0.9431,0.4458,0.4583
+url,glossary,0.1927,0.4205,0.9431,0.4583,0.4458
+homepage,url,0.1958,0.4322,0.9429,0.4531,0.4583
+url,homepage,0.1958,0.4273,0.9429,0.4583,0.4531
+glossary,oucontent,0.1938,0.4346,0.9418,0.4458,0.4615
+oucontent,glossary,0.1938,0.4199,0.9418,0.4615,0.4458
+page,resource,0.1781,0.412,0.9418,0.4323,0.4375
+resource,page,0.1781,0.4071,0.9418,0.4375,0.4323
+homepage,quiz,0.199,0.4391,0.9409,0.4531,0.4667
+quiz,homepage,0.199,0.4263,0.9409,0.4667,0.4531
+"assign, resource",forumng,0.0844,0.4332,0.9408,0.1948,0.4604
+url,oucontent,0.199,0.4341,0.9407,0.4583,0.4615
+oucontent,url,0.199,0.4312,0.9407,0.4615,0.4583
+forumng,quiz,0.2021,0.4389,0.9405,0.4604,0.4667
+quiz,forumng,0.2021,0.433,0.9405,0.4667,0.4604
+"quiz, subpage",resource,0.075,0.4114,0.9404,0.1823,0.4375
+subpage,url,0.1885,0.431,0.9403,0.4375,0.4583
+url,subpage,0.1885,0.4114,0.9403,0.4583,0.4375
+"resource, subpage",page,0.0792,0.4064,0.9401,0.1948,0.4323
+url,quiz,0.201,0.4386,0.9399,0.4583,0.4667
+quiz,url,0.201,0.4308,0.9399,0.4667,0.4583
+"assign, quiz",url,0.0938,0.4306,0.9395,0.2177,0.4583
+"page, quiz",forumng,0.0865,0.4323,0.9389,0.2,0.4604
+"homepage, oucontent",url,0.0833,0.4301,0.9384,0.1938,0.4583
+"assign, homepage",subpage,0.0813,0.4105,0.9383,0.1979,0.4375
+subpage,assign,0.1958,0.4476,0.9362,0.4375,0.4781
+assign,subpage,0.1958,0.4096,0.9362,0.4781,0.4375
+"homepage, url",forumng,0.0844,0.4309,0.9358,0.1958,0.4604
+"oucontent, quiz",glossary,0.0813,0.4171,0.9356,0.1948,0.4458
+"homepage, oucontent",subpage,0.0792,0.4086,0.9339,0.1938,0.4375
+"glossary, page",assign,0.0781,0.4464,0.9337,0.175,0.4781
+"assign, quiz",glossary,0.0906,0.4163,0.9337,0.2177,0.4458
+"assign, glossary",page,0.0781,0.4032,0.9328,0.1938,0.4323
+resource,assign,0.1948,0.4452,0.9312,0.4375,0.4781
+assign,resource,0.1948,0.4074,0.9312,0.4781,0.4375
+resource,homepage,0.1844,0.4214,0.93,0.4375,0.4531
+homepage,resource,0.1844,0.4069,0.93,0.4531,0.4375
+"glossary, subpage",quiz,0.075,0.4337,0.9294,0.1729,0.4667
+"page, url",quiz,0.0781,0.4335,0.929,0.1802,0.4667
+"page, url",forumng,0.0771,0.4277,0.929,0.1802,0.4604
+homepage,oucontent,0.1938,0.4276,0.9266,0.4531,0.4615
+oucontent,homepage,0.1938,0.4199,0.9266,0.4615,0.4531
+subpage,forumng,0.1865,0.4262,0.9257,0.4375,0.4604
+forumng,subpage,0.1865,0.405,0.9257,0.4604,0.4375
+"forumng, homepage",url,0.0844,0.4241,0.9253,0.199,0.4583
+"forumng, quiz",glossary,0.0833,0.4124,0.9249,0.2021,0.4458
+"oucontent, url",homepage,0.0833,0.4188,0.9244,0.199,0.4531
+"glossary, quiz",assign,0.0906,0.4416,0.9237,0.2052,0.4781
+"quiz, subpage",glossary,0.075,0.4114,0.9228,0.1823,0.4458
+"homepage, url",oucontent,0.0833,0.4255,0.9221,0.1958,0.4615
+"forumng, url",assign,0.0927,0.4406,0.9215,0.2104,0.4781
+"forumng, homepage",page,0.0792,0.3979,0.9205,0.199,0.4323
+"assign, page",url,0.0854,0.4205,0.9175,0.2031,0.4583
+oucontent,assign,0.2021,0.4379,0.9159,0.4615,0.4781
+assign,oucontent,0.2021,0.4227,0.9159,0.4781,0.4615
+"assign, subpage",homepage,0.0813,0.4149,0.9156,0.1958,0.4531
+resource,forumng,0.1844,0.4214,0.9153,0.4375,0.4604
+forumng,resource,0.1844,0.4005,0.9153,0.4604,0.4375
+"page, resource",quiz,0.076,0.4269,0.9148,0.1781,0.4667
+homepage,assign,0.1979,0.4368,0.9135,0.4531,0.4781
+assign,homepage,0.1979,0.4139,0.9135,0.4781,0.4531
+glossary,forumng,0.1875,0.4206,0.9134,0.4458,0.4604
+forumng,glossary,0.1875,0.4072,0.9134,0.4604,0.4458
+"oucontent, subpage",url,0.075,0.4186,0.9133,0.1792,0.4583
+forumng,oucontent,0.1938,0.4208,0.9119,0.4604,0.4615
+oucontent,forumng,0.1938,0.4199,0.9119,0.4615,0.4604
+"oucontent, quiz",url,0.0813,0.4171,0.9101,0.1948,0.4583
+"forumng, quiz",homepage,0.0833,0.4124,0.9101,0.2021,0.4531
+"homepage, quiz",forumng,0.0833,0.4188,0.9097,0.199,0.4604
+page,url,0.1802,0.4169,0.9095,0.4323,0.4583
+url,page,0.1802,0.3932,0.9095,0.4583,0.4323
+page,homepage,0.1781,0.412,0.9093,0.4323,0.4531
+homepage,page,0.1781,0.3931,0.9093,0.4531,0.4323
+"subpage, url",resource,0.075,0.3978,0.9092,0.1885,0.4375
+"forumng, glossary",url,0.0781,0.4167,0.9091,0.1875,0.4583
+glossary,assign,0.1938,0.4346,0.9089,0.4458,0.4781
+assign,glossary,0.1938,0.4052,0.9089,0.4781,0.4458
+"quiz, subpage",homepage,0.075,0.4114,0.908,0.1823,0.4531
+page,glossary,0.175,0.4048,0.908,0.4323,0.4458
+glossary,page,0.175,0.3925,0.908,0.4458,0.4323
+"forumng, oucontent",page,0.076,0.3925,0.9079,0.1938,0.4323
+"assign, forumng",resource,0.0844,0.3971,0.9076,0.2125,0.4375
+oucontent,quiz,0.1948,0.4221,0.9045,0.4615,0.4667
+quiz,oucontent,0.1948,0.4174,0.9045,0.4667,0.4615
+"assign, resource",subpage,0.0771,0.3957,0.9045,0.1948,0.4375
+"forumng, page",homepage,0.0792,0.4086,0.9017,0.1938,0.4531
+"oucontent, page",quiz,0.0802,0.4208,0.9016,0.1906,0.4667
+"assign, subpage",resource,0.0771,0.3936,0.8997,0.1958,0.4375
+"homepage, subpage",resource,0.0771,0.3936,0.8997,0.1958,0.4375
+"quiz, url",page,0.0781,0.3886,0.8989,0.201,0.4323
+"glossary, oucontent",quiz,0.0813,0.4194,0.8986,0.1938,0.4667
+"forumng, homepage",quiz,0.0833,0.4188,0.8975,0.199,0.4667
+"forumng, quiz",assign,0.0865,0.4278,0.8948,0.2021,0.4781
+subpage,quiz,0.1823,0.4167,0.8929,0.4375,0.4667
+quiz,subpage,0.1823,0.3906,0.8929,0.4667,0.4375
+"oucontent, url",glossary,0.0792,0.3979,0.8925,0.199,0.4458
+"assign, homepage",forumng,0.0813,0.4105,0.8916,0.1979,0.4604
+"glossary, oucontent",url,0.0792,0.4086,0.8915,0.1938,0.4583
+"forumng, url",quiz,0.0875,0.4158,0.8911,0.2104,0.4667
+"assign, homepage",quiz,0.0823,0.4158,0.891,0.1979,0.4667
+"glossary, url",oucontent,0.0792,0.4108,0.8902,0.1927,0.4615
+"assign, homepage",oucontent,0.0813,0.4105,0.8896,0.1979,0.4615
+subpage,oucontent,0.1792,0.4095,0.8875,0.4375,0.4615
+resource,oucontent,0.1792,0.4095,0.8875,0.4375,0.4615
+oucontent,subpage,0.1792,0.3883,0.8875,0.4615,0.4375
+oucontent,resource,0.1792,0.3883,0.8875,0.4615,0.4375
+"assign, oucontent",homepage,0.0813,0.4021,0.8873,0.2021,0.4531
+page,subpage,0.1677,0.388,0.8867,0.4323,0.4375
+subpage,page,0.1677,0.3833,0.8867,0.4375,0.4323
+subpage,glossary,0.1729,0.3952,0.8865,0.4375,0.4458
+glossary,subpage,0.1729,0.3879,0.8865,0.4458,0.4375
+"forumng, url",homepage,0.0844,0.401,0.8849,0.2104,0.4531
+"oucontent, quiz",assign,0.0823,0.4225,0.8836,0.1948,0.4781
+resource,quiz,0.1802,0.4119,0.8827,0.4375,0.4667
+"oucontent, quiz",forumng,0.0792,0.4064,0.8827,0.1948,0.4604
+quiz,resource,0.1802,0.3862,0.8827,0.4667,0.4375
+"glossary, quiz",forumng,0.0833,0.4061,0.882,0.2052,0.4604
+"homepage, page",assign,0.075,0.4211,0.8806,0.1781,0.4781
+"glossary, url",forumng,0.0781,0.4054,0.8805,0.1927,0.4604
+"forumng, oucontent",glossary,0.076,0.3925,0.8803,0.1938,0.4458
+"forumng, oucontent",url,0.0781,0.4032,0.8798,0.1938,0.4583
+"forumng, glossary",oucontent,0.076,0.4056,0.8789,0.1875,0.4615
+"homepage, oucontent",assign,0.0813,0.4194,0.8771,0.1938,0.4781
+"assign, homepage",page,0.075,0.3789,0.8766,0.1979,0.4323
+"homepage, subpage",oucontent,0.0792,0.4043,0.876,0.1958,0.4615
+"quiz, url",oucontent,0.0813,0.4041,0.8758,0.201,0.4615
+"assign, glossary",forumng,0.0781,0.4032,0.8758,0.1938,0.4604
+"forumng, oucontent",quiz,0.0792,0.4086,0.8756,0.1938,0.4667
+"oucontent, url",quiz,0.0813,0.4084,0.8751,0.199,0.4667
+"glossary, resource",quiz,0.076,0.4078,0.8739,0.1865,0.4667
+"resource, subpage",homepage,0.0771,0.3957,0.8733,0.1948,0.4531
+"assign, oucontent",quiz,0.0823,0.4072,0.8726,0.2021,0.4667
+"quiz, subpage",assign,0.076,0.4171,0.8725,0.1823,0.4781
+"assign, forumng",quiz,0.0865,0.4069,0.8718,0.2125,0.4667
+"forumng, glossary",assign,0.0781,0.4167,0.8715,0.1875,0.4781
+"forumng, url",resource,0.0802,0.3812,0.8713,0.2104,0.4375
+"assign, subpage",url,0.0781,0.3989,0.8704,0.1958,0.4583
+"page, quiz",oucontent,0.0802,0.401,0.8691,0.2,0.4615
+"page, quiz",resource,0.076,0.3802,0.869,0.2,0.4375
+"assign, glossary",url,0.0771,0.3978,0.868,0.1938,0.4583
+"forumng, page",url,0.0771,0.3978,0.868,0.1938,0.4583
+"homepage, subpage",assign,0.0813,0.4149,0.8678,0.1958,0.4781
+resource,url,0.174,0.3976,0.8675,0.4375,0.4583
+url,resource,0.174,0.3795,0.8675,0.4583,0.4375
+"subpage, url",assign,0.0781,0.4144,0.8666,0.1885,0.4781
+"oucontent, page",forumng,0.076,0.3989,0.8664,0.1906,0.4604
+"homepage, quiz",assign,0.0823,0.4136,0.8651,0.199,0.4781
+"forumng, subpage",assign,0.0771,0.4134,0.8646,0.1865,0.4781
+"assign, page",glossary,0.0781,0.3846,0.8627,0.2031,0.4458
+"assign, quiz",forumng,0.0865,0.3971,0.8625,0.2177,0.4604
+"subpage, url",oucontent,0.075,0.3978,0.862,0.1885,0.4615
+"oucontent, url",subpage,0.075,0.377,0.8616,0.199,0.4375
+"homepage, quiz",subpage,0.075,0.377,0.8616,0.199,0.4375
+"resource, subpage",forumng,0.0771,0.3957,0.8595,0.1948,0.4604
+"glossary, quiz",oucontent,0.0813,0.3959,0.858,0.2052,0.4615
+"quiz, url",homepage,0.0781,0.3886,0.8576,0.201,0.4531
+"assign, url",subpage,0.0781,0.375,0.8571,0.2083,0.4375
+"homepage, quiz",url,0.0781,0.3927,0.8567,0.199,0.4583
+glossary,homepage,0.1729,0.3879,0.8559,0.4458,0.4531
+homepage,glossary,0.1729,0.3816,0.8559,0.4531,0.4458
+"homepage, url",quiz,0.0781,0.3989,0.8549,0.1958,0.4667
+"assign, subpage",forumng,0.0771,0.3936,0.8549,0.1958,0.4604
+"forumng, oucontent",assign,0.0792,0.4086,0.8546,0.1938,0.4781
+"forumng, homepage",assign,0.0813,0.4084,0.8541,0.199,0.4781
+"oucontent, url",forumng,0.0781,0.3927,0.8529,0.199,0.4604
+"glossary, oucontent",forumng,0.076,0.3925,0.8524,0.1938,0.4604
+"page, quiz",url,0.0781,0.3906,0.8523,0.2,0.4583
+"assign, oucontent",forumng,0.0792,0.3918,0.8509,0.2021,0.4604
+"forumng, page",oucontent,0.076,0.3925,0.8505,0.1938,0.4615
+"assign, homepage",url,0.0771,0.3895,0.8498,0.1979,0.4583
+"forumng, quiz",oucontent,0.0792,0.3918,0.8489,0.2021,0.4615
+"forumng, url",page,0.0771,0.3663,0.8474,0.2104,0.4323
+"glossary, quiz",resource,0.076,0.3706,0.847,0.2052,0.4375
+"assign, forumng",homepage,0.0813,0.3824,0.8438,0.2125,0.4531
+"resource, subpage",url,0.075,0.385,0.8401,0.1948,0.4583
+"glossary, url",assign,0.0771,0.4,0.8366,0.1927,0.4781
+"glossary, quiz",subpage,0.075,0.3655,0.8354,0.2052,0.4375
+"assign, quiz",homepage,0.0823,0.378,0.8342,0.2177,0.4531
+"forumng, url",glossary,0.0781,0.3713,0.8328,0.2104,0.4458
+"assign, subpage",quiz,0.076,0.3883,0.8321,0.1958,0.4667
+"assign, url",glossary,0.0771,0.37,0.8299,0.2083,0.4458
+"assign, forumng",subpage,0.0771,0.3627,0.8291,0.2125,0.4375
+"resource, subpage",assign,0.0771,0.3957,0.8277,0.1948,0.4781
+"resource, subpage",quiz,0.075,0.385,0.8251,0.1948,0.4667
+"assign, forumng",glossary,0.0781,0.3676,0.8246,0.2125,0.4458
+"homepage, url",assign,0.0771,0.3936,0.8233,0.1958,0.4781
+"assign, oucontent",url,0.076,0.3763,0.821,0.2021,0.4583
+"homepage, subpage",quiz,0.075,0.383,0.8207,0.1958,0.4667
+"assign, quiz",oucontent,0.0823,0.378,0.8191,0.2177,0.4615
+"assign, url",homepage,0.0771,0.37,0.8166,0.2083,0.4531
+"assign, page",homepage,0.075,0.3692,0.8149,0.2031,0.4531
+"assign, forumng",oucontent,0.0792,0.3725,0.8073,0.2125,0.4615
+"forumng, url",oucontent,0.0781,0.3713,0.8046,0.2104,0.4615
+"oucontent, url",assign,0.076,0.3822,0.7994,0.199,0.4781
+"assign, quiz",subpage,0.076,0.3493,0.7984,0.2177,0.4375
+"assign, url",oucontent,0.076,0.365,0.791,0.2083,0.4615

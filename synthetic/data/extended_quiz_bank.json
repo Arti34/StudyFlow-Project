@@ -1,0 +1,542 @@
+[
+  {
+    "topic_id": "DM-T01",
+    "bank_id": "DM-T01-X1",
+    "kind": "single_choice",
+    "question": "Before fitting a model, a student wants to inspect missing values. Which activity is most appropriate?",
+    "options": [
+      "Exploratory Data Analysis",
+      "Association rule generation",
+      "Hyperparameter deployment",
+      "Matrix factorization"
+    ],
+    "correct": "A",
+    "explanation": "EDA examines missing values before choosing model preprocessing.",
+    "provenance": "synthetic_curated_v141"
+  },
+  {
+    "topic_id": "DM-T01",
+    "bank_id": "DM-T01-X2",
+    "kind": "single_choice",
+    "question": "Which activity helps a student understand a numerical feature's distribution?",
+    "options": [
+      "Minimizing association lift",
+      "Visualizing a histogram",
+      "Ranking user-item matches",
+      "Filtering frequent itemsets"
+    ],
+    "correct": "B",
+    "explanation": "EDA visualizations reveal how values are distributed.",
+    "provenance": "synthetic_curated_v141"
+  },
+  {
+    "topic_id": "DM-T01",
+    "bank_id": "DM-T01-X3",
+    "kind": "single_choice",
+    "question": "A student is looking for relationships and unexpected patterns in a dataset before modeling. Which stage fits?",
+    "options": [
+      "Model serving",
+      "Recommendation delivery",
+      "Exploratory Data Analysis",
+      "Hyperparameter rollback"
+    ],
+    "correct": "C",
+    "explanation": "EDA investigates patterns and relationships in the data.",
+    "provenance": "synthetic_curated_v141"
+  },
+  {
+    "topic_id": "DM-T02",
+    "bank_id": "DM-T02-X1",
+    "kind": "single_choice",
+    "question": "In K-Means, what does K specify?",
+    "options": [
+      "The number of initial cluster groups",
+      "The number of hidden layers",
+      "The minimum support threshold",
+      "The count of outliers removed"
+    ],
+    "correct": "A",
+    "explanation": "K is the requested number of clusters.",
+    "provenance": "synthetic_curated_v141"
+  },
+  {
+    "topic_id": "DM-T02",
+    "bank_id": "DM-T02-X2",
+    "kind": "single_choice",
+    "question": "Which quantity is minimized by the K-Means clustering objective?",
+    "options": [
+      "Within-cluster squared distances",
+      "Association-rule confidence",
+      "Cosine distance between documents",
+      "Frequency of missing records"
+    ],
+    "correct": "A",
+    "explanation": "K-Means seeks clusters with small within-cluster squared distances.",
+    "provenance": "synthetic_curated_v141"
+  },
+  {
+    "topic_id": "DM-T02",
+    "bank_id": "DM-T02-X3",
+    "kind": "single_choice",
+    "question": "A numerical dataset must be partitioned into a specified number of groups. Which technique is suited to that task?",
+    "options": [
+      "DBSCAN with unknown group count",
+      "K-Means Clustering",
+      "Apriori frequent itemsets",
+      "TF-IDF weighting"
+    ],
+    "correct": "B",
+    "explanation": "K-Means partitions numerical observations into K groups.",
+    "provenance": "synthetic_curated_v141"
+  },
+  {
+    "topic_id": "DM-T03",
+    "bank_id": "DM-T03-X1",
+    "kind": "single_choice",
+    "question": "In DBSCAN, which property primarily determines clusters?",
+    "options": [
+      "User-specified K alone",
+      "Neighborhood density",
+      "Maximum word frequency",
+      "Rule confidence"
+    ],
+    "correct": "B",
+    "explanation": "DBSCAN groups observations based on density.",
+    "provenance": "synthetic_curated_v141"
+  },
+  {
+    "topic_id": "DM-T03",
+    "bank_id": "DM-T03-X2",
+    "kind": "single_choice",
+    "question": "How does DBSCAN handle points outside dense regions?",
+    "options": [
+      "It must assign each to one of K groups",
+      "It can identify them as noise",
+      "It converts them into support counts",
+      "It treats them as eigenvectors"
+    ],
+    "correct": "B",
+    "explanation": "Noise identification is a characteristic of DBSCAN.",
+    "provenance": "synthetic_curated_v141"
+  },
+  {
+    "topic_id": "DM-T03",
+    "bank_id": "DM-T03-X3",
+    "kind": "single_choice",
+    "question": "Which clustering approach does not require choosing the number of clusters in advance?",
+    "options": [
+      "K-Means",
+      "DBSCAN",
+      "Principal Component Analysis",
+      "Apriori"
+    ],
+    "correct": "B",
+    "explanation": "DBSCAN discovers dense clusters without fixing K in advance.",
+    "provenance": "synthetic_curated_v141"
+  },
+  {
+    "topic_id": "DM-T04",
+    "bank_id": "DM-T04-X1",
+    "kind": "single_choice",
+    "question": "What is the first target of Apriori before association rules are formed?",
+    "options": [
+      "Principal components",
+      "Frequent itemsets",
+      "Cluster centers",
+      "User embeddings"
+    ],
+    "correct": "B",
+    "explanation": "Apriori discovers frequent itemsets before generating association rules.",
+    "provenance": "synthetic_curated_v141"
+  },
+  {
+    "topic_id": "DM-T04",
+    "bank_id": "DM-T04-X2",
+    "kind": "single_choice",
+    "question": "Which threshold is used when identifying frequent itemsets with Apriori?",
+    "options": [
+      "Minimum support",
+      "Learning rate",
+      "Maximum number of clusters",
+      "Minimum explained variance"
+    ],
+    "correct": "A",
+    "explanation": "Apriori uses a minimum-support criterion for frequent itemsets.",
+    "provenance": "synthetic_curated_v141"
+  },
+  {
+    "topic_id": "DM-T04",
+    "bank_id": "DM-T04-X3",
+    "kind": "single_choice",
+    "question": "Once association rules are formed, which pair of measures is used in the uploaded topic description?",
+    "options": [
+      "Precision and recall",
+      "Confidence and lift",
+      "Silhouette and inertia",
+      "RMSE and MAE"
+    ],
+    "correct": "B",
+    "explanation": "The course topic describes association-rule measurement using confidence and lift.",
+    "provenance": "synthetic_curated_v141"
+  },
+  {
+    "topic_id": "DM-T05",
+    "bank_id": "DM-T05-X1",
+    "kind": "single_choice",
+    "question": "What kind of directions are used in the PCA projection?",
+    "options": [
+      "Random non-orthogonal axes",
+      "Orthogonal directions",
+      "Itemset-support chains",
+      "User preference sequences"
+    ],
+    "correct": "B",
+    "explanation": "PCA projects onto mutually orthogonal principal directions.",
+    "provenance": "synthetic_curated_v141"
+  },
+  {
+    "topic_id": "DM-T05",
+    "bank_id": "DM-T05-X2",
+    "kind": "single_choice",
+    "question": "Which variation does PCA emphasize when selecting projection directions?",
+    "options": [
+      "High variance",
+      "Low support",
+      "High label frequency",
+      "Low recommendation click count"
+    ],
+    "correct": "A",
+    "explanation": "PCA identifies directions explaining high variance.",
+    "provenance": "synthetic_curated_v141"
+  },
+  {
+    "topic_id": "DM-T05",
+    "bank_id": "DM-T05-X3",
+    "kind": "single_choice",
+    "question": "What kind of data preparation is stated in the PCA topic description?",
+    "options": [
+      "Sort text by popularity",
+      "Center numerical observations",
+      "Convert every label to a URL",
+      "Delete all columns with variance"
+    ],
+    "correct": "B",
+    "explanation": "The documented PCA description specifies centered numerical data.",
+    "provenance": "synthetic_curated_v141"
+  },
+  {
+    "topic_id": "DM-T06",
+    "bank_id": "DM-T06-X1",
+    "kind": "single_choice",
+    "question": "What does an anomaly-detection method try to identify?",
+    "options": [
+      "Typical average observations",
+      "Unusual observations",
+      "Frequent itemsets only",
+      "The best K for every dataset"
+    ],
+    "correct": "B",
+    "explanation": "Anomaly detection targets observations that appear unusual.",
+    "provenance": "synthetic_curated_v141"
+  },
+  {
+    "topic_id": "DM-T06",
+    "bank_id": "DM-T06-X2",
+    "kind": "single_choice",
+    "question": "Which method is named as an example of anomaly detection in the course material?",
+    "options": [
+      "Isolation Forest",
+      "SVD collaborative filtering",
+      "Apriori",
+      "K-Means with fixed K"
+    ],
+    "correct": "A",
+    "explanation": "Isolation Forest is listed in the anomaly-detection topic.",
+    "provenance": "synthetic_curated_v141"
+  },
+  {
+    "topic_id": "DM-T06",
+    "bank_id": "DM-T06-X3",
+    "kind": "single_choice",
+    "question": "A dataset includes rare observations far from typical behavior. Which objective is most closely related?",
+    "options": [
+      "Anomaly detection",
+      "TF-IDF construction",
+      "Rule-confidence estimation",
+      "Document versioning"
+    ],
+    "correct": "A",
+    "explanation": "Detecting unusual observations is the objective of anomaly detection.",
+    "provenance": "synthetic_curated_v141"
+  },
+  {
+    "topic_id": "RS-T01",
+    "bank_id": "RS-T01-X1",
+    "kind": "single_choice",
+    "question": "Content-based filtering compares resource attributes with what?",
+    "options": [
+      "A learner profile",
+      "Only other students' passwords",
+      "Cluster-number limits",
+      "The document file size"
+    ],
+    "correct": "A",
+    "explanation": "Content-based filtering uses item attributes and the learner profile.",
+    "provenance": "synthetic_curated_v141"
+  },
+  {
+    "topic_id": "RS-T01",
+    "bank_id": "RS-T01-X2",
+    "kind": "single_choice",
+    "question": "A learner prefers data mining examples; resources have topic descriptions. Which approach can match them directly?",
+    "options": [
+      "Content-based filtering",
+      "Only collaborative filtering without features",
+      "Only random popularity ranking",
+      "Only association-rule confidence"
+    ],
+    "correct": "A",
+    "explanation": "Content-based filtering compares the learner's interest profile with content attributes.",
+    "provenance": "synthetic_curated_v141"
+  },
+  {
+    "topic_id": "RS-T01",
+    "bank_id": "RS-T01-X3",
+    "kind": "single_choice",
+    "question": "What information is central to a content-based recommendation?",
+    "options": [
+      "Resource content attributes",
+      "Only a user-item rating matrix",
+      "A fixed number of K-Means groups",
+      "A support threshold for baskets"
+    ],
+    "correct": "A",
+    "explanation": "Content-based filtering uses descriptive attributes of resources.",
+    "provenance": "synthetic_curated_v141"
+  },
+  {
+    "topic_id": "RS-T02",
+    "bank_id": "RS-T02-X1",
+    "kind": "single_choice",
+    "question": "In a text-based recommender, what is TF-IDF used to represent?",
+    "options": [
+      "Term-weighted text vectors",
+      "Deadline calendar dates",
+      "Student ID hashing",
+      "Association-rule confidence"
+    ],
+    "correct": "A",
+    "explanation": "TF-IDF transforms text into term-weighted feature vectors.",
+    "provenance": "synthetic_curated_v141"
+  },
+  {
+    "topic_id": "RS-T02",
+    "bank_id": "RS-T02-X2",
+    "kind": "single_choice",
+    "question": "After computing TF-IDF vectors, how can resource similarity be ranked?",
+    "options": [
+      "By cosine similarity",
+      "By absolute file size",
+      "By random cluster label",
+      "By number of password attempts"
+    ],
+    "correct": "A",
+    "explanation": "Cosine similarity measures alignment between vectors.",
+    "provenance": "synthetic_curated_v141"
+  },
+  {
+    "topic_id": "RS-T02",
+    "bank_id": "RS-T02-X3",
+    "kind": "single_choice",
+    "question": "Which pair matches the documented text-recommendation pipeline?",
+    "options": [
+      "TF-IDF vectors and cosine similarity",
+      "K-Means and Apriori",
+      "Random Forest and authentication",
+      "DBSCAN and email scheduling"
+    ],
+    "correct": "A",
+    "explanation": "TF-IDF produces text vectors; cosine similarity compares them.",
+    "provenance": "synthetic_curated_v141"
+  },
+  {
+    "topic_id": "RS-T03",
+    "bank_id": "RS-T03-X1",
+    "kind": "single_choice",
+    "question": "Collaborative filtering discovers preferences from which source?",
+    "options": [
+      "Shared user-item interaction patterns",
+      "Only paragraph length",
+      "Only academic deadlines",
+      "Only topic spellings"
+    ],
+    "correct": "A",
+    "explanation": "Collaborative filtering uses patterns in recorded user-item interactions.",
+    "provenance": "synthetic_curated_v141"
+  },
+  {
+    "topic_id": "RS-T03",
+    "bank_id": "RS-T03-X2",
+    "kind": "single_choice",
+    "question": "Which evidence is particularly relevant for collaborative filtering?",
+    "options": [
+      "Interactions by several users with shared items",
+      "The number of page margins in a PDF",
+      "One subject name without any interactions",
+      "A single deadline with no learners"
+    ],
+    "correct": "A",
+    "explanation": "Collaborative methods infer preferences from cross-user interactions.",
+    "provenance": "synthetic_curated_v141"
+  },
+  {
+    "topic_id": "RS-T03",
+    "bank_id": "RS-T03-X3",
+    "kind": "single_choice",
+    "question": "If no user-item interactions exist, which method lacks its main training signal?",
+    "options": [
+      "Collaborative filtering",
+      "TF-IDF content matching",
+      "Simple course keyword search",
+      "Rule-based scheduling"
+    ],
+    "correct": "A",
+    "explanation": "Collaborative filtering needs valid user-item preference evidence.",
+    "provenance": "synthetic_curated_v141"
+  },
+  {
+    "topic_id": "RS-T04",
+    "bank_id": "RS-T04-X1",
+    "kind": "single_choice",
+    "question": "What is the distinguishing idea of a hybrid recommender?",
+    "options": [
+      "Combining multiple recommendation signals",
+      "Using only resource titles",
+      "Removing all constraints",
+      "Ignoring prior interactions"
+    ],
+    "correct": "A",
+    "explanation": "Hybrid recommendation combines multiple useful ranking signals.",
+    "provenance": "synthetic_curated_v141"
+  },
+  {
+    "topic_id": "RS-T04",
+    "bank_id": "RS-T04-X2",
+    "kind": "single_choice",
+    "question": "Which signals can a hybrid recommendation model combine?",
+    "options": [
+      "Content, interaction and popularity signals",
+      "Only password timestamps",
+      "Only file extensions",
+      "Only the student's last letter"
+    ],
+    "correct": "A",
+    "explanation": "The topic definition includes content, interactions, constraints and popularity.",
+    "provenance": "synthetic_curated_v141"
+  },
+  {
+    "topic_id": "RS-T04",
+    "bank_id": "RS-T04-X3",
+    "kind": "single_choice",
+    "question": "In StudyFlow, why include available-time constraints in an otherwise relevant recommendation?",
+    "options": [
+      "To keep suggested actions feasible",
+      "To force longer sessions",
+      "To replace content similarity",
+      "To erase missing activity"
+    ],
+    "correct": "A",
+    "explanation": "Hybrid recommendation can incorporate feasibility constraints as well as relevance.",
+    "provenance": "synthetic_curated_v141"
+  },
+  {
+    "topic_id": "RS-T05",
+    "bank_id": "RS-T05-X1",
+    "kind": "single_choice",
+    "question": "Which metric measures relevant recommended items divided by the number of recommended items?",
+    "options": [
+      "Precision at K",
+      "Recall at K",
+      "Mean squared reconstruction error",
+      "Within-cluster squared distance"
+    ],
+    "correct": "A",
+    "explanation": "Precision@K measures the fraction of top-K recommendations that are relevant.",
+    "provenance": "synthetic_curated_v141"
+  },
+  {
+    "topic_id": "RS-T05",
+    "bank_id": "RS-T05-X2",
+    "kind": "single_choice",
+    "question": "Which top-K metric measures how many relevant items were retrieved relative to all relevant items?",
+    "options": [
+      "NDCG at K",
+      "Recall at K",
+      "Cosine similarity",
+      "Lift"
+    ],
+    "correct": "B",
+    "explanation": "Recall@K counts recovered relevant items over all relevant items.",
+    "provenance": "synthetic_curated_v141"
+  },
+  {
+    "topic_id": "RS-T05",
+    "bank_id": "RS-T05-X3",
+    "kind": "single_choice",
+    "question": "Which ranking metric discounts relevant items appearing lower in a recommendation list?",
+    "options": [
+      "NDCG at K",
+      "Support",
+      "Random Forest accuracy",
+      "K-Means inertia"
+    ],
+    "correct": "A",
+    "explanation": "NDCG gives more weight to relevance near the top of the ranked list.",
+    "provenance": "synthetic_curated_v141"
+  },
+  {
+    "topic_id": "RS-T06",
+    "bank_id": "RS-T06-X1",
+    "kind": "single_choice",
+    "question": "What is a cold-start situation in a recommender system?",
+    "options": [
+      "A new user or item with little interaction history",
+      "A completed student account with full history",
+      "A document with many citations",
+      "A quiz with a high score"
+    ],
+    "correct": "A",
+    "explanation": "Cold start occurs when interaction history is scarce for a new user or item.",
+    "provenance": "synthetic_curated_v141"
+  },
+  {
+    "topic_id": "RS-T06",
+    "bank_id": "RS-T06-X2",
+    "kind": "single_choice",
+    "question": "For a newly registered student with no clicks, which recommendation source can still be used?",
+    "options": [
+      "Subject and resource descriptions",
+      "Collaborative ratings belonging to that student",
+      "A history of the student's completed quizzes",
+      "The student's recorded bookmarks"
+    ],
+    "correct": "A",
+    "explanation": "Content metadata can provide a cold-start fallback without inventing interactions.",
+    "provenance": "synthetic_curated_v141"
+  },
+  {
+    "topic_id": "RS-T06",
+    "bank_id": "RS-T06-X3",
+    "kind": "single_choice",
+    "question": "Which scenario is an item cold start?",
+    "options": [
+      "A new learning resource without prior interactions",
+      "An old resource with many recorded ratings",
+      "A completed course with quiz history",
+      "A previously rated resource"
+    ],
+    "correct": "A",
+    "explanation": "New items may have no user-item interaction history to inform collaborative methods.",
+    "provenance": "synthetic_curated_v141"
+  }
+]

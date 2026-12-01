@@ -103,6 +103,11 @@ def load_oulad(folder: str | Path, max_students: int = 800, days: int = 56) -> B
         sa=pd.read_csv(folder/'studentAssessment.csv')
         a=a[a['date'].fillna(1e9).between(0,days)]
         sa=sa.merge(a[['code_module','code_presentation','id_assessment']],on='id_assessment',how='inner')
+        # Prevent look-ahead: the learner's submission date must also be inside
+        # the observed early-term window, not merely the assignment due date.
+        if 'date_submitted' not in sa.columns:
+            raise ValueError('OULAD studentAssessment.csv lacks date_submitted; cannot prove cutoff safety.')
+        sa=sa[sa['date_submitted'].between(0,days)].copy()
         for c in ('code_module','code_presentation','id_student'): sa[c]=sa[c].astype(str)
         sa['student_id']=sa[keys].agg('|'.join,axis=1)
         early=sa[sa['student_id'].isin(allowed)].groupby('student_id')['score'].mean()

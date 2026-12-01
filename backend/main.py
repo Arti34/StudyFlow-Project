@@ -14,8 +14,10 @@ from fastapi.responses import FileResponse, HTMLResponse, JSONResponse
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 from .db import ROOT,connection,init,row,rows
-from .seed import populate_account,load_resources,table
+from .seed import populate_account,load_resources,table,install_demo_quiz_bank
 from .dashboard_service import dashboard_for, search_for, plan_for, time_totals, tz_for, local_dates
+from .learning_profile import profile_for
+from .intelligence import recommend_for, intelligence_summary
 
 DEMO_EMAIL='demo@studyflow.local'
 DEMO_PASSWORD='StudyFlowDemo123!'
@@ -44,9 +46,10 @@ async def lifespan(app):
             c.execute('INSERT INTO settings(owner_id) VALUES(?)',(did,))
             demo={'id':did}
     populate_account(demo['id'])
+    install_demo_quiz_bank(demo['id'])
     yield
 
-app=FastAPI(title='StudyFlow AI Local API',version='1.2.0-dashboard',lifespan=lifespan)
+app=FastAPI(title='StudyFlow AI Local API',version='1.4.1-smart-quiz-fix',lifespan=lifespan)
 app.add_middleware(CORSMiddleware,allow_origins=['http://localhost:5173','http://127.0.0.1:5173'],allow_credentials=True,allow_methods=['GET','POST','PUT','PATCH','DELETE'],allow_headers=['Authorization','Content-Type'])
 
 @app.exception_handler(HTTPException)
@@ -62,7 +65,7 @@ class Credentials(BaseModel):
     name:str='Student'
     timezone:str='America/Los_Angeles'
 class SubjectIn(BaseModel):name:str=Field(min_length=2,max_length=90);code:str=Field(default='',max_length=20)
-class TopicIn(BaseModel):name:str=Field(min_length=2,max_length=120);description:str=''
+class TopicIn(BaseModel):name:str=Field(min_length=2,max_length=120);description:str='';chapter:str=Field(default='',max_length=100)
 class QuizStart(BaseModel):subject_id:str;topic_ids:list[str]=[];count:int=Field(default=5,ge=1,le=30);mode:str='practice';format:str='single_choice';difficulty:str='mixed'
 class QuizSubmit(BaseModel):answers:dict[str,object]
 class QuizDraft(BaseModel):answers:dict[str,object]
@@ -110,7 +113,7 @@ def sorted_subject(c,subject_id,owner):
     return subject_id if subject_id not in (None,'all') else None
 
 @app.get('/api/health')
-def health():return {'status':'ok','app':'StudyFlow AI','cost':'no mandatory paid services','dataset':'synthetic'}
+def health():return {'status':'ok','app':'StudyFlow AI','cost':'no mandatory paid services','dataset':'synthetic demo with student-owned saved activity'}
 
 @app.post('/api/auth/register')
 def register(info:Credentials):
@@ -162,7 +165,7 @@ def import_demo(u=Depends(user_from_header)):
 @app.get('/api/subjects')
 def subjects(u=Depends(user_from_header)):
     with connection() as c:
-        ss=rows(c,'SELECT s.*,(SELECT COUNT(*) FROM topics t WHERE t.subject_id=s.id) topics,(SELECT COUNT(*) FROM documents d WHERE d.subject_id=s.id) documents FROM subjects s WHERE s.owner_id=? ORDER BY CASE WHEN s.code="DM" THEN 0 ELSE 1 END,s.name',(u['id'],))
+        ss=rows(c,'SELECT s.*,(SELECT COUNT(*) FROM topics t WHERE t.subject_id=s.id AND t.archived_at IS NULL) topics,(SELECT COUNT(DISTINCT d.document_group_id) FROM documents d WHERE d.subject_id=s.id) documents FROM subjects s WHERE s.owner_id=? ORDER BY CASE WHEN s.code="DM" THEN 0 ELSE 1 END,s.name',(u['id'],))
     return ss
 
 @app.post('/api/subjects')
@@ -177,10 +180,13 @@ def create_subject(info:SubjectIn,u=Depends(user_from_header)):
 def get_topics(subject_id:str,u=Depends(user_from_header)):
     with connection() as c:
         owned(c,'subjects',subject_id,u['id'])
-        results=rows(c,'''SELECT t.*,COUNT(DISTINCT se.document_id) material_count,
+        results=rows(c,'''SELECT t.*,
+           (SELECT COUNT(DISTINCT d.document_group_id) FROM sections se JOIN documents d ON d.id=se.document_id
+              WHERE se.topic_id=t.id AND d.owner_id=t.owner_id AND d.processing_status IN ('processed','ready','text_only_slides')
+              AND NOT EXISTS(SELECT 1 FROM documents newer WHERE newer.owner_id=d.owner_id AND newer.document_group_id=d.document_group_id AND newer.version>d.version)) material_count,
            (SELECT COUNT(*) FROM quiz_answers a JOIN questions q ON a.question_id=q.id JOIN quiz_attempts qa ON qa.id=a.attempt_id WHERE q.topic_id=t.id AND a.owner_id=? AND qa.status IN ('submitted','review_needed')) attempts,
            (SELECT ROUND(100.0*SUM(CASE WHEN a.correct=1 THEN 1 ELSE 0 END)/NULLIF(COUNT(a.correct),0)) FROM quiz_answers a JOIN questions q ON a.question_id=q.id WHERE q.topic_id=t.id AND a.owner_id=?) correct_rate
-           FROM topics t LEFT JOIN sections se ON se.topic_id=t.id WHERE t.subject_id=? GROUP BY t.id ORDER BY t.sort_order,t.name''',(u['id'],u['id'],subject_id))
+           FROM topics t WHERE t.subject_id=? AND t.archived_at IS NULL ORDER BY t.sort_order,t.name''',(u['id'],u['id'],subject_id))
     for t in results:
         t['mastery_label']='Not Assessed' if not t['attempts'] else ('Mastered' if t['attempts']>=6 and (t['correct_rate'] or 0)>=80 and (topic_mastered_count(u['id'],t['id'])>=2) else 'In Progress')
     return results
@@ -191,8 +197,73 @@ def create_topic(subject_id:str,info:TopicIn,u=Depends(user_from_header)):
         owned(c,'subjects',subject_id,u['id'])
         if row(c,'SELECT id FROM topics WHERE subject_id=? AND LOWER(name)=LOWER(?)',(subject_id,info.name.strip())):raise HTTPException(409,'Topic already exists')
         tid=ID();n=c.execute('SELECT COUNT(*) FROM topics WHERE subject_id=?',(subject_id,)).fetchone()[0]
-        c.execute('INSERT INTO topics VALUES(?,?,?,?,?,?)',(tid,u['id'],subject_id,info.name.strip(),info.description,n+1))
+        c.execute('INSERT INTO topics(id,owner_id,subject_id,name,description,sort_order,chapter) VALUES(?,?,?,?,?,?,?)',(tid,u['id'],subject_id,info.name.strip(),info.description,n+1,info.chapter))
     return {'id':tid,'name':info.name}
+
+
+class TopicPatch(BaseModel):
+    name:Optional[str]=Field(default=None,min_length=2,max_length=120)
+    description:Optional[str]=Field(default=None,max_length=5000)
+    chapter:Optional[str]=Field(default=None,max_length=100)
+    sort_order:Optional[int]=Field(default=None,ge=0,le=10000)
+
+@app.patch('/api/topics/{topic_id}')
+def edit_topic(topic_id:str,info:TopicPatch,u=Depends(user_from_header)):
+    changes=info.model_dump(exclude_unset=True)
+    with connection() as c:
+        topic=owned(c,'topics',topic_id,u['id'])
+        if topic['archived_at']:raise HTTPException(409,'Topic is no longer active')
+        if 'name' in changes:
+            changes['name']=changes['name'].strip()
+            if row(c,'SELECT id FROM topics WHERE subject_id=? AND name=? COLLATE NOCASE AND id!=?',(topic['subject_id'],changes['name'],topic_id)):
+                raise HTTPException(409,'Topic name already exists')
+        for field,value in changes.items():
+            c.execute(f'UPDATE topics SET {field}=? WHERE id=?',(value,topic_id))
+    return {'id':topic_id,'updated':True,'changed_fields':list(changes)}
+
+@app.delete('/api/topics/{topic_id}')
+def remove_topic(topic_id:str,u=Depends(user_from_header)):
+    # Soft-delete: historical quiz questions and study sessions retain original topic identity.
+    with connection() as c:
+        t=owned(c,'topics',topic_id,u['id'])
+        if t['archived_at']:raise HTTPException(404,'Topic is no longer active')
+        c.execute('UPDATE topics SET archived_at=? WHERE id=?',(NOW(),topic_id))
+        c.execute('INSERT INTO audit_log VALUES(?,?,?,?,?,?,?,?)',(ID(),u['id'],'topic',topic_id,'archived_at',None,NOW(),NOW()))
+    return {'id':topic_id,'removed_from_roadmap':True,'history_preserved':True}
+
+class TopicOrder(BaseModel):topic_ids:list[str]
+@app.put('/api/subjects/{subject_id}/topics/order')
+def reorder_topics(subject_id:str,info:TopicOrder,u=Depends(user_from_header)):
+    with connection() as c:
+        owned(c,'subjects',subject_id,u['id'])
+        valid=[r['id'] for r in rows(c,'SELECT id FROM topics WHERE owner_id=? AND subject_id=? AND archived_at IS NULL',(u['id'],subject_id))]
+        if len(info.topic_ids)!=len(valid) or set(info.topic_ids)!=set(valid):raise HTTPException(422,'Include each active topic exactly once')
+        for order,tid in enumerate(info.topic_ids,1):c.execute('UPDATE topics SET sort_order=? WHERE id=?',(order,tid))
+    return {'subject_id':subject_id,'topic_ids':info.topic_ids}
+
+@app.get('/api/learning-profile')
+def learning_profile(subject_id:str='all',u=Depends(user_from_header)):
+    with connection() as c:
+        sid=sorted_subject(c,subject_id,u['id'])
+        return profile_for(c,u,sid)
+
+@app.get('/api/subjects/{subject_id}/overview')
+def subject_overview(subject_id:str,u=Depends(user_from_header)):
+    with connection() as c:
+        subject=owned(c,'subjects',subject_id,u['id'])
+        total=row(c,'SELECT COUNT(*) count FROM topics WHERE owner_id=? AND subject_id=? AND archived_at IS NULL',(u['id'],subject_id))['count']
+        mapped=row(c,'''SELECT COUNT(DISTINCT t.id) count FROM topics t JOIN sections se ON se.topic_id=t.id
+            JOIN documents d ON d.id=se.document_id AND d.owner_id=t.owner_id
+            WHERE t.owner_id=? AND t.subject_id=? AND t.archived_at IS NULL
+              AND d.processing_status IN ('processed','ready','text_only_slides')
+              AND NOT EXISTS(SELECT 1 FROM documents newer WHERE newer.owner_id=d.owner_id AND newer.document_group_id=d.document_group_id AND newer.version>d.version)''',(u['id'],subject_id))['count']
+        docs=row(c,'SELECT COUNT(DISTINCT document_group_id) count FROM documents WHERE owner_id=? AND subject_id=?',(u['id'],subject_id))['count']
+        task_count=row(c,"SELECT COUNT(*) count FROM tasks WHERE owner_id=? AND subject_id=? AND task_type='assignment'",(u['id'],subject_id))['count']
+        profile=profile_for(c,u,subject_id)
+        return {'subject':{'id':subject['id'],'name':subject['name'],'code':subject['code']},
+            'syllabus':{'confirmed_topics':total,'mapped_topics':mapped,'coverage_pct':round(100*mapped/total) if total else None},
+            'documents':{'active_document_families':docs},'assignments':{'total':task_count},
+            'learning_profile':{'academic_risk':profile['academic_risk'],'weak_topics':[x for x in profile['topics'] if x['proficiency']=='needs_practice']}}
 
 def time_totals_for_legacy(user,sub):
     with connection() as c:
@@ -211,14 +282,17 @@ def dashboard(subject_id:str='all',u=Depends(user_from_header)):
         sub=sorted_subject(c,subject_id,u['id'])
         args=[u['id']]+([sub] if sub else [])
         suff=' AND subject_id=?' if sub else ''
-        topics=rows(c,'SELECT id FROM topics WHERE owner_id=?'+suff,args)
-        docs=row(c,'SELECT COUNT(*) n FROM documents WHERE owner_id=?'+suff,args)['n']
+        topics=rows(c,'SELECT id FROM topics WHERE owner_id=? AND archived_at IS NULL'+suff,args)
+        docs=row(c,'SELECT COUNT(DISTINCT document_group_id) n FROM documents WHERE owner_id=?'+suff,args)['n']
         total_tasks=row(c,'SELECT COUNT(*) n FROM tasks WHERE owner_id=?'+suff,args)['n']
         complete=row(c,'SELECT COUNT(*) n FROM tasks WHERE owner_id=?'+suff+' AND status="completed"',args)['n']
         mapped=row(c,'''SELECT COUNT(DISTINCT tp.id) n FROM topics tp JOIN sections sec ON sec.topic_id=tp.id
-            WHERE tp.owner_id=?'''+(' AND tp.subject_id=?' if sub else ''),args)['n']
+            JOIN documents d ON d.id=sec.document_id AND d.owner_id=tp.owner_id
+            WHERE tp.owner_id=? AND tp.archived_at IS NULL AND d.processing_status IN ('processed','ready','text_only_slides')
+              AND NOT EXISTS(SELECT 1 FROM documents newer WHERE newer.document_group_id=d.document_group_id AND newer.version>d.version)'''+(' AND tp.subject_id=?' if sub else ''),args)['n']
         past_practice=row(c,'''SELECT COUNT(DISTINCT q.topic_id) n FROM quiz_answers a
             JOIN questions q ON q.id=a.question_id AND q.owner_id=a.owner_id
+            JOIN topics t ON t.id=q.topic_id AND t.owner_id=a.owner_id AND t.archived_at IS NULL
             WHERE a.owner_id=? AND q.topic_id IS NOT NULL'''+(' AND q.subject_id=?' if sub else ''),args)['n']
         grade_history=rows(c,'''SELECT score FROM quiz_attempts WHERE owner_id=?'''+suff+''' AND status='submitted'
             AND score IS NOT NULL ORDER BY submitted_at DESC LIMIT 200''',args)
@@ -312,50 +386,120 @@ def suggestions_from_text(raw_sections):
 @app.get('/api/documents')
 def documents(subject_id:str='all',u=Depends(user_from_header)):
     with connection() as c:
-        s=sorted_subject(c,subject_id,u['id'])
-        result=rows(c,'''SELECT d.id,d.subject_id,d.title,d.document_type,d.version,d.processing_status,d.created_at,d.provenance,
-        (SELECT COUNT(*) FROM sections z WHERE z.document_id=d.id) section_count,
-        (SELECT COUNT(*) FROM topic_suggestions z WHERE z.document_id=d.id AND z.selected=0) pending_topics
-        FROM documents d WHERE owner_id=?'''+(' AND d.subject_id=?' if s else '')+' ORDER BY d.created_at DESC',(u['id'],s) if s else (u['id'],))
-    return result
+        sid=sorted_subject(c,subject_id,u['id'])
+        query='''SELECT d.id,d.subject_id,d.title,d.document_type,d.upload_kind,d.document_group_id,
+          d.version,d.processing_status,d.created_at,d.provenance,
+          (SELECT COUNT(*) FROM sections se WHERE se.document_id=d.id) section_count,
+          (SELECT COUNT(*) FROM topic_suggestions se WHERE se.document_id=d.id AND se.selected=0) pending_topics,
+          (SELECT l.task_id FROM assignment_document_tasks l WHERE l.owner_id=d.owner_id AND l.document_group_id=d.document_group_id) linked_task_id
+          FROM documents d WHERE d.owner_id=?'''
+        if sid:query+=' AND d.subject_id=?'
+        query+=' AND NOT EXISTS(SELECT 1 FROM documents newer WHERE newer.owner_id=d.owner_id AND newer.document_group_id=d.document_group_id AND newer.version>d.version) ORDER BY d.created_at DESC'
+        return rows(c,query,(u['id'],sid) if sid else (u['id'],))
 
-@app.post('/api/documents/upload')
-async def upload_document(subject_id:str=Form(...),document_type:str=Form('lecture'),file:UploadFile=File(...),u=Depends(user_from_header)):
-    with connection() as c:owned(c,'subjects',subject_id,u['id'])
+async def _save_uploaded_document(*,u,subject_id,document_type,file,original=None):
+    """New documents are explicit; versions stay within a stable owner-scoped family."""
+    if document_type not in {'syllabus','lecture','assignment','notes','other'}:raise HTTPException(422,'Unsupported document category')
     filename=Path(file.filename or '').name
+    if not filename or filename in {'.','..'}:raise HTTPException(422,'Invalid file name')
     ext=Path(filename).suffix.lower()
     if ext not in {'.pdf','.pptx','.docx','.md','.txt'}:raise HTTPException(422,'Supported: PDF, PPTX, DOCX, Markdown and TXT')
+    with connection() as c:
+        owned(c,'subjects',subject_id,u['id'])
+        if original is None:
+            if row(c,'SELECT id FROM documents WHERE owner_id=? AND subject_id=? AND title=? COLLATE NOCASE',(u['id'],subject_id,filename)):
+                raise HTTPException(409,'This document already exists. Select Upload New Version instead.')
+            family=ID();version=1;title=filename
+        else:
+            base=owned(c,'documents',original,u['id'])
+            if base['subject_id']!=subject_id:raise HTTPException(422,'Document subject mismatch')
+            family=base['document_group_id'];title=base['title'];document_type=base['upload_kind']
+            version=c.execute('SELECT COALESCE(MAX(version),0)+1 FROM documents WHERE owner_id=? AND document_group_id=?',(u['id'],family)).fetchone()[0]
     doc_id=ID();private=ROOT/'data'/'private'/u['id']/doc_id
     private.mkdir(parents=True,exist_ok=False)
-    source=private/('source'+ext)
-    limit=350*1024*1024
-    total=0
+    source=private/('source'+ext);size=0
     try:
         with source.open('wb') as f:
             while chunk:=await file.read(1024*1024):
-                total+=len(chunk)
-                if total>limit:raise HTTPException(413,'Maximum uploaded file size is 350 MB')
+                size+=len(chunk)
+                if size>350*1024*1024:raise HTTPException(413,'Maximum uploaded file size is 350 MB')
                 f.write(chunk)
-        if total==0:raise HTTPException(422,'Empty document')
+        if not size:raise HTTPException(422,'Empty document')
         chunks,rendered=extract_sections(source,ext)
-        if not chunks:raise HTTPException(422,'No extractable text found. Scanned material requires manual transcription or a searchable PDF')
+        if not chunks:raise HTTPException(422,'No extractable text found. Scanned material needs searchable text')
         with connection() as c:
-            prior=c.execute('SELECT COALESCE(MAX(version),0) FROM documents WHERE owner_id=? AND subject_id=? AND title=?',(u['id'],subject_id,filename)).fetchone()[0]
-            version=prior+1
-            c.execute('''INSERT INTO documents(id,owner_id,subject_id,title,document_type,version,stored_path,render_path,processing_status,created_at,provenance) VALUES(?,?,?,?,?,?,?,?,?,?,?)''',(
-                doc_id,u['id'],subject_id,filename,ext.lstrip('.'),version,str(source.relative_to(ROOT)),str(rendered.relative_to(ROOT)) if rendered else None,'processed' if (ext!='.pptx' or rendered) else 'text_only_slides',NOW(),'student_upload'))
-            topic_list=rows(c,'SELECT id,name FROM topics WHERE subject_id=?',(subject_id,))
-            for num,title,content in chunks:
-                mapped=next((x['id'] for x in topic_list if x['name'].lower() in content.lower() or x['name'].lower() in title.lower()),None)
-                c.execute('INSERT INTO sections VALUES(?,?,?,?,?,?,?)',(ID(),u['id'],doc_id,mapped,num,title,content))
+            c.execute('''INSERT INTO documents(id,owner_id,subject_id,title,document_type,version,stored_path,render_path,processing_status,created_at,provenance,document_group_id,upload_kind)
+                VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)''',(doc_id,u['id'],subject_id,title,ext.lstrip('.'),version,
+                str(source.relative_to(ROOT)),str(rendered.relative_to(ROOT)) if rendered else None,
+                'processed' if (ext!='.pptx' or rendered) else 'text_only_slides',NOW(),'student_upload',family,document_type))
+            if original is not None:
+                # A revised syllabus supersedes pending suggestions from earlier versions.
+                # Keep the review history, but never present stale suggestions as current.
+                c.execute('''UPDATE topic_suggestions SET selected=-1 WHERE owner_id=? AND selected=0
+                    AND document_id IN (SELECT id FROM documents WHERE document_group_id=? AND id!=?)''',
+                    (u['id'],family,doc_id))
+            active_topics=rows(c,'SELECT id,name FROM topics WHERE owner_id=? AND subject_id=? AND archived_at IS NULL',(u['id'],subject_id))
+            for num,heading,content in chunks:
+                mapped=next((t['id'] for t in active_topics if t['name'].lower() in content.lower() or t['name'].lower() in heading.lower()),None)
+                c.execute('INSERT INTO sections VALUES(?,?,?,?,?,?,?)',(ID(),u['id'],doc_id,mapped,num,heading,content))
             if document_type=='syllabus':
-                for name in suggestions_from_text(chunks):
-                    if not any(x['name'].lower()==name.lower() for x in topic_list):
-                        c.execute('INSERT INTO topic_suggestions VALUES(?,?,?,?,0)',(ID(),u['id'],doc_id,name))
-        return {'id':doc_id,'title':filename,'pages_or_sections':len(chunks),'version':version,'status':'processed' if rendered or ext!='.pptx' else 'text_only_slides','note':'Text-only slide fallback when LibreOffice is unavailable; no claim of original visual fidelity.' if ext=='.pptx' and not rendered else None}
+                for topic_name in suggestions_from_text(chunks):
+                    if not any(t['name'].casefold()==topic_name.casefold() for t in active_topics):
+                        c.execute('INSERT INTO topic_suggestions VALUES(?,?,?,?,0)',(ID(),u['id'],doc_id,topic_name))
+            task_id=None
+            if document_type=='assignment':
+                linked=row(c,'SELECT task_id FROM assignment_document_tasks WHERE document_group_id=? AND owner_id=?',(family,u['id']))
+                if linked:task_id=linked['task_id']
+                else:
+                    task_id=ID()
+                    # 0 is a deliberate unconfigured sentinel, not an estimated duration.
+                    # The planner excludes these tasks until the student sets time.
+                    c.execute('INSERT INTO tasks VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?)',(task_id,u['id'],subject_id,None,Path(title).stem[:200],
+                        'assignment',None,0,None,'not_started',2,None,NOW(),'uploaded_assignment'))
+                    c.execute('INSERT INTO assignment_document_tasks VALUES(?,?,?,?,?)',(family,u['id'],subject_id,task_id,NOW()))
+        return {'id':doc_id,'document_group_id':family,'title':title,'pages_or_sections':len(chunks),
+            'version':version,'status':'processed' if rendered or ext!='.pptx' else 'text_only_slides',
+            'upload_kind':document_type,'linked_task_id':task_id,'needs_details':document_type=='assignment' and task_id is not None and version==1,
+            'note':'Text-only slide fallback when LibreOffice is unavailable.' if ext=='.pptx' and not rendered else None}
     except Exception:
         shutil.rmtree(private,ignore_errors=True)
         raise
+
+@app.post('/api/documents/upload')
+async def upload_document(subject_id:str=Form(...),document_type:str=Form('lecture'),file:UploadFile=File(...),u=Depends(user_from_header)):
+    return await _save_uploaded_document(u=u,subject_id=subject_id,document_type=document_type,file=file)
+
+@app.post('/api/documents/{doc_id}/versions')
+async def upload_new_version(doc_id:str,file:UploadFile=File(...),u=Depends(user_from_header)):
+    with connection() as c:base=owned(c,'documents',doc_id,u['id'])
+    return await _save_uploaded_document(u=u,subject_id=base['subject_id'],document_type=base['upload_kind'],file=file,original=doc_id)
+
+@app.get('/api/documents/{doc_id}/versions')
+def document_versions(doc_id:str,u=Depends(user_from_header)):
+    with connection() as c:
+        doc=owned(c,'documents',doc_id,u['id'])
+        return rows(c,'''SELECT id,document_group_id,title,version,document_type,upload_kind,
+            processing_status,created_at FROM documents WHERE owner_id=? AND document_group_id=? ORDER BY version DESC''',(u['id'],doc['document_group_id']))
+
+@app.delete('/api/documents/{doc_id}')
+def permanently_delete_document(doc_id:str,u=Depends(user_from_header)):
+    with connection() as c:
+        d=owned(c,'documents',doc_id,u['id'])
+        versions=rows(c,'SELECT id,stored_path,render_path FROM documents WHERE owner_id=? AND document_group_id=?',(u['id'],d['document_group_id']))
+        # Historical quiz answers and question content are kept; section citations become null by FK.
+        c.execute('DELETE FROM assignment_document_tasks WHERE owner_id=? AND document_group_id=?',(u['id'],d['document_group_id']))
+        c.execute('DELETE FROM documents WHERE owner_id=? AND document_group_id=?',(u['id'],d['document_group_id']))
+    # Only user-owned uploaded files can be erased. Shared synthetic source files are NEVER deleted.
+    private_root=(ROOT/'data'/'private'/u['id']).resolve()
+    for v in versions:
+        folder=(private_root/v['id']).resolve()
+        if folder.parent==private_root and folder.is_dir():shutil.rmtree(folder)
+        for key in ('stored_path','render_path'):
+            if not v[key]:continue
+            actual=(ROOT/v[key]).resolve()
+            if actual.is_file() and actual.is_relative_to(private_root):actual.unlink()
+    return {'deleted':True,'deleted_versions':len(versions),'historical_quizzes_preserved':True,
+            'source_links_unavailable':True,'linked_planner_task_preserved':True}
 
 @app.get('/api/documents/{doc_id}/suggestions')
 def get_suggestions(doc_id:str,u=Depends(user_from_header)):
@@ -371,13 +515,46 @@ def confirm_topics(doc_id:str,info:ConfirmTopics,u=Depends(user_from_header)):
         d=owned(c,'documents',doc_id,u['id'])
         for sid in info.ids[:35]:
             s=row(c,'SELECT * FROM topic_suggestions WHERE id=? AND document_id=? AND owner_id=?',(sid,doc_id,u['id']))
-            if not s:continue
+            if not s or s['selected']!=0:continue
             already=row(c,'SELECT id FROM topics WHERE subject_id=? AND LOWER(name)=LOWER(?)',(d['subject_id'],s['title']))
             if not already:
                 tid=ID();n=c.execute('SELECT COUNT(*) FROM topics WHERE subject_id=?',(d['subject_id'],)).fetchone()[0]
-                c.execute('INSERT INTO topics VALUES(?,?,?,?,?,?)',(tid,u['id'],d['subject_id'],s['title'],'',n+1));created.append(s['title'])
+                c.execute('INSERT INTO topics(id,owner_id,subject_id,name,description,sort_order) VALUES(?,?,?,?,?,?)',(tid,u['id'],d['subject_id'],s['title'],'',n+1));created.append(s['title'])
             c.execute('UPDATE topic_suggestions SET selected=1 WHERE id=?',(sid,))
     return {'created':created}
+
+class TopicReview(BaseModel):
+    action:str
+    title:Optional[str]=Field(default=None,min_length=2,max_length=120)
+
+@app.post('/api/topic-suggestions/{suggestion_id}/review')
+def review_topic_suggestion(suggestion_id:str,info:TopicReview,u=Depends(user_from_header)):
+    if info.action not in {'approve','reject'}:raise HTTPException(422,'Choose approve or reject')
+    with connection() as c:
+        suggestion=row(c,'''SELECT sg.*,d.subject_id FROM topic_suggestions sg JOIN documents d ON d.id=sg.document_id
+            WHERE sg.id=? AND sg.owner_id=?''',(suggestion_id,u['id']))
+        if not suggestion:raise HTTPException(404,'Suggestion not found')
+        if suggestion['selected']!=0:raise HTTPException(409,'This suggestion was already reviewed')
+        name=(info.title.strip() if info.title is not None else suggestion['title'].strip())
+        if info.action=='approve' and len(name)<2:raise HTTPException(422,'Topic name is too short')
+        created_id=None
+        if info.action=='approve':
+            dup=row(c,'SELECT id,archived_at FROM topics WHERE subject_id=? AND name=? COLLATE NOCASE',(suggestion['subject_id'],name))
+            if dup and dup['archived_at']:raise HTTPException(409,'Previously removed topic name is reserved for history')
+            if not dup:
+                created_id=ID();seq=c.execute('SELECT COALESCE(MAX(sort_order),0)+1 FROM topics WHERE subject_id=?',(suggestion['subject_id'],)).fetchone()[0]
+                c.execute('INSERT INTO topics(id,owner_id,subject_id,name,description,sort_order) VALUES(?,?,?,?,?,?)',
+                    (created_id,u['id'],suggestion['subject_id'],name,'',seq))
+        if info.action=='approve':
+            tid=created_id or dup['id']
+            for section in rows(c,'''SELECT se.id,se.content,se.title FROM sections se JOIN documents d ON d.id=se.document_id
+                 WHERE se.owner_id=? AND d.subject_id=? AND se.topic_id IS NULL
+                 AND NOT EXISTS(SELECT 1 FROM documents newer WHERE newer.document_group_id=d.document_group_id AND newer.version>d.version)''',(u['id'],suggestion['subject_id'])):
+                if name.casefold() in (section['content']+' '+section['title']).casefold():
+                    c.execute('UPDATE sections SET topic_id=? WHERE id=?',(tid,section['id']))
+        c.execute('UPDATE topic_suggestions SET title=?,selected=? WHERE id=?',(name,1 if info.action=='approve' else -1,suggestion_id))
+    return {'id':suggestion_id,'decision':info.action,'topic_id':created_id,'title':name,
+            'already_exists':info.action=='approve' and created_id is None}
 
 @app.get('/api/documents/{doc_id}/sections')
 def document_sections(doc_id:str,u=Depends(user_from_header)):
@@ -421,10 +598,12 @@ def serialize_question(c,q,show_solution=False):
     return result
 
 def build_template_questions(c,subject,owner,kind):
-    topics=rows(c,'SELECT t.* FROM topics t WHERE t.subject_id=?',(subject,))
+    topics=rows(c,'SELECT t.* FROM topics t WHERE t.subject_id=? AND t.archived_at IS NULL',(subject,))
     for t in topics:
-        if row(c,'SELECT id FROM questions WHERE owner_id=? AND topic_id=? AND kind=? LIMIT 1',(owner,t['id'],kind)):continue
-        evidence=row(c,'SELECT se.* FROM sections se JOIN documents d ON d.id=se.document_id WHERE se.topic_id=? AND d.owner_id=? AND d.processing_status IN ("processed","text_only_slides") LIMIT 1',(t['id'],owner))
+        if row(c,'''SELECT q.id FROM questions q LEFT JOIN sections se ON se.id=q.section_id
+            LEFT JOIN documents d ON d.id=se.document_id WHERE q.owner_id=? AND q.topic_id=? AND q.kind=?
+            AND (q.section_id IS NULL OR NOT EXISTS(SELECT 1 FROM documents newer WHERE newer.document_group_id=d.document_group_id AND newer.version>d.version)) LIMIT 1''',(owner,t['id'],kind)):continue
+        evidence=row(c,'SELECT se.* FROM sections se JOIN documents d ON d.id=se.document_id WHERE se.topic_id=? AND d.owner_id=? AND d.processing_status IN ("processed","text_only_slides") AND NOT EXISTS(SELECT 1 FROM documents newer WHERE newer.document_group_id=d.document_group_id AND newer.version>d.version) LIMIT 1',(t['id'],owner))
         definition=(t['description'] or '').strip()
         if not definition and evidence:
             sentences=[x.strip() for x in re.split(r'[\n.]',evidence['content']) if len(x.strip())>35]
@@ -461,10 +640,19 @@ def start_quiz(info:QuizStart,u=Depends(user_from_header)):
         if selected:
             for t in selected:
                 tt=owned(c,'topics',t,u['id'])
-                if tt['subject_id']!=info.subject_id:raise HTTPException(422,'Topic does not belong to subject')
-        qlist=rows(c,'SELECT * FROM questions WHERE owner_id=? AND subject_id=? AND kind=? ORDER BY id',(u['id'],info.subject_id,info.format))
+                if tt['subject_id']!=info.subject_id or tt['archived_at']:raise HTTPException(422,'Topic is not active in this subject')
+        qlist=rows(c,'''SELECT q.* FROM questions q LEFT JOIN topics tp ON tp.id=q.topic_id
+        LEFT JOIN sections se ON se.id=q.section_id LEFT JOIN documents d ON d.id=se.document_id
+        WHERE q.owner_id=? AND q.subject_id=? AND q.kind=? AND (tp.id IS NULL OR tp.archived_at IS NULL)
+        AND (q.section_id IS NULL OR NOT EXISTS(SELECT 1 FROM documents newer WHERE newer.document_group_id=d.document_group_id AND newer.version>d.version)) ORDER BY q.id''',(u['id'],info.subject_id,info.format))
         if selected:qlist=[x for x in qlist if x['topic_id'] in selected]
         if not qlist:raise HTTPException(422,'No source-supported questions yet for this selection. Add topics and learning materials first, or select single-choice questions in the demo.')
+        if len(qlist)<info.count:
+            raise HTTPException(422,
+                f'You requested {info.count} questions, but only {len(qlist)} distinct source-supported '
+                f'{info.format.replace("_", " ")} questions are available for this selection. '
+                'Select more topics, choose a smaller question count, or add more learning material. '
+                'No incomplete quiz was started.')
         # Deterministic but varied per attempt; no secret data in start response.
         import random
         rand=random.Random(secrets.randbits(64));rand.shuffle(qlist);chosen=qlist[:info.count]
@@ -578,15 +766,19 @@ def planner_tasks(subject_id:str='all',u=Depends(user_from_header)):
     with connection() as c:
         s=sorted_subject(c,subject_id,u['id'])
         tasks=rows(c,'''SELECT t.*,s.name subject_name,tp.name topic_name,
-        COALESCE((SELECT SUM(e.minutes) FROM time_entries e WHERE e.task_id=t.id),0) actual_minutes
+        COALESCE((SELECT SUM(e.minutes) FROM time_entries e WHERE e.task_id=t.id),0) actual_minutes,
+        (SELECT doc.id FROM assignment_document_tasks l JOIN documents doc ON doc.document_group_id=l.document_group_id AND doc.owner_id=l.owner_id WHERE l.task_id=t.id ORDER BY doc.version DESC LIMIT 1) linked_document_id
         FROM tasks t JOIN subjects s ON s.id=t.subject_id LEFT JOIN topics tp ON tp.id=t.topic_id
         WHERE t.owner_id=?'''+(' AND t.subject_id=?' if s else '')+' ORDER BY CASE WHEN t.status="completed" THEN 1 ELSE 0 END,t.due_date ASC,t.priority DESC LIMIT 250',(u['id'],s) if s else (u['id'],))
         hist=rows(c,'''SELECT t.task_type,t.planned_minutes,SUM(e.minutes) actual FROM tasks t JOIN time_entries e ON e.task_id=t.id
         WHERE t.owner_id=? AND t.status='completed' GROUP BY t.id''',(u['id'],))
     for t in tasks:
+        t['needs_details']=t['task_type']=='assignment' and t['planned_minutes']==0
         comparable=[x['actual'] for x in hist if x['task_type']==t['task_type'] and x['actual']>0]
         count=len(comparable)
-        if count>=3:
+        if t['needs_details']:
+            t['suggested_minutes']=None;t['estimate_reason']='Student must enter estimated study time.'
+        elif count>=3:
             t['suggested_minutes']=round(statistics.median(comparable));t['estimate_reason']=f'Median of {count} completed comparable tasks (fictional history included for demo).'
             if count>=5:
                 lo=sorted(comparable)[max(0,int(count*.2)-1)];hi=sorted(comparable)[min(count-1,int(count*.8))]
@@ -626,7 +818,8 @@ def task_detail(task_id:str,u=Depends(user_from_header)):
     with connection() as c:
         t=owned(c,'tasks',task_id,u['id'])
         actual=row(c,'SELECT COALESCE(SUM(minutes),0) total FROM time_entries WHERE owner_id=? AND task_id=?',(u['id'],task_id))
-        return {**t,'actual_minutes':actual['total']}
+        return {**t,'actual_minutes':actual['total'],
+            'needs_details':t['task_type']=='assignment' and t['planned_minutes']==0}
 
 @app.get('/api/planner/tasks/{task_id}/entries')
 def get_entries(task_id:str,u=Depends(user_from_header)):
@@ -722,34 +915,41 @@ def planner_analytics(subject_id:str='all',u=Depends(user_from_header)):
 # ---------- Explainable recommendations and saved feedback ----------
 @app.get('/api/recommendations')
 def recommendations(subject_id:str='all',goal:str='',limit:int=6,u=Depends(user_from_header)):
-    from sklearn.feature_extraction.text import TfidfVectorizer
-    from sklearn.metrics.pairwise import cosine_similarity
-    import numpy as np
+    """Personalized content ranker, plus validated same-catalog SVD when available."""
     with connection() as c:
-        s=sorted_subject(c,subject_id,u['id'])
-        ss=rows(c,'SELECT code FROM subjects WHERE owner_id=?'+(' AND id=?' if s else ''),(u['id'],s) if s else (u['id'],))
-        codes=[x['code'] for x in ss]
-        if not codes:return []
-        catalog=rows(c,'SELECT * FROM resources WHERE code IN ('+','.join('?'*len(codes))+')',codes)
-        if not catalog:return []
-        weak=rows(c,'''SELECT t.name topic_name,COUNT(*) n,SUM(CASE WHEN a.correct=0 THEN 1 ELSE 0 END) wrong
-              FROM quiz_answers a JOIN questions q ON q.id=a.question_id JOIN topics t ON t.id=q.topic_id
-              WHERE a.owner_id=?'''+(' AND q.subject_id=?' if s else '')+' GROUP BY t.id ORDER BY wrong DESC LIMIT 7',(u['id'],s) if s else (u['id'],))
-        touched={x['resource_id']:x['action'] for x in rows(c,'SELECT resource_id,action FROM interactions WHERE owner_id=?',(u['id'],))}
-        code_names=[x['name'] for x in rows(c,'SELECT name FROM subjects WHERE owner_id=?'+(' AND id=?' if s else ''),(u['id'],s) if s else (u['id'],))]
-    query=(goal+' '+' '.join(x['topic_name'] for x in weak[:3])+' '+' '.join(code_names)).strip()
-    corpus=[r['title']+' '+r['description']+' '+r['topic_name'] for r in catalog]
-    matrix=TfidfVectorizer(stop_words='english').fit_transform(corpus+[query])
-    scores=cosine_similarity(matrix[:-1],matrix[-1:]).ravel()
-    results=[]
-    for r,similarity in zip(catalog,scores):
-        if touched.get(r['id'])=='not_helpful':continue
-        weak_rank=next((int(x['wrong']) for x in weak if x['topic_name'].lower()==r['topic_name'].lower()),0)
-        bonus=min(.16,weak_rank*.035)+(.1 if touched.get(r['id'])=='helpful' else 0)
-        score=round(float(similarity)*.8+bonus,4)
-        reason=(f'Recent wrong answers suggest revisiting {r["topic_name"]}.' if weak_rank else f'Matches your subject and the topic {r["topic_name"]}.')
-        results.append({**r,'score':score,'reason':reason,'estimated_minutes':20 if r['kind']=='explainer' else 30,'provenance_label':'FICTIONAL demo resource' if r['provenance']=='synthetic' else r['provenance']})
-    return sorted(results,key=lambda x:(-x['score'],x['title']))[:min(20,max(1,limit))]
+        sid=sorted_subject(c,subject_id,u['id'])
+        return recommend_for(c,u,sid,goal,limit)
+
+@app.get('/api/intelligence/summary')
+def academic_intelligence_summary(subject_id:str='all',u=Depends(user_from_header)):
+    """One owner-scoped learning -> diagnosis -> recommendation -> plan story."""
+    with connection() as c:
+        sid=sorted_subject(c,subject_id,u['id'])
+        return intelligence_summary(c,u,sid)
+
+class ExposureBatch(BaseModel):
+    resource_ids:list[str]=Field(min_length=1,max_length=20)
+    surface:str=Field(default='dashboard',max_length=40)
+    request_id:str=Field(min_length=8,max_length=100)
+
+@app.post('/api/recommendations/exposures')
+def save_recommendation_exposures(info:ExposureBatch,u=Depends(user_from_header)):
+    """Logs which recommendations were actually displayed; idempotent per view."""
+    if info.surface not in {'dashboard','learning_journey','study_planner','my_subjects'}:
+        raise HTTPException(422,'Unsupported recommendation surface')
+    if len(info.resource_ids)!=len(set(info.resource_ids)):
+        raise HTTPException(422,'Duplicate resource IDs')
+    with connection() as c:
+        n=0
+        for rid in info.resource_ids:
+            if not row(c,'SELECT id FROM resources WHERE id=?',(rid,)):
+                raise HTTPException(404,'Resource not found')
+            # Verify this is a PUBLIC catalog resource for an owned subject.
+            if not row(c,'SELECT 1 AS permitted FROM resources r JOIN subjects s ON s.code=r.code AND s.owner_id=? WHERE r.id=?',(u['id'],rid)):
+                raise HTTPException(403,'Resource not in your subject catalog')
+            cur=c.execute('INSERT OR IGNORE INTO recommendation_exposures (id,owner_id,resource_id,surface,request_id,shown_at) VALUES(?,?,?,?,?,?)',(ID(),u['id'],rid,info.surface,info.request_id,NOW()))
+            n+=cur.rowcount
+    return {'saved':n,'total':len(info.resource_ids)}
 
 class FeedbackIn(BaseModel):action:str
 @app.post('/api/recommendations/{resource_id}/feedback')
@@ -777,7 +977,7 @@ def search_sources(c,owner,subject,question,source_ids=None,limit=4):
     from sklearn.metrics.pairwise import cosine_similarity
     tokens=[t for t in re.findall(r'[A-Za-z0-9]{3,}',question.lower()) if t not in {'what','does','with','from','about','this','that','please','could','explain','help','study','revise','minutes','tell'}]
     if not tokens:return []
-    docs=rows(c,'SELECT se.id,se.document_id,se.section_no,se.title,se.content,d.title document_title,d.version,d.subject_id FROM sections se JOIN documents d ON d.id=se.document_id WHERE se.owner_id=? AND d.subject_id=? LIMIT 1000',(owner,subject))
+    docs=rows(c,'SELECT se.id,se.document_id,se.section_no,se.title,se.content,d.title document_title,d.version,d.subject_id FROM sections se JOIN documents d ON d.id=se.document_id WHERE se.owner_id=? AND d.subject_id=? AND NOT EXISTS(SELECT 1 FROM documents newer WHERE newer.document_group_id=d.document_group_id AND newer.version>d.version) LIMIT 1000',(owner,subject))
     if source_ids:docs=[x for x in docs if x['document_id'] in source_ids]
     if not docs:return []
     fts={}
@@ -857,7 +1057,7 @@ def journey(subject_id:str,u=Depends(user_from_header)):
         top=rows(c,'''SELECT t.id,t.name,t.sort_order,COUNT(DISTINCT s.document_id) material_count,
               (SELECT COUNT(*) FROM quiz_answers a JOIN questions q ON q.id=a.question_id WHERE q.topic_id=t.id AND a.owner_id=?) attempts,
               (SELECT ROUND(100.0*AVG(a.correct),1) FROM quiz_answers a JOIN questions q ON q.id=a.question_id WHERE q.topic_id=t.id AND a.owner_id=? AND a.correct IS NOT NULL) correct_rate
-              FROM topics t LEFT JOIN sections s ON s.topic_id=t.id WHERE t.subject_id=? GROUP BY t.id ORDER BY t.sort_order''',(u['id'],u['id'],subject_id))
+              FROM topics t LEFT JOIN sections s ON s.topic_id=t.id WHERE t.subject_id=? AND t.archived_at IS NULL GROUP BY t.id ORDER BY t.sort_order''',(u['id'],u['id'],subject_id))
         attempts=rows(c,'SELECT id,score,submitted_at,mode,status FROM quiz_attempts WHERE owner_id=? AND subject_id=? AND status!="in_progress" ORDER BY submitted_at',(u['id'],subject_id))
         mistakes=rows(c,'''SELECT q.question,q.explanation,q.id question_id,COUNT(*) incorrect FROM quiz_answers a
              JOIN questions q ON q.id=a.question_id WHERE a.owner_id=? AND q.subject_id=? AND a.correct=0 GROUP BY q.id ORDER BY incorrect DESC LIMIT 15''',(u['id'],subject_id))
